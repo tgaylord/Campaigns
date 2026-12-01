@@ -882,3 +882,35 @@
   kind: province
   game: kabinda_province
   naming: { status: unnamed, gameName: Kabinda, meaning: 'Settlement on the Kongo coast, under way since 1456.' }
+# The standing armies. Named like the lands (SYSTEMS.md, "Naming new lands"); `game` is the army's name in the save.
+- id: jaysh-al-zallaqa
+  name: Jaysh al-Zallāqa
+  plain: the Army of al-Zallāqa
+  arabic: جيش الزلاقة
+  kind: army
+  game: Jayš 5
+  naming:
+    status: approved
+    how: new
+    language: arabic
+    gameName: Jayš 5
+    meaning: >-
+      For al-Zallāqa (1086), where the Andalusīs and the Almoravids under Yūsuf ibn Tāshfīn broke Alfonso VI. A
+      professional army, given in 1463 to Muḥammad, son of the pretender Yūsuf: a Yūsuf's victory for a Yūsuf's
+      son, which the court may read as loyalty or as provocation.
+    decided: '2026-11-30'
+- id: jaysh-al-arak
+  name: Jaysh al-Arak
+  plain: the Army of al-Arak
+  arabic: جيش الأرك
+  kind: army
+  game: Jayš 4
+  naming:
+    status: approved
+    how: new
+    language: arabic
+    gameName: Jayš 4
+    meaning: >-
+      For al-Arak (Alarcos, 1195), the great victory over Castile, won largely by cavalry. A professional army,
+      led in 1463 by Aḥmad ibn Saʿd, grandson of Prince Aḥmad, a general born to the saddle.
+    decided: '2026-11-30'
