@@ -1,0 +1,16 @@
+name: Tella
+born: '1402-09-08'
+sex: f
+roles:
+  - wife of the Emperor Ismāʿīl III
+  - member of the dīwān, integrating the new lands (from 1461)
+stats:
+  adm: 59
+  dip: 77
+  mil: 77
+note: >-
+  Of the Marīnid house of Fās; wife of Ismāʿīl III and mother of the Emperor Yūsuf II and of Mumina. In the
+  dīwān at her son's accession in August 1466, integrating the new lands (save of 31 August 1466).
+game:
+  id: 16793046
+  name: Tella

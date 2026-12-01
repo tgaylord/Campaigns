@@ -1,0 +1,197 @@
+date: '1466-08-31'
+title: The Death of Ismāʿīl
+summary: >-
+  From a save, Trent's screens and his account. In the first summer of peace the Emperor Ismāʿīl set out for
+  Makka. He never reached it. The pilgrimage failed, and on 1 August 1466, five days after the days of the
+  Ḥajj had passed, he died of old age at sixty-three; his own chancellor's notice called his reign one of
+  malevolent terror. His son Yūsuf, the admiral of the Gulf of Roses, took the throne as Yūsuf II, with his
+  son Ismāʿīl as heir, and the crown spent heavily to make the new reign secure. ʿAbd al-Jalīl came home with
+  the Gulf Stream charted. Negroponte was given to Athens, and Athens took the faith of its overlord. In
+  Europe the Emperor of the Germans, Baldwin of Bohemia, moved to take the crown of a Hungary that had almost
+  no army left.
+beats:
+  - id: 1466-05-19-a-son-for-ahmad-ibn-ismail
+    'on': '1466-05-19'
+    kind: birth
+    minor: true
+    what: A son, Saʿd, is born to the Emperor's son Aḥmad and his wife Umm al-Fatḥ
+    who:
+      - ahmad-ibn-ismail-ibn-muhammad
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 31 August 1466
+  - id: 1466-07-04-the-emperors-war-for-hungary
+    'on': '1466-07-04'
+    kind: world
+    what: >-
+      Baldwin, king of Bohemia and Emperor of the Germans, claims the throne of Hungary from King Róbert, who
+      wears the crowns of Naples and Croatia too. Hungary, stripped by the Turks and Mamlūks, has barely eight
+      hundred men under arms; Poland and the Pope stand with it
+    threads:
+      - bohemian-war-for-hungary
+      - europe
+    from:
+      - save
+      - told
+    cite: save of 31 August 1466; Trent's account
+    detail:
+      Bohemia: 96,374 men under arms; King Baldwin, born 1409, Emperor, on the throne since 1425
+      Hungary: 809 men; Naples 48,201; King Róbert, born 1442, king since 1458
+  - id: 1466-08-01-death-of-ismail
+    'on': '1466-08-01'
+    kind: death
+    what: >-
+      The Emperor Ismāʿīl, on a royal Ḥajj that will never reach Makka, dies of old age at sixty-three. His
+      chancellor's notice says his subjects can rest easier, his reign of malevolent terror over
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    threads:
+      - house
+    from:
+      - save
+      - seen
+      - told
+    cite: save of 31 August 1466; Trent's screens and account
+    detail:
+      the Ḥajj: set out in the peace of 1466; Trent's screen, "The Royal Ḥajj has failed, and will never reach Makka"
+      reigned: 1453 to 1466
+  - id: 1466-08-01-accession-of-yusuf-ii
+    'on': '1466-08-01'
+    kind: crown
+    what: >-
+      The admiral Yūsuf succeeds his father as Yūsuf II, at forty-four. His eldest son Ismāʿīl is heir; his
+      Malian wife Amie is consort; his mother Tella and his wife Muʾmina sit in the dīwān
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+      - ismail-ibn-yusuf-ibn-ismail
+      - amie-of-mali
+      - tella-of-fas
+      - mumina-bint-muslih-al-din
+    threads:
+      - house
+    from:
+      - save
+      - seen
+    cite: save of 31 August 1466; Trent's screens
+    detail:
+      the new Emperor: 66/59/52, an accomplished sailor; the chancellor praises his eye for detail and his skill in administration, and expects him to reform it and raise the taxes
+      the dīwān: Tella and Muʾmina in; Abū al-Ḥasan ʿAlī ibn Saʿd and Yūsuf ibn Aḥmad out
+      abroad: the royal marriages with the Mamlūks, Morocco and the Ottomans end with the old Emperor
+  - id: 1466-08-01-the-gulf-stream
+    'on': '1466-08-01'
+    kind: realm
+    minor: true
+    what: ʿAbd al-Jalīl al-Qubbāṣī returns from the Sea of Darkness with clear knowledge of the Gulf Stream
+    who:
+      - abd-al-jalil-al-qubbasi
+    where:
+      - western-ocean
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screen, August 1466
+  - id: 1466-08-18-negroponte-to-athens
+    'on': '1466-08-18'
+    kind: land
+    what: >-
+      The island county of Negroponte, a vassal of the crown, is taken in and given to Athens. In return the
+      dukes of Athens accept Islam, grudgingly
+    where:
+      - athens
+    threads:
+      - europe
+    from:
+      - save
+      - told
+    cite: save of 31 August 1466; Trent's account
+    detail:
+      Negroponte: six towns on Euboea, held by Athens from 18 August 1466
+      Athens: its faith Catholic in April, Sunni by August; Duke Ferdinand of the house of Barcelona, a Muslim; its people still Catholic Greeks
+  - id: 1466-08-31-buying-the-new-reign
+    'on': '1466-08-31'
+    kind: realm
+    what: >-
+      The crown spends heavily to secure the new reign's legitimacy; the treasury falls from 2,323 to 538.
+      The war armies are stood down, from sixty-one regiments to forty-two
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    from:
+      - save
+      - told
+    cite: saves of 30 April and 31 August 1466; Trent's account
+    detail:
+      income: 737 to 888 a month
+      in Kūba: three more towns, Cueiba, Hanabana and Sagua
+tellings:
+  - id: 0870-12-18-of-the-death-of-ismail
+    'on': '1466-08-01'
+    title: Of the Death of Ismāʿīl
+    book: book-of-the-golden-century
+    verse: '4:100'
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+      - yusuf-ibn-ismail-ibn-muhammad
+      - ismail-ibn-yusuf-ibn-ismail
+      - tella-of-fas
+    where:
+      - ishbiliyya
+    covers:
+      - 1466-08-01-death-of-ismail
+      - 1466-08-01-accession-of-yusuf-ii
+      - 1466-08-01-the-gulf-stream
+      - 1466-08-31-buying-the-new-reign
+    text: |
+      Once before, in 858, the Emperor [Ismāʿīl](person:ismail-ibn-muhammad-ibn-ismail) had set out to lead the pilgrims to Makka, leaving a regency behind him, and the caravan had failed and turned back before the winter was out. Since then he had not left the realm. He had sent envoys to Istanbul and armies over the Pyrenees and fleets to the ends of the Sea of Darkness, and had stayed in Ishbīliya to count them. In the spring of 870, with the Franks beaten and the league broken and the reserve of the realm down to its last few thousand men, he announced that he would try again.
+
+      The court took it for what it was: the act of a man who knew how he was spoken of. The Franks called him malevolent, and so, quietly, did his own subjects. He had banished whom he pleased and taxed what he liked, and won a war that no one else at court had believed could be won. He was sixty-three, and old for a Naṣrid.
+
+      The caravan never reached Makka. Somewhere on the long road east the royal Ḥajj broke down, and the days of the pilgrimage, the eighth of Dhū al-Ḥijja to the thirteenth, passed with the Emperor of al-Andalus still short of the Ḥaram. On the 18th he died, of nothing but his years. The chancellor's notice, read in every mosque of the realm, observed that his subjects could rest easier now that his reign of malevolent terror was over. Nobody was punished for it. Perhaps nobody was left who would have done the punishing.
+
+      His son [Yūsuf](person:yusuf-ibn-ismail-ibn-muhammad) took the throne the same day, as Yūsuf II: forty-four, the admiral who had sunk the Angevin squadron in the Gulf of Roses, the first Naṣrid to come to the throne from the deck of a ship. His mother [Tella](person:tella-of-fas) of the Marīnid house sat in his dīwān; his eldest son [Ismāʿīl](person:ismail-ibn-yusuf-ibn-ismail), twenty-seven and by every account the ablest of the family, was named heir. The new reign began by spending the treasury almost to the bottom, on gifts, on offices and on the loyalty of men who had feared the father and did not yet know the son. The armies of the war were stood down. And from the west ʿAbd al-Jalīl came home with a chart of the great current that runs through the Sea of Darkness, which would carry the new Emperor's ships to Kūba and back faster than any had sailed before.
+
+      *And whoever emigrates for the cause of God will find on the earth many locations and abundance. And whoever leaves his home as an emigrant to God and His Messenger and then death overtakes him, his reward has already become incumbent upon God. And God is ever Forgiving and Merciful.*
+    behind: |
+      **What the save shows.** The save of 31 August 1466: Ismāʿīl ibn Muḥammad died of old age on 1 August 1466; the ruler is Yūsuf (born 6 January 1422; 66/59/52; an accomplished sailor), the heir Ismāʿīl (born 10 November 1438; 79/76/47), son of Yūsuf by Muʾmina bint Muṣliḥ al-Dīn; the consort Amie of Mālī. Tella (born 1402, of the Marīnid house) and Muʾmina in the dīwān; Abū al-Ḥasan ʿAlī ibn Saʿd and Yūsuf ibn Aḥmad out. The royal marriages with the Mamlūks, Morocco and the Ottomans ended. Treasury 2,323 to 538; regiments 61 to 42; income 737 to 888 a month.
+
+      **From Trent's screens and account.** The Emperor departed on a royal Ḥajj in the midst of the peace; it was not to be, as he died on 1 August. *The Royal Ḥajj*: "The Royal Ḥajj has failed, and will never reach Makka." *Death*: died at 63, naturally of old age; "Our subjects can rest easier now knowing that his reign of malevolent terror is over." *A New Emperor!*: Yūsuf II, attention to detail and superior administrative skill, to reform the administration and maximise taxes. *Atlantic Gulf Stream Discovered*: ʿAbd al-Jalīl returned with clear knowledge of the Gulf Stream. The treasury spent on regaining legitimacy, a temporary imbalance.
+
+      **Invented colour.**
+      - Ismāʿīl not leaving the realm between the pilgrimages, and the court's reading of the second. The first attempt (September 1454 to February 1455, with a regency) is on record from the save of 24 June 1458.
+      - The caravan breaking down "on the long road east"; the Ḥajj days passing with him short of the Ḥaram (the dates are computed: 1 August 1466 is 18 Dhū al-Ḥijja 870 in the house reckoning).
+      - The notice read in the mosques, and no one punished for it.
+      - The gifts and offices bought with the treasury (Trent: spent on legitimacy).
+      - The Gulf Stream speeding the ships to Kūba.
+  - id: 0871-01-06-of-the-crown-of-hungary
+    'on': '1466-08-18'
+    title: Of the Crown of Hungary and the Duchy of Athens
+    book: book-of-the-franks
+    verse: '6:6'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    where:
+      - athens
+    covers:
+      - 1466-07-04-the-emperors-war-for-hungary
+      - 1466-08-18-negroponte-to-athens
+    text: |
+      Europe answered the Peace of Arbūna the way a pack answers the fall of its leader. The league that had been raised to contain al-Andalus had no sooner scattered than its members began to look at one another. Hungary had paid for the war with Vidin, with its Albanian lands and with nearly every soldier it had: by the summer of 870 King Róbert, who also wore the crowns of Naples and Croatia, had fewer than a thousand men under arms in the whole kingdom.
+
+      On 20 Dhū al-Qaʿda the Emperor of the Germans, Baldwin, king of Bohemia, an old man of fifty-seven with ninety-six thousand men behind him, claimed the throne of Hungary for himself. Poland and the Pope came in on Róbert's side, and the saints of Christendom were invoked on both. In Ishbīliya the dīwān read the reports with professional interest. The court did not need to do anything. The Franks were doing it for them.
+
+      The new Emperor did his own business closer to home. The little island county of Negroponte, off the coast of Athens, had been a vassal of the crown for a generation and a nuisance for most of it. On 6 Muḥarram 871 Yūsuf II took it in and gave it to the dukes of Athens, the Catalan house that had held the city for the crown since the days of his great-grandfather. The price was the dukes' faith. Duke Ferdinand, who had sat in his fortress through the Kyiv war and sent no one, accepted Islam, and with him the state of Athens, grudgingly. His Greek subjects stayed what they were. The Parthenon's bells, the court was assured, would ring a while longer.
+
+      *Have they not considered how many generations We destroyed before them which We had established upon the earth as We have not established you? And We sent rain from the sky upon them in showers and made rivers flow beneath them; then We destroyed them for their sins and brought forth after them a generation of others.*
+    behind: |
+      **What the save shows.** The save of 31 August 1466: a war begun 4 July 1466 by Bohemia on Hungary with the casus belli 'claim throne', Bohemia joined by Saxony, Brandenburg and its vassals, Hungary by Naples, Croatia, Poland, the Papal States and its vassals. Bohemia's King Baldwin (born 1409) holds the imperial crown; men under arms: Bohemia 96,374, Hungary 809, Naples 48,201. The union of Hungary, Naples and Croatia since 1337, under Róbert (born 1442). Negroponte no longer a subject; its six towns held by Athens from 18 August 1466; Athens's state faith Catholic in April 1466 and Sunni by August, its duke Ferdinand (born 1419, of the house of Barcelona) a Sunni; its people Catholic Greeks.
+
+      **From Trent's account.** Bohemia attempting to place its emperor on the throne of Hungary, and presumably the rest of the union with Croatia and Naples. Negroponte, the county island off Athens and also a vassal, annexed and granted to Athens, which in return agrees to convert, begrudgingly.
+
+      **Invented colour.**
+      - The court's "professional interest" and the saints invoked.
+      - Negroponte as a "nuisance"; the dukes holding Athens for the crown "since the days of his great-grandfather" (Athens has been a subject for a long time on record; the phrasing is the chronicle's).
+      - The Parthenon's bells (the Parthenon was a church in the period; the line is colour).
+questions:
+  - Did Athens's loyalty move with the conversion?

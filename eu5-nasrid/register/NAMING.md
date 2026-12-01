@@ -45,4 +45,7 @@ None.
 | — |  |  | Bayaquitiri | location |  | A town of the Baracoa settlement, held by 1466. |  |
 | — |  |  | Guanamacabibes | location |  | A town of the Havana settlement, held by 1466. |  |
 | — |  |  | South Camagüey | location |  | A town of the Camagüey settlement, held by 1466. |  |
+| — |  |  | Cueiba | location |  | A town of the Bayamo settlement, held by 1466. |  |
+| — |  |  | Hanabana | location |  | A town of the Havana settlement, held by 1466. |  |
+| — |  |  | Sagua | location |  | A town of the Baracoa settlement, held by 1466. |  |
 | — |  |  | Kabinda | province |  | Settlement on the Kongo coast, under way since 1456. |  |

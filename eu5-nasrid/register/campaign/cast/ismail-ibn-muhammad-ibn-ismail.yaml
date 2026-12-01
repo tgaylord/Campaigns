@@ -3,6 +3,7 @@ arabic: إسماعيل بن محمد
 house: Naṣrid
 tier: central
 born: '1402-10-04'
+died: '1466-08-01'
 father: muhammad-ibn-ismail-ibn-saad
 mother: magdalena-de-borja
 reigns:
@@ -11,7 +12,7 @@ reigns:
 roles:
   - heir of al-Andalus (1429–1453)
   - member of the dīwān (1429–1453)
-  - emperor and sultan of al-Andalus as Ismāʿīl III (from 1453)
+  - emperor and sultan of al-Andalus as Ismāʿīl III (1453–1466)
 traits:
   - deceitful
   - charismatic_negotiator
@@ -111,6 +112,8 @@ note: >-
   sultan Aqṭāy; and Khadīja, daughter of the Ottoman sultan Aḥmad. Children: Yūsuf (6 January 1422) by Tella,
   ʿĀʾisha (24 January 1422) by Khadīja, Jadīla (29 June 1422) by Ayaulym, Muʾmina (8 August 1424) by Tella
   (saves of 1423 and 1424).
+  He died of old age on 1 August 1466, at sixty-three, on a royal Ḥajj that never reached Makka, three
+  months after the Peace of Arbūna (save of 31 August 1466; Trent's screens).
 game:
   id: 16790180
   name: Ismail

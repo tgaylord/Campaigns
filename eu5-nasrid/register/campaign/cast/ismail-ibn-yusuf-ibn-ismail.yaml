@@ -1,0 +1,18 @@
+name: Ismāʿīl ibn Yūsuf ibn Ismāʿīl
+arabic: إسماعيل بن يوسف بن إسماعيل
+house: Naṣrid
+born: '1438-11-10'
+father: yusuf-ibn-ismail-ibn-muhammad
+mother: mumina-bint-muslih-al-din
+roles:
+  - heir of al-Andalus (from 1466)
+stats:
+  adm: 79
+  dip: 76
+  mil: 47
+note: >-
+  Eldest son of the Emperor Yūsuf II by Muʾmina bint Muṣliḥ al-Dīn; heir from his father's accession on
+  1 August 1466, at twenty-seven (save of 31 August 1466).
+game:
+  id: 94093
+  name: Ishmael

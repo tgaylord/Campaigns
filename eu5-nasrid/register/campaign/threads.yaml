@@ -131,6 +131,28 @@
     levies, sixty thousand at the start and sixteen thousand by 1465. In the east the Ottomans and Mamlūks
     tore through Hungary (Trent).
   game: 1st Andalusia–Anjou War
+- id: bohemian-war-for-hungary
+  kind: war
+  title: The Emperor's War for Hungary
+  state: open
+  from: '1466-07-04'
+  premise: >-
+    Three months after the Peace of Arbūna, the Holy Roman Emperor Baldwin, king of Bohemia, claims the throne
+    of Hungary from King Róbert, who also wears the crowns of Naples and Croatia. Hungary, stripped by the
+    Ottomans and Mamlūks, has barely eight hundred men under arms. Not al-Andalus's war; the court watches it.
+  sides:
+    attackers:
+      - Bohemia
+      - Saxony
+      - Brandenburg
+      - the Bohemian vassals
+    defenders:
+      - Hungary
+      - Naples
+      - Croatia
+      - Poland
+      - the Papal States
+      - the Hungarian and Neapolitan vassals
 - id: kyiv-war
   kind: war
   title: The Ottoman War on Kyiv

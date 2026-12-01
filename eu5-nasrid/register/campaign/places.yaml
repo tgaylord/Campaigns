@@ -780,6 +780,12 @@
   kind: location
   game: santiago_compostela
 # ---- New lands. Until a name is approved the site uses naming.gameName (see NAMING.md and SYSTEMS.md, "Naming new lands").
+- id: athens
+  name: Athīna
+  plain: Athens
+  arabic: أثينا
+  kind: location
+  game: athens
 - id: kaqa
   name: Kaqa
   plain: Jaca
@@ -963,6 +969,21 @@
   kind: location
   game: south_camaguey
   naming: { status: unnamed, gameName: South Camagüey, meaning: 'A town of the Camagüey settlement, held by 1466.' }
+- id: cueiba
+  name: Cueiba
+  kind: location
+  game: cueiba
+  naming: { status: unnamed, gameName: Cueiba, meaning: 'A town of the Bayamo settlement, held by 1466.' }
+- id: hanabana
+  name: Hanabana
+  kind: location
+  game: hanabana
+  naming: { status: unnamed, gameName: Hanabana, meaning: 'A town of the Havana settlement, held by 1466.' }
+- id: sagua
+  name: Sagua
+  kind: location
+  game: sagua
+  naming: { status: unnamed, gameName: Sagua, meaning: 'A town of the Baracoa settlement, held by 1466.' }
 - id: bahamas
   name: Ilhas Baixas
   plain: the Bahamas
