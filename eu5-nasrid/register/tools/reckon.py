@@ -224,6 +224,15 @@ else:
             by = {}
             for k in sorted(ks): by.setdefault((realm['locations'].get(k) or P['realm']['locations'].get(k) or {}).get('province', '?').replace('_province', '').replace('_', ' ').title(), []).append(place_txt(k))
             add('Land', f'- {label} {len(ks)} town{"s" if len(ks) != 1 else ""}: ' + '; '.join(f'{prov} ({", ".join(v[:6])}{", …" if len(v) > 6 else ""})' for prov, v in by.items()))
+    # new lands far from the old frame, with no entry in places.yaml yet, are listed for naming
+    try:
+        frame = set(json.load(open(os.path.join(DATA, 'map', 'strait-region.json')))['locations'])
+    except Exception:
+        frame = set()
+    named = {p.get('game') for p in Y('places.yaml')}
+    far = [k for k in sorted(ln - lp) if frame and k not in frame and k not in named]
+    if far:
+        todo.append('New lands to name (see SYSTEMS.md, "Naming new lands"): ' + ', '.join(f'{place_txt(k)} (`{k}`, {(realm["locations"][k].get("province") or "").replace("_province", "").replace("_", " ")})' for k in far) + '. Add each to places.yaml with `naming: {status: unnamed, gameName: …}` and propose names to Trent.')
     if country.get('capital') != P['country'].get('capital'): add('Land', f'- The capital moved from {place_txt(P["country"].get("capital") or "?")} to {place_txt(country["capital"])}.')
     sn, sp = E.get('subjects') or {}, P.get('subjects') or {}
     for t in sn.keys() - sp.keys(): add('Land', f'- New subject: {tagname(t)} ({sn[t]["type"].replace("_", " ")}, since {iso(sn[t].get("since"))}).')

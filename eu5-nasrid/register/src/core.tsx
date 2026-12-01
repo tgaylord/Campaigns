@@ -10,7 +10,7 @@ export type Reckoning = { world?: { rank?: number; points?: number; top: [string
 export type WarSide = { date: string; f: number; fs: number; e: number; es: number; n: number[] };
 export type Data = {
   campaign: { map?: { story?: number[]; wide?: number[]; towns?: number[]; rivals?: { name: string; tags: string[]; color: string[] }[] }; title: string; arabic?: string; subtitle: string; game: string; player: string; start: string; measures: { key: string; label: string; format?: string }[]; kinds: Record<string, { label: string; tone: string }>; tones: Record<string, string>; from: Record<string, string>; eras: { arabic?: string; id: string; title: string; from: string; to?: string; summary?: string }[] };
-  threads: Thread[]; cast: Record<string, Person>; places: Record<string, { name: string; plain?: string }>; reckonings: Reckoning[]; beats: Beat[]; tellings: Telling[];
+  threads: Thread[]; cast: Record<string, Person>; places: Record<string, { name: string; plain?: string; unnamed?: boolean }>; reckonings: Reckoning[]; beats: Beat[]; tellings: Telling[];
   outlines: Record<string, { o: number; s: number; a: number; as: number; r: number[]; rs: number[]; rn: string[] }>;
   warmaps: Record<string, { before: WarSide; after: WarSide; open: boolean }>; shapes: string[]; land: string;
   neighbours: Record<string, [string, number, number, number][]>; mosaic: { towns: number[][]; frames: Record<string, number[]> };

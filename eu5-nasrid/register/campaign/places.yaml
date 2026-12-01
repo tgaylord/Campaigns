@@ -779,3 +779,53 @@
   arabic: شنت ياقب
   kind: location
   game: santiago_compostela
+# ---- New lands. Until a name is approved the site uses naming.gameName (see NAMING.md and SYSTEMS.md, "Naming new lands").
+- id: western-ocean
+  name: the Western Ocean
+  kind: sea
+  naming:
+    status: unnamed
+    gameName: the Atlantic
+    meaning: The ocean ʿAbd al-Jalīl crossed in 1457–1458. The court has called it the Western Ocean so far; the expedition's own title.
+- id: cuba
+  name: Cuba
+  kind: island
+  naming:
+    status: unnamed
+    gameName: Cuba
+    meaning: The great island of the first settlements (1458). Settlements under way at Havana, Morón, Camagüey, Bayamo and Baracoa.
+- id: havana
+  name: Havana
+  kind: province
+  game: havana_province
+  naming: { status: unnamed, gameName: Havana }
+- id: moron
+  name: Morón
+  kind: province
+  game: moron_province
+  naming: { status: unnamed, gameName: Morón }
+- id: camaguey
+  name: Camagüey
+  kind: province
+  game: camaguey_province
+  naming: { status: unnamed, gameName: Camagüey }
+- id: bayamo
+  name: Bayamo
+  kind: province
+  game: bayamo_province
+  naming: { status: unnamed, gameName: Bayamo }
+- id: baracoa
+  name: Baracoa
+  kind: province
+  game: baracoa_province
+  naming: { status: unnamed, gameName: Baracoa }
+- id: bahamas
+  name: the Bahamas
+  kind: province
+  game: bahamas_province
+  naming: { status: unnamed, gameName: the Bahamas, meaning: Settlement under way since 1458. }
+- id: kabinda
+  name: Kabinda
+  kind: province
+  game: kabinda_province
+  naming: { status: unnamed, gameName: Kabinda, meaning: 'Settlement on the Kongo coast, under way since 1456.' }

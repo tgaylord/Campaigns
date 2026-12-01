@@ -51,7 +51,7 @@ function BeatRow({ b, year }: { b: Beat; year?: boolean }) {
       <div className="b-more">
         <p className="b-when">{formatHijri(b.on)}, {formatWestern(b.on)}</p>
         {!!b.who?.length && <p><span className="lab">Who</span>{b.who.map((w, i) => <span key={w}>{i ? ", " : ""}<Who id={w} /></span>)}</p>}
-        {!!b.where?.length && <p><span className="lab">Where</span>{b.where.map((w) => D.places[w]?.name ?? w).join(", ")}</p>}
+        {!!b.where?.length && <p><span className="lab">Where</span>{b.where.map((w) => (D.places[w]?.name ?? w) + (D.places[w]?.unnamed ? " (not yet named)" : "")).join(", ")}</p>}
         {!!b.threads?.length && <p><span className="lab">Threads</span>{b.threads.map((t, i) => <span key={t}>{i ? ", " : ""}<a href={`#thread-${t}`}>{threadById.get(t)?.title}</a></span>)}</p>}
         {detail.length > 0 && (
           <dl>{detail.map(([k, v]) => <div key={k}><dt>{k.replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase()}</dt><dd>{typeof v === "object" ? Object.entries(v as object).map(([a, c]) => `${a}: ${typeof c === "object" ? JSON.stringify(c) : c}`).join("; ") : String(v)}</dd></div>)}</dl>
