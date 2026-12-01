@@ -833,6 +833,36 @@
   kind: province
   game: baracoa_province
   naming: { status: unnamed, gameName: Baracoa }
+- id: guaniguanico
+  name: Guaniguanico
+  kind: location
+  game: guaniguanico
+  naming: { status: unnamed, gameName: Guaniguanico, meaning: 'A town of the Havana settlement, held by 1462.' }
+- id: marien-cuba
+  name: Marién
+  kind: location
+  game: marien_cuba
+  naming: { status: unnamed, gameName: Marién, meaning: 'A town of the Havana settlement, held by 1462.' }
+- id: guamuhaya
+  name: Guamuhaya
+  kind: location
+  game: guamuhaya
+  naming: { status: unnamed, gameName: Guamuhaya, meaning: 'The town of the Morón settlement, held by 1462.' }
+- id: mabuya
+  name: Mabuya
+  kind: location
+  game: mabuya
+  naming: { status: unnamed, gameName: Mabuya, meaning: 'The town of the Camagüey settlement, held by 1462.' }
+- id: guantanamo
+  name: Guantánamo
+  kind: location
+  game: guantanamo
+  naming: { status: unnamed, gameName: Guantánamo, meaning: 'The town of the Baracoa settlement, held by 1462.' }
+- id: guanima
+  name: Guanima
+  kind: location
+  game: guanima
+  naming: { status: unnamed, gameName: Guanima, meaning: 'The town of the Ilhas Baixas settlement, held by 1462.' }
 - id: bahamas
   name: Ilhas Baixas
   plain: the Bahamas

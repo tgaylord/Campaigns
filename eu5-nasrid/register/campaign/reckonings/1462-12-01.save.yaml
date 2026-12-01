@@ -23,9 +23,9 @@ court:
   - who: abu-al-hasan-ali-ibn-saad-ibn-ahmad
     seat: Assimilating the new lands
   - who: ahmad-ibn-muhammad-ibn-ismail
-    seat: Send people to colonial charter
+    seat: Sending settlers to the colonies
   - who: umm-al-fath-bint-muhammad
-    seat: Send people to colonial charter
+    seat: Sending settlers to the colonies
   - who: shams-bint-muhammad
     seat: Promoting Andalusī culture
   - who: ahmad-ibn-ismail-ibn-muhammad
@@ -33,6 +33,8 @@ court:
   - who: yusuf-ibn-ahmad-ibn-muhammad
     seat: Integrating the new lands
 standing:
+  wars:
+  - kyiv-war
   allies:
   - Mamluks
   - Morocco

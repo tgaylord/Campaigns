@@ -68,6 +68,50 @@
     Won in 1450 and kept under the crown with a governor at Palermo. Ismāʿīl, who once argued for a ṭāʾifa,
     keeps the governor in 1453, tolerates the island's traditions and confirms many of its laws. Naples holds
     a claim across the strait of Messina.
+- kind: story
+  id: yusufs-claim
+  title: Yūsuf's claim
+  state: open
+  from: '1462-12-01'
+  premise: >-
+    Yūsuf ibn Muḥammad, the Emperor's half-brother and the realm's most admired leader, brought to court in
+    1456 despite the court's fears. In December 1462 his following demands that Ismāʿīl abdicate in his
+    favour, and the Emperor refuses.
+- id: kyiv-war
+  kind: war
+  title: The Ottoman War on Kyiv
+  state: open
+  from: '1461-01-05'
+  premise: >-
+    The Ottomans' war for a province (the casus belli 'conquer province', backed by their assembly) against
+    Wallachia, Kyiv and their friends. Al-Andalus, their ally since 1459, is called in two days later with
+    its ṭāʾifas, and sends no one.
+  sides:
+    attackers:
+      - Ottomans
+      - al-Andalus
+      - Taifa of León
+      - Aragon
+      - Taifa of Galicia
+      - Taifa of Burgos
+      - Taifa of Pamplona
+      - Cape Verde
+    defenders:
+      - Wallachia
+      - Kyiv
+      - Novogrudok
+      - Circassia
+      - Khadzhibey
+      - Yelanets
+      - Roslavl
+      - Lahoysk
+      - Orhei
+      - Mohyliv
+      - Dubrovytsia
+  note: >-
+    Al-Andalus joined on 7 January 1461 (Trent dates it 6 March 1461), but no part of the realm fought, not
+    even Athens, still restless (loyalty 43 of 100) in its fortress (Trent). Ten battles to July 1462, all in
+    the east. Over by February 1463 (Trent).
 - id: galician-nobles-war
   kind: war
   title: The Galician Nobles' War

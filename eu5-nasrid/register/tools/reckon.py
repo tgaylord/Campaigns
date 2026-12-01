@@ -135,6 +135,7 @@ allies = sorted({t['second'] if t['first'] == TAG else t['first'] for t in E.get
 wars = []
 for w in E.get('wars', []):
     if w.get('ended'): continue
+    if not any(x['tag'] == TAG and x.get('status') != 'Potential' for x in w['participants']): continue  # called, never joined
     th = next((t for t in threads if t.get('kind') == 'war' and t.get('from') == iso(w['start'])), None)
     if th: wars.append(th['id'])
     else: todo.append(f'A war begun on {iso(w["start"])} ({w.get("casus_belli")}) has no thread. Add one to threads.yaml with `kind: war` and `from: {iso(w["start"])}`, then run this again.')
@@ -291,11 +292,12 @@ else:
 
     # war and peace
     wn = {w['id']: w for w in E.get('wars', [])}; wp = {w['id']: w for w in P.get('wars', [])}
-    side = lambda w, s: ', '.join(tagname(x['tag']) for x in w['participants'] if x['side'] == s)[:300]
+    side = lambda w, s: ', '.join(tagname(x['tag']) for x in w['participants'] if x['side'] == s and x.get('status') != 'Potential')[:300]
+    called = lambda w: ' Al-Andalus was called to it but has not joined.' if any(x['tag'] == TAG and x.get('status') == 'Potential' for x in w['participants']) else ''
     thread_of = lambda w: next((t.get('title') or t['id'] for t in threads if t.get('kind') == 'war' and t.get('from') == iso(w['start'])), None)
     for i, w in wn.items():
         label = thread_of(w) or f'the war begun {iso(w["start"])}'
-        if i not in wp: add('War and peace', f'- A new war, begun {iso(w["start"])} ({w.get("casus_belli")}): {side(w, "Attacker")} against {side(w, "Defender")}.')
+        if i not in wp: add('War and peace', f'- A new war, begun {iso(w["start"])} ({w.get("casus_belli")}): {side(w, "Attacker")} against {side(w, "Defender")}.{called(w)}')
         if w.get('ended') and not (wp.get(i) or {}).get('ended'): add('War and peace', f'- Ended {iso(w.get("end"))}: {label}.')
         nb = [b for b in w.get('battles') or [] if since(b[1])]
         if nb: add('War and peace', f'- {len(nb)} battle{"s" if len(nb) != 1 else ""} in {label}: ' + ', '.join(f'{iso(b[1])}' for b in sorted(nb, key=lambda b: iso(b[1]))[:14]) + (', …' if len(nb) > 14 else '') + '. Their sides and losses are in the extracted file.')

@@ -1,0 +1,198 @@
+date: '1460-08-10'
+title: The Turkish Alliance and the Council Halls
+summary: >-
+  From a save and Trent's account. On 7 March 1459, the week after Qūnka was folded into the crown, an envoy
+  went to Istanbul to propose an alliance, and the Ottomans accepted: the fourth great Muslim power joined to
+  al-Andalus, beside the Mamlūks, Morocco and Tunis. In June 1460 council halls were raised in el-Ušbuna,
+  Ṭulayṭula, Barshalūna and three towns of Sicily, seats for the crown's officials in the far provinces. The
+  building cost the treasury: it fell from 979 to 442. Muḥammad ibn Yūsuf, the old Emperor's cousin, died at
+  seventy. On 1 August the Angevins renewed their claim of conquest on al-Andalus, and its mastery of Europe
+  stood at 64 of the 75 that would free the Grand Alliance to strike.
+beats:
+  - id: 1459-03-07-the-ottoman-alliance
+    'on': '1459-03-07'
+    kind: world
+    what: >-
+      An envoy goes to Istanbul to propose an alliance, and the Ottomans accept. With the Mamlūks, Morocco and
+      Tunis, al-Andalus is now allied to every great Muslim power on the sea
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    threads:
+      - grand-alliance
+      - europe
+    from:
+      - told
+      - save
+    cite: Trent's account; save of 10 August 1460
+    detail:
+      before: an envoy had been cultivating the Ottoman court since December 1454; the two houses have been kin by marriage since 1421
+      allies: the Mamlūks (since 1367), Morocco, Tunis and the Ottomans
+  - id: 1459-08-25-a-son-for-the-king-of-banbaluna
+    'on': '1459-08-25'
+    kind: birth
+    minor: true
+    what: A son, Yūsuf, is born to Abū al-Ḥasan ʿAlī, king of Banbalūna, and his wife ʿĀʾisha
+    who:
+      - abu-al-hasan-ali-of-banbaluna
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 10 August 1460
+  - id: 1459-09-20-a-son-for-abd-al-jalil
+    'on': '1459-09-20'
+    kind: birth
+    minor: true
+    what: A son, Faḍl, is born to ʿAbd al-Jalīl al-Qubbāṣī, who crossed the Sea of Darkness, and his wife Maryam
+    who:
+      - abd-al-jalil-al-qubbasi
+    threads:
+      - voyages
+    from:
+      - save
+    cite: save of 10 August 1460
+  - id: 1459-11-13-a-son-for-lubna
+    'on': '1459-11-13'
+    kind: birth
+    minor: true
+    what: >-
+      A son, Muḥammad, is born to the Emperor's daughter Lubnā and her husband Aḥmad, son of the Emperor's
+      half-brother Yūsuf
+    who:
+      - lubna-bint-ismail-ibn-muhammad
+      - yusuf-ibn-muhammad-ibn-ismail
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 10 August 1460
+  - id: 1460-02-16-a-daughter-for-ahmad-ibn-ismail
+    'on': '1460-02-16'
+    kind: birth
+    minor: true
+    what: >-
+      A daughter, ʿĀʾisha, is born to the Emperor's son Aḥmad and his wife Umm al-Fatḥ, daughter of the
+      Emperor's half-brother Yūsuf
+    who:
+      - ahmad-ibn-ismail-ibn-muhammad
+      - yusuf-ibn-muhammad-ibn-ismail
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 10 August 1460
+  - id: 1460-06-03-the-council-halls
+    'on': '1460-06-03'
+    kind: realm
+    what: >-
+      Council halls are raised in el-Ušbuna, Ṭulayṭula, Barshalūna, Balarm, Cefalù and Messina, seats for the
+      crown's officials, to carry the administration's hand into the far provinces. More are planned
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    where:
+      - al-ushbuna
+      - tulaytula
+      - barshaluna
+    threads:
+      - sicily
+      - towns
+    from:
+      - told
+      - save
+    cite: Trent's account; save of 10 August 1460
+    detail:
+      in the save: six council halls built since March 1459
+      the cost: 28 building levels in seventeen months (granaries, markets, orchards, fibre farms, guilds); the treasury fell from 979 to 442
+  - id: 1460-07-11-death-of-muhammad-ibn-yusuf
+    'on': '1460-07-11'
+    kind: death
+    minor: true
+    what: Muḥammad ibn Yūsuf, the old Emperor's cousin, once of the dīwān, dies of old age at seventy
+    who:
+      - muhammad-ibn-yusuf-ibn-faraj
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 10 August 1460
+  - id: 1460-07-26-a-daughter-for-saad-ibn-ahmad
+    'on': '1460-07-26'
+    kind: birth
+    minor: true
+    what: A daughter, ʿĀʾisha, is born to Saʿd, son of Aḥmad ibn Ismāʿīl
+    who:
+      - saad-ibn-ahmad-ibn-ismail
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 10 August 1460
+  - id: 1460-08-01-the-angevin-claim-renewed
+    'on': '1460-08-01'
+    kind: world
+    what: The Angevins renew their claim to make war on al-Andalus for conquest
+    threads:
+      - grand-alliance
+    from:
+      - save
+    cite: save of 10 August 1460
+    detail:
+      the meters: al-Andalus's mastery of Europe 63.6 (31.3 in March 1459), of the seas 35.8 (57.2); the league may declare war at 75 on either
+  - id: 1460-08-10-toward-free-subjects
+    'on': '1460-08-10'
+    kind: realm
+    minor: true
+    what: The realm's temper moves further toward free subjects and away from serfdom
+    threads:
+      - estates
+    from:
+      - save
+    cite: saves of 2 March 1459 and 10 August 1460
+    detail:
+      serfdom against free subjects: 40.3 to 49.9
+tellings:
+  - id: 0864-10-22-of-the-turkish-alliance-and-the-council-halls
+    'on': '1460-08-10'
+    title: Of the Turkish Alliance and the Council Halls
+    book: book-of-the-franks
+    verse: '5:2'
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+      - muhammad-ibn-yusuf-ibn-faraj
+    where:
+      - ishbiliyya
+      - al-ushbuna
+      - tulaytula
+      - barshaluna
+    covers:
+      - 1459-03-07-the-ottoman-alliance
+      - 1460-06-03-the-council-halls
+      - 1460-07-11-death-of-muhammad-ibn-yusuf
+      - 1460-08-01-the-angevin-claim-renewed
+    text: |
+      When the Angevin king called his league together against al-Andalus, the Emperor [Ismāʿīl](person:ismail-ibn-muhammad-ibn-ismail) had said that two could play at outflanking, and sent a man to Istanbul. For four years the man had kept up the friendship: gifts, letters, the memory of the marriage that had joined the two houses in 824. On 2 Jumādā al-Ūlā 863, a week after Qūnka was folded into the crown, a second envoy went east with a plain proposal, an alliance, and the Ottoman sultan accepted it.
+
+      The dīwān counted what it now had. The Mamlūks of Miṣr had stood with al-Andalus for ninety years. Morocco and Tunis held the Maghrib, from the Ocean to the narrows of Sicily. The Ottomans held the straits of the east and a fleet that could reach Italy. If the Franks of the league came south, they would find every Muslim power on the sea on the other side.
+
+      The Emperor did not trust alliances to keep a realm. On 13 Shaʿbān 864 he opened council halls in six cities at the edges of his rule: [el-Ušbuna](place:al-ushbuna) on the Ocean, [Ṭulayṭula](place:tulaytula) in the middle march, [Barshalūna](place:barshaluna) at the foot of the Pyrenees, and Balarm, Cefalù and Messina in Sicily. They were to be seats for the crown's officials, where a governor's clerks could hear a case or count a tax without a letter going to [Ishbīliya](place:ishbiliyya) and back. More would follow in the far places of the empire. The halls and the granaries and markets built beside them cost the treasury more than half of what it held.
+
+      On 22 Ramaḍān [Muḥammad ibn Yūsuf](person:muhammad-ibn-yusuf-ibn-faraj) died, at seventy. He had sat in the dīwān of the Emperor Muḥammad forty years before, and he was among the last of that court still living. Three weeks later, on 13 Shawwāl, the Angevin king put his claim of conquest on record again. In Ishbīliya the clerks noted it, as they had the first time.
+
+      *And cooperate in righteousness and piety, but do not cooperate in sin and aggression. And fear God; indeed, God is severe in penalty.*
+    behind: |
+      **What the save shows.** This note draws on the saves of 2 March 1459 and 10 August 1460.
+      - *The Ottomans:* allied to al-Andalus from 7 March 1459. Relations had been improving since 18 December 1454; the royal marriage between the houses dates from 1421 (824 AH). Allies now: the Mamlūks, Morocco, the Ottomans, Tunis.
+      - *Building:* council hall +6, granary +5, marketplace +3, fruit orchard +3, fibre crops farm +3, cloth guild +2, clay pit +2, and five more; 28 levels in all. Treasury 979 to 442 (about 2,300 beyond running costs).
+      - *Muḥammad ibn Yūsuf* (born 21 November 1389) died of old age, 11 July 1460. He sat in the dīwān from 1405 to 1429.
+      - *The Angevins:* their conquest claim on al-Andalus ended and was made again on 1 August 1460. In the Golden Century situation, al-Andalus's European dominance is 63.6 (31.3 in March 1459) and its colonial dominance 35.8 (57.2).
+      - *Also:* births to the king of Banbalūna, to ʿAbd al-Jalīl al-Qubbāṣī, to Lubnā, to Aḥmad ibn Ismāʿīl and to Saʿd ibn Aḥmad. Two of the children are grandchildren of both the Emperor and his half-brother Yūsuf. Society moved toward free subjects (40.3 to 49.9). Stability 47.7 to 48.5.
+
+      **From Trent's account.** The envoy to the Ottomans and their acceptance, 7 March 1459. The council halls in Lisbon, Toledo, Barcelona, Palermo, Cefalù and Messina, 3 June 1460, as places for local officials and to extend the administration's control, with more expected in far-flung parts of the empire.
+
+      **Invented colour.**
+      - The first envoy's four years of gifts and letters, and the second envoy's "plain proposal".
+      - The dīwān's count of the allies and what the Ottoman fleet could reach.
+      - What a council hall was for in practice (hearing cases, counting taxes without a letter to the capital).
+      - Muḥammad ibn Yūsuf as among the last of the old court.
+questions:
+  - The council halls cost the treasury more than half of what it held. Was that the plan, or did the building run ahead of the money?

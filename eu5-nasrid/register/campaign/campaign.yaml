@@ -21,10 +21,20 @@ save:
     stabilize_country: Stabilising the country
     promote_religion: Promoting the faith
     assimilate_area: Assimilating the new lands
+    send_people_to_colonial_charter: Sending settlers to the colonies
   words:
     judaism: Jewish
   names:
     ABA75: the Galician nobles
+    ABA05: Būna
+    AAA01: Qusanṭīna
+    ABA24: Khadzhibey
+    AAA15: Yelanets
+    ABA35: Roslavl
+    ACA13: Lahoysk
+    ABA72: Orhei
+    ACA14: Mohyliv
+    ABA95: Dubrovytsia
     VAL: Valencia
     MUC: Murcia
     ALV: Taifa of the Algarve

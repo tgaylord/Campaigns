@@ -24,4 +24,10 @@ None.
 | — |  |  | Camagüey | province |  |  |  |
 | — |  |  | Bayamo | province |  |  |  |
 | — |  |  | Baracoa | province |  |  |  |
+| — |  |  | Guaniguanico | location |  | A town of the Havana settlement, held by 1462. |  |
+| — |  |  | Marién | location |  | A town of the Havana settlement, held by 1462. |  |
+| — |  |  | Guamuhaya | location |  | The town of the Morón settlement, held by 1462. |  |
+| — |  |  | Mabuya | location |  | The town of the Camagüey settlement, held by 1462. |  |
+| — |  |  | Guantánamo | location |  | The town of the Baracoa settlement, held by 1462. |  |
+| — |  |  | Guanima | location |  | The town of the Ilhas Baixas settlement, held by 1462. |  |
 | — |  |  | Kabinda | province |  | Settlement on the Kongo coast, under way since 1456. |  |

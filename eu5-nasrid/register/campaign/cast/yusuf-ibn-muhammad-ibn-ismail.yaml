@@ -7,6 +7,7 @@ mother: jadila-bint-saad-ibn-faraj
 roles:
   - the Emperor Ismāʿīl's half-brother, at Gharnāṭa
   - prominent leader, invited to serve the realm (from 1456)
+  - pretender to the throne (from 1462)
 traits:
   - prominent_leader
 stats:
@@ -20,12 +21,21 @@ drives:
       those around the Emperor. Ismāʿīl brings him closer to the court anyway.
     by: trent
     source: Trent's screen of 1 December 1456
+  - from: '1462-12-01'
+    text: >-
+      His following has grown until it rivals the Emperor's own; his supporters demand that Ismāʿīl abdicate in
+      his favour or face war. The Emperor refuses.
+    by: trent
+    source: Trent's screen and account of 1 December 1462
 note: >-
   Son of the Emperor Muḥammad by the lady Jadīla, born 10 July 1416; full brother of Umm al-Fatḥ and Fāṭima,
   half-brother of the Emperor Ismāʿīl and of Aḥmad. Lives at Gharnāṭa; two wives, nine children. On 1 December
   1456 the Emperor invited him to serve, and he holds the distinction of a prominent leader for life (+10 war,
   +5% morale to the armies), though the court expects his ambition to turn against the throne. (Trent's
-  screens of 1 December 1456; save of 2 January 1457)
+  screens of 1 December 1456; save of 2 January 1457) On 1 December 1462 it does: a pretenders' faction in his
+  name demands Ismāʿīl's abdication, and the Emperor refuses (Trent's screen; save of 1 December 1462). Two of
+  his children are married into the Emperor's line: his son Aḥmad to the Emperor's daughter Lubnā, and his
+  daughter Umm al-Fatḥ to the Emperor's son Aḥmad.
 game:
   id: 33573236
   name: Joseph
