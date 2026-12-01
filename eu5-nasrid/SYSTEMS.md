@@ -307,3 +307,32 @@ The Register is a second site for this campaign, built to replace the Chronicle 
 - Whether the Register replaces the Chronicle, and if so when its branch is merged and which site the Pages address serves.
 - Whether its generic parts move to `shared/` as a base for other campaigns. That needs Trent's approval and a transition doc (§9).
 
+
+---
+
+## 12. Naming new lands
+
+From 1462 the realm is settling lands across the ocean and on the African coasts, and they need names (Trent, November 2026). The habit follows the Iberian crowns of the age: some places get wholly new names, some keep a native name altered in the settlers' mouths, and some are named for the explorers, rulers, consorts and princes who sent or found them. The game supplies names of its own for many places; the campaign keeps or overrides them case by case.
+
+### How a place gets its name
+
+1. When a save or Trent's account shows a new land, Claude adds it to `register/campaign/places.yaml` with `naming: { status: unnamed, gameName: … }`. Until it is named, the Register uses the game's name and marks it "not yet named". `reckon.py` lists new lands outside the home map's frame under *To settle by hand*, so none is missed.
+2. Claude proposes one to three names, each with its form, language, meaning and reason, and sets `status: proposed`. A proposed name never reaches the site or the story.
+3. Trent approves, picks or changes one. The place becomes `status: approved`, with the date decided. From then on the story uses that name, and a telling can mark the naming itself when it matters.
+
+### The forms (`naming.how`)
+
+- **new:** a wholly new name, descriptive or devotional, in the manner of al-Jazīra al-Khaḍrāʾ or al-Manṣūra.
+- **adapted:** a native name taken into the settlers' speech, as Santarém became Shantarīn.
+- **honour:** named for a person, recorded as `after: <cast id>`: an explorer, the Emperor, a consort, a prince. Arabic names of this kind usually take the pattern al-Ismāʿīliyya, Madīnat al-Zahrāʾ.
+- **game:** the game's name kept by choice.
+- **kept:** a name the realm already used.
+
+### Language (`naming.language`)
+
+Arabic is the norm, recorded with full-diacritic transliteration (`name`) and Arabic script (`arabic`), as everywhere else in the campaign. Portuguese and Catalan names mix in, in proportion to those peoples' weight among the burghers and explorers who carry the settlement (Trent, November 2026): a Portuguese or Catalan captain may name a cape or a harbour in his own tongue, and the court may let it stand. Such a name records its language, and may give an Arabic-script spelling as the court's clerks would write it. Castilian and native names are possible too, recorded the same way.
+
+### Where it lives
+
+- `register/campaign/places.yaml` is the record: one entry per place, with `naming` (status, how, language, after, meaning, gameName, decided).
+- `register/NAMING.md` is generated from it on every build: named, proposed and not-yet-named lands in three tables. Edit `places.yaml`, never `NAMING.md`.
