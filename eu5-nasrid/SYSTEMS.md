@@ -336,3 +336,4 @@ Arabic is the norm, recorded with full-diacritic transliteration (`name`) and Ar
 
 - `register/campaign/places.yaml` is the record: one entry per place, with `naming` (status, how, language, after, meaning, gameName, decided).
 - `register/NAMING.md` is generated from it on every build: named, proposed and not-yet-named lands in three tables. Edit `places.yaml`, never `NAMING.md`.
+- **The standing armies are named the same way** (Trent, November 2026), as `places.yaml` entries with `kind: army` and the save's name (`Jayš 4`) as `game` and `gameName`. The first two, named for the great Andalusī field victories over the northern kings: Jayš 5 is **Jaysh al-Zallāqa** (جيش الزلاقة) and Jayš 4 is **Jaysh al-Arak** (جيش الأرك). Both are fully professional (Trent).
