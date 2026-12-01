@@ -1,0 +1,88 @@
+# Written by tools/reckon.py from the save of 1466-04-25. Do not edit: run the tool again,
+# or override a value in 1466-04-25.yaml beside this file.
+date: '1466-04-25'
+source:
+  save: SP_ADU_1466_04_25
+  game: 1.4.9
+realm:
+  towns: 341
+  souls: 6291254
+  treasury: 2323
+  income: 736.6
+  expenses: 796.6
+  stability: 45.1
+  prestige: 94
+  regiments: 61
+  ships: 153
+  manpower: 5804
+court:
+  ruler: ismail-ibn-muhammad-ibn-ismail
+  heir: yusuf-ibn-ismail-ibn-muhammad
+  capital: ishbiliyya
+  council:
+  - who: abu-al-hasan-ali-ibn-saad-ibn-ahmad
+    seat: Assimilating the new lands
+  - who: umm-al-fath-bint-muhammad
+    seat: Sending settlers to the colonies
+  - who: shams-bint-muhammad
+    seat: Promoting Andalusī culture
+  - who: ahmad-ibn-ismail-ibn-muhammad
+    seat: Developing the provinces
+  - who: yusuf-ibn-ahmad-ibn-muhammad
+    seat: Integrating the new lands
+standing:
+  allies:
+  - Mamluks
+  - Morocco
+  - Tunis
+  subjects:
+  - Aragon (taifa)
+  - Taifa of León (taifa)
+  - Taifa of Burgos (taifa)
+  - Taifa of Pamplona (taifa)
+  - Taifa of Galicia (taifa)
+  - Cape Verde (colonial nation)
+  - Athens (vassal)
+  - Negroponte (vassal)
+  estates:
+  - name: Crown
+  - name: Nobility
+    mood: 40
+  - name: ʿUlamāʾ
+    mood: 50
+  - name: Burghers
+    mood: 65
+  - name: Commoners
+    mood: 57
+  - name: Dhimmī
+    mood: 50
+peoples:
+  cultures:
+    Portuguese: 1443037
+    Andalusi: 1439486
+    Catalan: 836899
+    Castilian: 696951
+    Gascon: 479609
+    Sicilian: 428748
+  faiths:
+    Catholic: 3362203
+    Sunni: 2615699
+    Jewish: 230222
+    Orthodox: 43879
+    Guanche_religion: 30971
+map:
+  ours:
+  - GRA
+  subjects:
+  - ARA
+  - ABA42
+  - ABA49
+  - ABA55
+  - GLC
+  - AAA52
+  - ATH
+  - NEG
+  allies:
+  - MAM
+  - MOR
+  - TUN
