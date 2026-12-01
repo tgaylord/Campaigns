@@ -1,0 +1,92 @@
+# Written by tools/reckon.py from the save of 1462-12-01. Do not edit: run the tool again,
+# or override a value in 1462-12-01.yaml beside this file.
+date: '1462-12-01'
+source:
+  save: SP_ADU_1462_12_01
+  game: 1.4.9
+realm:
+  towns: 304
+  souls: 5390606
+  treasury: 3550
+  income: 851.0
+  expenses: 710.5
+  stability: 49.9
+  prestige: 99
+  regiments: 42
+  ships: 144
+  manpower: 32203
+court:
+  ruler: ismail-ibn-muhammad-ibn-ismail
+  heir: yusuf-ibn-ismail-ibn-muhammad
+  capital: ishbiliyya
+  council:
+  - who: abu-al-hasan-ali-ibn-saad-ibn-ahmad
+    seat: Assimilating the new lands
+  - who: ahmad-ibn-muhammad-ibn-ismail
+    seat: Send people to colonial charter
+  - who: umm-al-fath-bint-muhammad
+    seat: Send people to colonial charter
+  - who: shams-bint-muhammad
+    seat: Promoting Andalusī culture
+  - who: ahmad-ibn-ismail-ibn-muhammad
+    seat: Developing the provinces
+  - who: yusuf-ibn-ahmad-ibn-muhammad
+    seat: Integrating the new lands
+standing:
+  allies:
+  - Mamluks
+  - Morocco
+  - Ottomans
+  - Tunis
+  subjects:
+  - Aragon (taifa)
+  - Taifa of León (taifa)
+  - Taifa of Burgos (taifa)
+  - Taifa of Pamplona (taifa)
+  - Taifa of Galicia (taifa)
+  - Cape Verde (colonial nation)
+  - Athens (vassal)
+  - Negroponte (vassal)
+  estates:
+  - name: Crown
+  - name: Nobility
+    mood: 40
+  - name: ʿUlamāʾ
+    mood: 50
+  - name: Burghers
+    mood: 61
+  - name: Commoners
+    mood: 59
+  - name: Dhimmī
+    mood: 50
+peoples:
+  cultures:
+    Portuguese: 1437553
+    Andalusi: 1379435
+    Catalan: 853257
+    Castilian: 723049
+    Sicilian: 428713
+    Sephardi: 269893
+  faiths:
+    Sunni: 2575559
+    Catholic: 2550969
+    Jewish: 228816
+    Guanche_religion: 30530
+    Zemi_religion: 2053
+map:
+  ours:
+  - GRA
+  subjects:
+  - ARA
+  - ABA42
+  - ABA49
+  - ABA55
+  - GLC
+  - AAA52
+  - ATH
+  - NEG
+  allies:
+  - MAM
+  - MOR
+  - TUR
+  - TUN
