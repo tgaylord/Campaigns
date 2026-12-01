@@ -27,7 +27,10 @@ beats:
   - id: 1465-08-14-tutila
     'on': '1465-08-14'
     kind: battle
-    what: At Tuṭīla on the Ebro an Angevin army under a prince of the royal house is beaten again
+    what: >-
+      At Tuṭīla on the Ebro the Emperor's levies and the Galicians of Jillīqiya beat an army of the league
+      under Aimone Gattilusio, consul of the Republic of Dignois, a vassal of Genoa, and a Genoese of the house
+      that rules Lesbos
     where:
       - tutila
     threads:
@@ -36,8 +39,9 @@ beats:
       - seen
     cite: Trent's screen of 14 August 1465
     detail:
-      losses: al-Andalus 2,243; the Angevins 8,394
+      losses: al-Andalus 2,243; the league 8,394
       war score: +1.81
+      banners: Galicia beside al-Andalus; Ventadour and a gold banner with a blue bend beside Dignois
   - id: 1465-08-31-second-tutila
     'on': '1465-08-31'
     kind: battle
@@ -241,6 +245,7 @@ tellings:
       - ismail-ibn-muhammad-ibn-ismail
       - ignasi-de-rocaberti
       - ahmad-ibn-saad-ibn-ahmad
+      - richard-of-anjou
     where:
       - tutila
       - ifragha
@@ -261,7 +266,7 @@ tellings:
     text: |
       All through the war the fleet that held the Pillars had done a second duty, and done it where the Franks could see. Every few months it crossed from the African shore to the Andalusian with ten thousand men aboard, Moroccans for the Emperor's battles, and landed them in daylight. The Franks' spies counted them in at the harbours. They never saw the half of them that went home again with the next tide. To a Frankish king reckoning his own last levies, the Muslim south seemed a sea that sent men the way the ocean sends waves, and the stories out of the east, of Turks and Mamlūks pouring through Hungary, did nothing to unsettle the impression.
 
-      The court had played this game before. Three generations earlier it had made the kings of Castile believe the same thing, and Castile had made peace on bad terms rather than face a tide that did not exist. In the summer and autumn of 869 the Franks went on losing: at [Tuṭīla](place:tutila) twice in seventeen days, the second time to an army of Flanders that left thirty-four guns behind; at [Ifrāgha](place:ifragha) on the Cinca, where [Jaysh al-Arak](place:jaysh-al-arak) and the Moroccans broke seven hundred more; and in Rabīʿ al-Thānī 870 at Ṭlarn, beyond the mountains, where [Rocabertí](person:ignasi-de-rocaberti) led the levies north and sat down at last to the sieges he was born for. By spring Genoa itself was invested.
+      The court had played this game before. Three generations earlier it had made the kings of Castile believe the same thing, and Castile had made peace on bad terms rather than face a tide that did not exist. In the summer and autumn of 869 the Franks went on losing: at [Tuṭīla](place:tutila) twice in seventeen days, first to Aimone Gattilusio, consul of Genoa's vassal republic of Dignois, and then to an army of Flanders that left thirty-four guns behind; at [Ifrāgha](place:ifragha) on the Cinca, where [Jaysh al-Arak](place:jaysh-al-arak) and the Moroccans broke seven hundred more; and in Rabīʿ al-Thānī 870 at Ṭlarn, beyond the mountains, where [Rocabertí](person:ignasi-de-rocaberti) led the levies north and sat down at last to the sieges he was born for. By spring Genoa itself was invested.
 
       Then the Emperor [Ismāʿīl](person:ismail-ibn-muhammad-ibn-ismail) sent to the Angevin king. The letters threatened, as the court's letters to Castile had threatened: the hordes would keep coming, from Africa and from the East, until there was no Frankish army left to meet them. And they offered, in the name of the Aragonese, a way out. Al-Andalus did not want France. It wanted the mountains: the Franks' slope of the Pyrenees and the first line of their fortresses, and nothing else. Give that, and the tide would stop.
 
@@ -271,7 +276,7 @@ tellings:
 
       *O you who have believed, remember the favour of God upon you when armies came to you and We sent upon them a wind and armies you did not see. And ever is God, of what you do, Seeing.*
     behind: |
-      **What the save and Trent's screens show.** Tuṭīla (14 August 1465: losses 2,243 and the Angevins' 8,394, an Angevin royal commanding; +1.81); the second Tuṭīla (31 August: Flanders 9,772 lost and 34 guns captured; al-Andalus 4,786; +2.48); Ifrāgha (3 October: Aḥmad with Morocco; losses 6,385 and 10,482; 728 of 916 guns; +2.87); Ṭlarn (26 November: Rocabertí and Morocco against Aquitaine north of the Pyrenees; losses 2,678 and 5,673; +1.42). The save of 25 April 1466: the war gone; 26 towns gained in seven provinces north of the Pyrenees, held by the crown; war reparations from the Angevins and from Genoa, an enforced tariff exemption and fleet basing rights from Genoa, all from 24 April 1466; the treasury about 712 higher than income accounts for over ten months; manpower 5,804. The event *The Grand Alliance Humbled*, 24 April 1466: European dominance +10, and the defeated members leave the organisation.
+      **What the save and Trent's screens show.** Tuṭīla (14 August 1465: losses 2,243 and 8,394; the commander identified by Trent as Consul Aimone Gattilusio of the Republic of Dignois, one of Genoa's vassals, his shield the red-and-white scales of the Gattilusi; the banner of Galicia beside al-Andalus; +1.81); the second Tuṭīla (31 August: Flanders 9,772 lost and 34 guns captured; al-Andalus 4,786; +2.48); Ifrāgha (3 October: Aḥmad with Morocco; losses 6,385 and 10,482; 728 of 916 guns; +2.87); Ṭlarn (26 November: Rocabertí and Morocco against Aquitaine north of the Pyrenees; losses 2,678 and 5,673; +1.42). The save of 25 April 1466: the war gone; 26 towns gained in seven provinces north of the Pyrenees, held by the crown; war reparations from the Angevins and from Genoa, an enforced tariff exemption and fleet basing rights from Genoa, all from 24 April 1466; the treasury about 712 higher than income accounts for over ten months; manpower 5,804. The event *The Grand Alliance Humbled*, 24 April 1466: European dominance +10, and the defeated members leave the organisation.
 
       **From Trent's account.** The Angevins nearly pushed back to their side of the mountains and flagging. "Another bluff, a favoured trick of al-Andalus": the fleet transporting about 10,000 men from Morocco every few months, looking to the Europeans like an endless tide, as in the earlier wars against Castile, together with the seemingly endless Turks and Mamlūks. Threats, combined with the magnanimous offer of the Aragonese: their side of the Pyrenees and their first line of fortresses, and peace, leaving their allies to their fate; Genoa besieged. The extra gold came from the Angevin treasury. Genoa's four terms and Corsica to Tunis; Hungary's Vidin, Albanian lands and treasury. The Mamlūks and Ottomans tearing through Hungary.
 
