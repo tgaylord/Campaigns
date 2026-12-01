@@ -12,6 +12,8 @@ The rules are in ../SYSTEMS.md, under "Naming new lands".
 | Ilhas Baixas |  | portuguese | the Bahamas | province | a new name | Portuguese for "the Low Islands": a captain's name for the flat islands and their shallows, which the court let stand. Settlement under way since 1458. | 2026-11-30 |
 | Jaysh al-Zallāqa | جيش الزلاقة | arabic | Jayš 5 | army | a new name | For al-Zallāqa (1086), where the Andalusīs and the Almoravids under Yūsuf ibn Tāshfīn broke Alfonso VI. A professional army, given in 1463 to Muḥammad, son of the pretender Yūsuf: a Yūsuf's victory for a Yūsuf's son, which the court may read as loyalty or as provocation. | 2026-11-30 |
 | Jaysh al-Arak | جيش الأرك | arabic | Jayš 4 | army | a new name | For al-Arak (Alarcos, 1195), the great victory over Castile, won largely by cavalry. A professional army, led in 1463 by Aḥmad ibn Saʿd, grandson of Prince Aḥmad, a general born to the saddle. | 2026-11-30 |
+| Ghashkūniya | غشكونية | arabic | Gascony | taifa | kept from the realm's own usage | The Arab geographers' form of Gascony. The western ṭāʾifa beyond the Pyrenees, from Béarn to Comminges, ruled from Auch. It takes up the old duchy's name and with it a claim on half of Aquitaine, as Aragon's name carries Aragon's claims (Trent). | 2026-12-01 |
+| Arbūna | أربونة | arabic | Narbonne | taifa | kept from the realm's own usage | Arbūna, the seat of al-Andalus's province beyond the mountains from 719 to 759, whose name the Arab geographers gave the whole coast to the Rhône. The eastern ṭāʾifa, from Foix and Qarqashūna to the sea. | 2026-12-01 |
 
 ## Proposed, awaiting Trent
 

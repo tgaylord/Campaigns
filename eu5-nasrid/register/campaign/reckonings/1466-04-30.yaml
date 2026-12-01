@@ -1,0 +1,117 @@
+date: '1466-04-30'
+title: The Ṭāʾifas Beyond the Mountains
+summary: >-
+  From a save and Trent's account. Five days after the peace the Emperor gave the lands beyond the Pyrenees
+  away. Two new ṭāʾifas were made on 29 April 1466: Ghashkūniya in the west, thirteen towns from Béarn to
+  Comminges, ruled from Auch and taking up the old duchy's claim on half of Aquitaine; and Arbūna in the east,
+  eleven towns from Foix to the sea. The Basque towns of Baiona and Mauléon went to the Basques, to young Saʿd,
+  king of Banbalūna. The crown kept none of the twenty-six.
+beats:
+  - id: 1466-04-29-ghashkuniya
+    'on': '1466-04-29'
+    kind: land
+    what: >-
+      The Ṭāʾifa of Ghashkūniya is made from the western lands beyond the mountains: Béarn and Bigorre,
+      Armagnac and Comminges, thirteen towns ruled from Auch, under Ḥasan al-Balāsinī. It takes up the old
+      duchy of Gascony's name, and with it a claim on half of Aquitaine
+    who:
+      - hasan-of-ghashkuniya
+      - ismail-ibn-muhammad-ibn-ismail
+    where:
+      - ghashkuniya
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - save
+      - told
+    cite: save of 30 April 1466; Trent's account
+    detail:
+      towns: Auch, Lectoure, L'Isle-Jourdain, Mirande, Nogaro; Pau, Orthez, Oloron, Tarbes; Muret, Saint-Gaudens, Saint-Lizier, Aspet
+      people: 482,000, nearly all Gascon and Catholic
+  - id: 1466-04-29-arbuna
+    'on': '1466-04-29'
+    kind: land
+    what: >-
+      The Ṭāʾifa of Arbūna is made from the eastern lands: Foix, the Razès and the Narbonnais, eleven towns ruled
+      from Arbūna, under Ḥāfiẓ
+    who:
+      - hafiz-of-arbuna
+      - ismail-ibn-muhammad-ibn-ismail
+    where:
+      - taifa-of-arbuna
+      - arbuna
+      - qarqashuna
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - save
+      - told
+    cite: save of 30 April 1466; Trent's account
+    detail:
+      towns: Arbūna, Béziers, Agde, Lodève, Saint-Pons; Qarqashūna, Limoux, Fenouillet; Foix, Pamiers, Mirepoix
+      people: 278,000, almost all Languedocien and Catholic, with a handful of Cathars
+  - id: 1466-04-29-baiona-to-the-basques
+    'on': '1466-04-29'
+    kind: land
+    what: Baiona and Mauléon, the Basque towns north of the mountains, go to the Ṭāʾifa of Banbalūna
+    who:
+      - saad-ibn-ali-of-banbaluna
+    where:
+      - baiona
+      - banbaluna
+    from:
+      - save
+      - told
+    cite: save of 30 April 1466; Trent's account
+  - id: 1466-04-30-the-crown-keeps-none
+    'on': '1466-04-30'
+    kind: realm
+    minor: true
+    what: >-
+      The crown keeps none of the twenty-six towns. Its own share of Catholics falls back by almost seven points
+    from:
+      - save
+    cite: saves of 25 and 30 April 1466
+    detail:
+      the crown: 315 towns, 5.50 million souls
+tellings:
+  - id: 0870-09-13-of-the-taifas-beyond-the-mountains
+    'on': '1466-04-29'
+    title: Of the Ṭāʾifas Beyond the Mountains
+    book: book-of-the-franks
+    verse: '10:14'
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+      - hasan-of-ghashkuniya
+      - hafiz-of-arbuna
+      - saad-ibn-ali-of-banbaluna
+    where:
+      - ghashkuniya
+      - taifa-of-arbuna
+      - arbuna
+      - baiona
+    covers:
+      - 1466-04-29-ghashkuniya
+      - 1466-04-29-arbuna
+      - 1466-04-29-baiona-to-the-basques
+      - 1466-04-30-the-crown-keeps-none
+    text: |
+      The Emperor's grandfather had learned in the north of Iberia what his house had always known: a crown can conquer Christians, but it cannot easily govern them from Ishbīliya. So the Naṣrids had made ṭāʾifas, lords of the march who held the frontier in the Emperor's name, kept their own courts and fought his wars, and were folded into the crown only when the land had become Andalusī enough to bear it.
+
+      The lands beyond the mountains were not Andalusī at all. Eight hundred thousand Gascons and Languedociens, Catholic to the last village, had gone to bed subjects of the Angevin king and woken subjects of a Muslim one. On 13 Ramaḍān 870, five days after the peace, the Emperor gave them lords of their own.
+
+      The west became the Ṭāʾifa of [Ghashkūniya](place:ghashkuniya), the old name of the Gascons' duchy, under [Ḥasan al-Balāsinī](person:hasan-of-ghashkuniya), a soldier and envoy of a house from Plasencia: thirteen towns from Pau and Tarbes to Auch and Muret. The jurists noted what the name carried with it, as Aragon's name had carried Aragon's claims. The old dukes had ruled half of Aquitaine. The east became the Ṭāʾifa of [Arbūna](place:taifa-of-arbuna), under [Ḥāfiẓ](person:hafiz-of-arbuna), from Foix in the mountains through [Qarqashūna](place:qarqashuna) to the sea at Arbūna, which had been the seat of al-Andalus beyond the Pyrenees before there was a Naṣrid in the world. And the Basque towns of [Baiona](place:baiona) and Mauléon went to the Basques: to [Saʿd ibn ʿAlī](person:saad-ibn-ali-of-banbaluna), the young king of Banbalūna, whose father had died while the Franks fought over his city.
+
+      The crown kept none of the twenty-six towns. It had wanted the mountains, it said, and it had them.
+
+      *Then We made you successors in the land after them so that We may observe how you will do.*
+    behind: |
+      **What the save shows.** The save of 30 April 1466: two new ṭāʾifas from 29 April 1466. Gascony (GUY), capital Auch, ruled by Ḥasan (born 1433, 51/77/66) of a house named for Plasencia: Aspet, Auch, Lectoure, L'Isle-Jourdain, Mirande, Muret, Nogaro, Oloron, Orthez, Pau, Saint-Gaudens, Saint-Lizier and Tarbes; 482,000 people, nearly all Gascon and Catholic. Narbonne (NRB), capital Narbonne, ruled by Ḥāfiẓ (born 1438, 41/45/20): Agde, Béziers, Carcassonne, Fenouillet, Foix, Limoux, Lodève, Mirepoix, Narbonne, Pamiers and Saint-Pons; 278,000 people, almost all Languedocien and Catholic, with 172 Cathars. Bayonne and Mauléon to the Ṭāʾifa of Pamplona (Banbalūna), ruled since September 1465 by Saʿd (born 1442), son of Abū al-Ḥasan ʿAlī. The crown 341 towns to 315.
+
+      **From Trent's account.** The western ṭāʾifa claims the name of the old Duchy of Gascony, and with it claims on half of Aquitaine, as al-Andalus uses the Aragonese name to gain claims. Some of the land to the Basques. The names Ghashkūniya and Arbūna, chosen by Trent from Claude's proposals.
+
+      **Invented colour.**
+      - The Emperor's grandfather's lesson and the history of the ṭāʾifa system as told here (the pattern is on record, the phrasing is the chronicle's).
+      - The Gascons going to bed and waking; the jurists' note.
+      - "Al-Balāsinī" as Ḥasan's name, from the house the save names for Plasencia.
+      - The crown's line about the mountains.

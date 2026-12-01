@@ -1,0 +1,18 @@
+name: Saʿd ibn ʿAlī
+arabic: سعد بن علي
+house: Naṣrid
+born: '1442-07-19'
+father: abu-al-hasan-ali-of-banbaluna
+roles:
+  - lord of the Ṭāʾifa of Banbalūna (from 1465)
+stats:
+  adm: 50
+  dip: 45
+  mil: 51
+note: >-
+  Son of Abū al-Ḥasan ʿAlī, king of Banbalūna, and his wife ʿĀʾisha; succeeded his father in September 1465.
+  After the Peace of Arbūna he received Baiona and Mauléon, the Basque towns north of the mountains (save of
+  30 April 1466).
+game:
+  id: 33593141
+  name: Saad

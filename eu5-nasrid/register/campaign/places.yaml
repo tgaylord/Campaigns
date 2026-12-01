@@ -1014,3 +1014,35 @@
       For al-Arak (Alarcos, 1195), the great victory over Castile, won largely by cavalry. A professional army,
       led in 1463 by Aḥmad ibn Saʿd, grandson of Prince Aḥmad, a general born to the saddle.
     decided: '2026-11-30'
+# The ṭāʾifas beyond the Pyrenees, created 29 April 1466. Named like the lands (SYSTEMS.md §12).
+- id: ghashkuniya
+  name: Ghashkūniya
+  plain: Gascony
+  arabic: غشكونية
+  kind: taifa
+  game: GUY
+  naming:
+    status: approved
+    how: kept
+    language: arabic
+    gameName: Gascony
+    meaning: >-
+      The Arab geographers' form of Gascony. The western ṭāʾifa beyond the Pyrenees, from Béarn to Comminges,
+      ruled from Auch. It takes up the old duchy's name and with it a claim on half of Aquitaine, as Aragon's
+      name carries Aragon's claims (Trent).
+    decided: '2026-12-01'
+- id: taifa-of-arbuna
+  name: Arbūna
+  plain: Narbonne
+  arabic: أربونة
+  kind: taifa
+  game: NRB
+  naming:
+    status: approved
+    how: kept
+    language: arabic
+    gameName: Narbonne
+    meaning: >-
+      Arbūna, the seat of al-Andalus's province beyond the mountains from 719 to 759, whose name the Arab
+      geographers gave the whole coast to the Rhône. The eastern ṭāʾifa, from Foix and Qarqashūna to the sea.
+    decided: '2026-12-01'
