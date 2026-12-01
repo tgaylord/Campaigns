@@ -179,7 +179,7 @@ beats:
     detail:
       ceded: Baiona and Mauléon; Pau, Orthez, Oloron and Tarbes; Auch, Lectoure, Mirande, Nogaro and L'Isle-Jourdain; Muret, Saint-Gaudens, Saint-Lizier and Aspet; Foix, Pamiers and Mirepoix; Qarqashūna, Limoux and Fenouillet; Arbūna, Béziers, Agde, Lodève and Saint-Pons
       reparations: war reparations from 24 April 1466, and some 712 gold from the Angevin treasury beyond the realm's income
-      held: by the crown directly
+      held: by the crown for now; to go to a ṭāʾifa, perhaps two (Trent)
   - id: 1466-04-24-peace-with-genoa
     'on': '1466-04-24'
     kind: peace
@@ -309,4 +309,4 @@ tellings:
       - The dīwān's reasoning for colonial authority over curtailment.
 questions:
   - Is "the Peace of Arbūna" the right name for the peace of 24 April 1466, or should it carry another (the Peace of the Mountains, or of Ramaḍān 870)?
-  - The new lands north of the Pyrenees are held by the crown directly. Will they stay so, or go to a ṭāʾifa?
+  - The new lands north of the Pyrenees will go to a ṭāʾifa, perhaps two (Trent). Who will rule them, and how are they divided?

@@ -341,10 +341,11 @@ beats:
     'on': '1465-05-14'
     kind: battle
     what: >-
-      At Pedraza, Jaysh al-Arak under Aḥmad ibn Saʿd beats an Angevin army led by a prince of the royal house,
-      and takes or breaks seven hundred of its eight hundred guns
+      At Pedraza, Jaysh al-Arak under Aḥmad ibn Saʿd beats an Angevin army led by the Angevin Emperor Richard
+      himself, and takes or breaks seven hundred of its eight hundred guns
     who:
       - ahmad-ibn-saad-ibn-ahmad
+      - richard-of-anjou
     where:
       - jaysh-al-arak
     threads:
@@ -464,6 +465,7 @@ tellings:
       - manar-yavantey
     where:
       - banbaluna
+      - kaqa
     covers:
       - 1464-02-09-first-iruna
       - 1464-04-15-the-catalan-merchants-dismissed
@@ -472,7 +474,7 @@ tellings:
     text: |
       The Franks answered the summer of Baiona as Franks do, with numbers. Through the autumn of 867 the kingdom of France, the Angevin king's second crown, emptied its provinces into the passes, and by the winter a French host was camped before [Banbalūna](place:banbaluna), the city its Basque townsmen call Iruña, and had begun to dig. The two named armies came up from the south with the levies of the realm behind them, under the Catalan N'Ignasi de Rocabertí, and fell on the besiegers.
 
-      It should have been one battle. It became a season. Every week more Frenchmen came down from the passes and more Andalusīs up from the Ebro, and the fighting before the walls went on through the winter until a quarter of a million men had stood in it. [Rocabertí](person:ignasi-de-rocaberti) was a great administrator, a better envoy, and a siege-master by gift; he was not a man for an open field against a host twice the size of anything al-Andalus had ever faced. On 30 Jumādā al-Ūlā 868 he gave ground, and the French kept the field. They had lost forty-nine thousand men doing it. He had lost twenty-eight thousand.
+      It should have been one battle. It became a season. Every week more Frenchmen came down from the passes and more Andalusīs up from the Ebro, and the fighting before the walls went on through the winter until a quarter of a million men had stood in it. [Rocabertí](person:ignasi-de-rocaberti) was a great administrator, a better envoy, and a siege-master by gift; he was not a man for an open field against a host twice the size of anything al-Andalus had ever faced. On 30 Jumādā al-Ūlā 868 he gave ground, and the French kept the field. They had lost forty-nine thousand men doing it. He had lost twenty-eight thousand. And they could not follow him. Up the valley to the east the new fortress at [Kaqa](place:kaqa), finished in the spring of 866 to close the last unguarded pass, sat across the road any Frankish column would need to turn the Emperor's flank, and the French, masters of the field, found they were masters of nothing beyond it.
 
       In Shaʿbān, with the levies still burying their dead, the Catalan merchants of the coast chose their moment to ask for more: more privileges, more quarters, more of their own law, or their mother country would close its markets. The Emperor's answer is remembered in the form the court liked to repeat. Bah, he said; we do not need their services. The privileges of 813 were struck out the same day. Aragon sulked. The umarāʾ, whom the privileges had held down for fifty years, quietly rejoiced.
 
@@ -485,6 +487,7 @@ tellings:
       **From Trent's account.** The professional armies caught some 200,000 Frenchmen attempting to besiege Iruña, then thousands of reinforcements streamed in on both sides. A defeat, but a costly one for the Angevins. The Catalan merchants pushing for more in the middle of a war. The news from old friends at the French court: the Angevins, French, Aquitanians and Toulousains are out of manpower, while al-Andalus has 25,000, 9,000 needed to restore its regulars, and more streaming in from the East. Rocabertí commands the levies, and is ideally a siege commander.
 
       **Invented colour.**
+      - Kaqa's part is Trent's account (the fortress held back the Angevins from flanking and chasing after the battles of Iruña); its position "up the valley to the east" is the chronicle's.
       - The French digging before the city; the fighting lasting "a season" (the screens show the first battle running from 1463 to February 1464).
       - The Emperor's "Bah" as the court's remembered phrase (it is the event option's wording); the umarāʾ rejoicing.
       - The court's long face and the letter arriving "a week later".
@@ -525,6 +528,7 @@ tellings:
       - ignasi-de-rocaberti
       - ahmad-ibn-saad-ibn-ahmad
       - muhammad-ibn-yusuf-ibn-muhammad
+      - richard-of-anjou
     where:
       - qalat-ayyub
       - daruqa
@@ -545,7 +549,7 @@ tellings:
 
       They found their battles. On 18 Jumādā al-Ūlā 869, at [Qalʿat Ayyūb](place:qalat-ayyub), nine thousand of them fell for two thousand of the Emperor's. On 4 Jumādā al-Ākhira, at Risa, Rocabertí's levies stood against an Angevin army of their own size and took a hundred and four of its guns. On the 24th, at [Dārūqa](place:daruqa), the army of Normandy, fifty-three thousand strong, broke against forty-three. On 15 Rajab the Toulousains came back to Qalʿat Ayyūb, seventeen thousand of them, and not one left the field. The Catalan who had lost Iruña twice had not lost since.
 
-      In the spring the war climbed onto the meseta. A column was cut down at Sepúlveda. At Pedraza [Aḥmad ibn Saʿd](person:ahmad-ibn-saad-ibn-ahmad) and [Jaysh al-Arak](place:jaysh-al-arak) beat an army commanded by a prince of the Angevin blood and took or broke seven hundred of its eight hundred guns. On 22 Shawwāl, at Lerma, the two named armies met France's own professional army, regulars against regulars, with no levies on either side, and the French lost two men in three.
+      In the spring the war climbed onto the meseta. A column was cut down at Sepúlveda. At Pedraza [Aḥmad ibn Saʿd](person:ahmad-ibn-saad-ibn-ahmad) and [Jaysh al-Arak](place:jaysh-al-arak) beat an army commanded by the Angevin Emperor himself, [Richard](person:richard-of-anjou), king of England and France, and took or broke seven hundred of its eight hundred guns. A boy of twenty had put a crowned king to flight on the meseta of Castile, and the court did not let anyone forget it. On 22 Shawwāl, at Lerma, the two named armies met France's own professional army, regulars against regulars, with no levies on either side, and the French lost two men in three.
 
       The Ottoman sultan, whose armies were by then deep in Hungary beside the Mamlūks', let the alliance of 863 lapse that spring. His were now the first arms of the Muslim world, and an alliance of equals no longer fitted; the letters from Istanbul stayed warm, and the Turks stayed in the war. The dīwān took the count in Shawwāl. Eighteen battles won, eight lost. Two hundred and ninety-four thousand Franks dead or taken, against a hundred and eighty-nine thousand of the Emperor and his friends. The levies were down to sixteen thousand. The Franks' were gone.
 
@@ -559,7 +563,7 @@ tellings:
 
       **Invented colour.**
       - The French living off the country "looking for the battle that would end the war", and the court's word to the mosques.
-      - The Pedraza commander as "a prince of the Angevin blood" (the screen shows a royal frame; his name is not known).
+      - The court's boasting after Pedraza. That the commander was the Angevin Emperor Richard II is Trent's reading of the screen.
       - The sultan's letters; the dīwān's count taken in Shawwāl.
 questions:
-  - Who was the Angevin royal who commanded at Pedraza and again at the first Tuṭīla?
+  - Who was the royal commander, red and white lozenges on his shield, beaten at the first Tuṭīla in August 1465? (Not the Emperor Richard, who commanded at Pedraza.)

@@ -16,14 +16,15 @@ beats:
     minor: true
     what: >-
       The court orders a fortress at Kaqa to close the last unguarded pass of the Pyrenees, against the
-      Angevins over the mountains. It is due in April 1462
+      Angevins over the mountains. Finished in April 1462, it will keep the Angevins from turning the
+      Emperor's flank after Iruña
     where:
       - kaqa
     threads:
       - grand-alliance
     from:
       - told
-    cite: Trent's account, 16 November 1460
+    cite: Trent's accounts, 16 November 1460 and 1 December 2026
   - id: 1460-11-21-native-subjugation
     'on': '1460-11-21'
     kind: realm
@@ -284,5 +285,3 @@ tellings:
       - The faction's arguments and the garrisons of the south.
       - The ultimatum "couched as a petition".
       - The Emperor's giving Yūsuf's son an army as a deliberate answer: the save shows only that he commands one by February 1463.
-questions:
-  - Was the fortress at Kaqa finished in April 1462 as planned?

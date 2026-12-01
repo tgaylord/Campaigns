@@ -1,0 +1,16 @@
+name: Richard II Plantagenet
+born: '1421-10-14'
+roles:
+  - Angevin Emperor, king of England and France (from 1458)
+stats:
+  adm: 46
+  dip: 56
+  mil: 61
+note: >-
+  Heir of Edward V in 1428, Angevin Emperor from 20 November 1458, ruling from London over England, the crown of
+  France and the Angevin vassals (save of 25 April 1466). He led his own army into Castile in the War of the
+  Grand Alliance and was beaten at Pedraza on 14 May 1465 by Aḥmad ibn Saʿd (Trent's screen and account). He
+  made the separate peace of 24 April 1466 that gave up the northern slope of the Pyrenees.
+game:
+  id: 16791493
+  name: Richard
