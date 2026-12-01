@@ -1,0 +1,19 @@
+name: Mumina bint Ismāʿīl
+arabic: مؤمنة بنت إسماعيل
+sex: f
+house: Naṣrid
+born: '1424-08-08'
+father: ismail-ibn-muhammad-ibn-ismail
+roles:
+  - member of the dīwān, sending settlers to the colonies (from 1465)
+stats:
+  adm: 86
+  dip: 43
+  mil: 32
+note: >-
+  Daughter of the Emperor Ismāʿīl by Tella of Fās, full sister of the heir Yūsuf, and wife of her cousin Ismāʿīl,
+  son of Prince Aḥmad. She took her father-in-law's seat in the dīwān after his death in April 1465, sending
+  settlers to the colonies (save of 17 June 1465).
+game:
+  id: 33578506
+  name: Mumina

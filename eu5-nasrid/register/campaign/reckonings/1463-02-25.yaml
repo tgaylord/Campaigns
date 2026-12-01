@@ -1,0 +1,159 @@
+date: '1463-02-25'
+title: The Declaration
+summary: >-
+  From a save, Trent's screens and his account. In the winter of 1463 the realm stood ready: the Kyiv war
+  over, all four allies willing, a treasury of 3,600, and a swollen fleet of war galleys already closing the
+  Pillars. On 24 February fire took the jewellers' quarter of Ishbīliya, and the Emperor called it God's
+  punishment for leaving the Angevins in the north. The next day he declared war on them, a point before
+  their league could have declared on him. The whole Grand Alliance came in, France with it; so did the
+  Mamlūks, Morocco, Tunis and the Ottomans. And volunteers began to arrive from the East.
+beats:
+  - id: 1463-02-01-a-daughter-for-the-king-of-banbaluna
+    'on': '1463-02-01'
+    kind: birth
+    minor: true
+    what: A daughter, Shams, is born to Abū al-Ḥasan ʿAlī, king of Banbalūna
+    who:
+      - abu-al-hasan-ali-of-banbaluna
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 25 February 1463
+  - id: 1463-02-05-the-burghers-press-their-rights
+    'on': '1463-02-05'
+    kind: realm
+    what: >-
+      The burghers' rights come before the crown. As the realm turns to the sea their weight has grown, and
+      the Emperor, who curtailed the nobles when the chance came, must decide what to do with them
+    threads:
+      - estates
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account of 5 February 1463
+    detail:
+      the choices: curtail them, grant them colonial authority, strengthen their rights, or give the guilds strength
+      the burghers that winter: the most content estate (61%) and the richest (4,818 gold), taxed at 44%, with no seat in the dīwān
+      decided: colonial authority, 13 November 1465
+  - id: 1463-02-15-the-kyiv-war-over
+    'on': '1463-02-15'
+    kind: peace
+    minor: true
+    what: The Ottomans' war on Kyiv is over, and al-Andalus with it, having sent no one
+    threads:
+      - kyiv-war
+    from:
+      - told
+      - save
+    cite: Trent's account; save of 25 February 1463
+  - id: 1463-02-15-the-pillars-closed
+    'on': '1463-02-15'
+    kind: realm
+    what: >-
+      The war galleys, grown into a great fleet, take station across the Pillars and begin a blockade. All four
+      allies, the Mamlūks, Morocco, Tunis and the Ottomans, send word that they are ready for the call
+    where:
+      - jabal-tariq
+    threads:
+      - grand-alliance
+    from:
+      - told
+    cite: Trent's account, February 1463
+  - id: 1463-02-24-the-fire-in-ishbiliya
+    'on': '1463-02-24'
+    kind: realm
+    what: >-
+      Fire takes the jewellers' quarter of Ishbīliya. The crown spends to stop it spreading; the Emperor
+      tells the court the fire is God's punishment for letting the Angevins persist in the north
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    where:
+      - ishbiliyya
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account of 24 February 1463
+    detail:
+      the cost: 128 gold in relief; Ishbīliya's prosperity −15%, a great fire for five months
+  - id: 1463-02-25-war-on-the-angevins
+    'on': '1463-02-25'
+    kind: war
+    what: >-
+      The Emperor Ismāʿīl declares war on the Angevin king to show which crown stands higher. The Grand
+      Alliance comes in against him, and France with it; the Mamlūks, Morocco, Tunis and the Ottomans come
+      in for him
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    threads:
+      - war-of-the-grand-alliance
+      - grand-alliance
+    from:
+      - save
+      - seen
+      - told
+    cite: save of 25 February 1463; Trent's screens and account
+    detail:
+      the meters: al-Andalus's mastery of Europe 73.9 in December 1462; the league's leader could declare at 75
+      at the declaration: al-Andalus 87,563 men and 156 ships; Morocco 107,000; the Mamlūks 64,409; the Ottomans 51,336 and 176 ships; Tunis 41,912
+      against: the Angevins 95,534 and 87 ships; France 76,032; Montferrat 35,110; Hungary 24,443; Genoa 20,465; Viennois, Savoy and lesser lords; the Angevin vassals besides
+      the treasury: 3,626
+  - id: 1463-02-25-the-ghuzat
+    'on': '1463-02-25'
+    kind: realm
+    what: >-
+      Volunteers from the nearest Muslim lands, Miṣr and Syria first, take ship for Ishbīliya to fight under
+      the Emperor, not for pay but for paradise
+    where:
+      - ishbiliyya
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screens of 25 February 1463
+    detail:
+      for six months: soldiers and labourers each month from Cairo, the Gharbiyya, Palestine and Lebanon
+tellings:
+  - id: 0867-06-05-of-the-fire-and-the-declaration
+    'on': '1463-02-25'
+    title: Of the Fire and the Declaration
+    book: book-of-the-franks
+    verse: '30:41'
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+      - yusuf-ibn-ismail-ibn-muhammad
+    where:
+      - ishbiliyya
+      - jabal-tariq
+    covers:
+      - 1463-02-05-the-burghers-press-their-rights
+      - 1463-02-15-the-pillars-closed
+      - 1463-02-24-the-fire-in-ishbiliya
+      - 1463-02-25-war-on-the-angevins
+      - 1463-02-25-the-ghuzat
+    text: |
+      All that winter the dīwān had been counting. Its scribes counted ships: a hundred and fifty-six, the war galleys among them already riding across the Pillars under the crown prince's flag, so that nothing Frankish passed in or out of the Middle Sea without leave. They counted gold, three thousand six hundred and more. They counted friends: the Mamlūks, Morocco, Tunis and the Ottomans, every one of them ready. And they counted the measure the Franks themselves kept of al-Andalus, the mastery of Europe that their league had sworn it would not suffer past a certain mark. In December it had stood at seventy-four. At seventy-five the Angevin king could raise his whole league and march at his own hour.
+
+      The burghers chose that season to press for their rights. The Emperor received their petition, noted that he had once curtailed the nobles when the chance came, and put it aside. There was a larger account to settle first.
+
+      On the night of 4 Jumādā al-Ākhira 867 fire broke out in the jewellers' quarter of [Ishbīliya](place:ishbiliyya). It ran through the covered streets behind the great mosque, from shop to shop, and by morning the quarter of gold was ash. The crown paid out of its own chests to keep it from the rest of the city, and stopped it. But the Emperor [Ismāʿīl](person:ismail-ibn-muhammad-ibn-ismail), standing before the dīwān with the smoke still over the river, did not speak of buckets. What was this, he asked them, but a judgment? For thirty years al-Andalus had let the Angevins sit in the north, on the far side of the mountains, sending crusaders, raising leagues, waiting. God had shown the city what waiting costs.
+
+      The court took it up as courts do. By evening the umarāʾ were shouting for war, and the ʿulamāʾ did not stop them. On 5 Jumādā al-Ākhira, the morning after the fire, the Emperor declared war on the Angevin king, to show the world which of the two crowns stood higher. He did it with the meter at seventy-four. The Franks would have to fight at his hour, not theirs.
+
+      The whole league came in against him: the Angevins and their vassals of France, Aquitaine, Normandy, Brittany and Toulouse, the kingdom of France beside them, Genoa, Hungary, Montferrat, Savoy and the Viennois. Every friend of al-Andalus came in for him. And before the week was out, the first ships came into the river from the East carrying men no one had summoned: volunteers from Miṣr and Syria, ghuzāt, who said they had come to fight under the Sultan of al-Andalus not for pay but for paradise.
+
+      *Corruption has appeared throughout the land and sea by reason of what the hands of people have earned, so He may let them taste part of the consequence of what they have done, that perhaps they will return.*
+    behind: |
+      **What the save shows.** This note draws on the saves of 1 December 1462 and 25 February 1463.
+      - *The war:* begun 25 February 1463 with the casus belli 'conquer enemy'. On al-Andalus's side its ṭāʾifas, the Mamlūks and their vassals, Morocco, Tunis and the Ottomans with theirs; on the Angevins' side England's lords (Chester, Ireland, Glamorgan), Brittany, France, Aquitaine, Normandy, Toulouse, Burgundy, Flanders and the French lords, Montferrat, Hungary and the Balkan lords.
+      - *The meters:* in the Golden Century situation, European dominance 73.9 and colonial 43.1 in December 1462. The Grand Alliance's leader may declare only at 75.
+      - *The realm:* treasury 3,626; ships 144 to 156.
+
+      **From Trent's screens and account.** The Rights of the Burghers law raised on 5 February 1463, and Trent's note that the nobles were curtailed in an earlier decade. The Kyiv war over, all four allies ready, and the war-galley fleet blockading the Pillars of Gibraltar. The event *A Great Fire in Šbilya*, 24 February 1463: the jewellers' quarter burned; Trent chose "Send aid, and prevent the worst". His account: the Emperor uses it to whip the court into a frenzy, divine punishment for allowing the Angevins to persist in the north. The war screen of 25 February 1463: war goal *Show Superiority*. The event *The Ghuzāt Answer the Call*.
+
+      **Invented colour.**
+      - The fire's course behind the great mosque and the smoke over the river.
+      - The umarāʾ shouting for war and the ʿulamāʾ's silence.
+      - The crown prince's flag over the blockade (the heir is the admiral; the save does not say who commands the blockading squadrons).
+questions:
+  - The blockade of the Pillars began before the war. Was it the crown prince Yūsuf, the admiral, who led it?

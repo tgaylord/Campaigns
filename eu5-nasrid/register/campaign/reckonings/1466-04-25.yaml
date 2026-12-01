@@ -1,0 +1,312 @@
+date: '1466-04-25'
+title: The Peace of Arbūna
+summary: >-
+  From a save, Trent's screens and his account. Through the second half of 1465 the Franks kept losing: at
+  Villadiego, twice at Tuṭīla, at Ifrāgha, and in November at Ṭlarn, north of the Pyrenees, where the levies
+  crossed to lay siege in Languedoc. In the east the Ottomans and Mamlūks tore through Hungary, and Genoa
+  itself was besieged. The Golden Road opened to the Sahel. Then, in Ramaḍān 870, the Emperor played the oldest
+  trick of al-Andalus: he let the Franks believe the tide of men from Africa had no end, and offered to stop it
+  for a price. The Angevins gave up their side of the mountains, twenty-six towns from Baiona to Arbūna, and
+  their treasury; Genoa its ports and Corsica; Hungary its eastern lands. The Grand Alliance broke apart.
+beats:
+  - id: 1465-07-08-villadiego
+    'on': '1465-07-08'
+    kind: battle
+    minor: true
+    what: The French regulars are run down at Villadiego
+    who:
+      - ahmad-ibn-saad-ibn-ahmad
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account of 8 July 1465
+    detail:
+      losses: al-Andalus 246; France 2,133
+  - id: 1465-08-14-tutila
+    'on': '1465-08-14'
+    kind: battle
+    what: At Tuṭīla on the Ebro an Angevin army under a prince of the royal house is beaten again
+    where:
+      - tutila
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 14 August 1465
+    detail:
+      losses: al-Andalus 2,243; the Angevins 8,394
+      war score: +1.81
+  - id: 1465-08-31-second-tutila
+    'on': '1465-08-31'
+    kind: battle
+    what: >-
+      Seventeen days later, at Tuṭīla again, the army of Flanders is broken and thirty-four of its guns are
+      taken
+    who:
+      - ignasi-de-rocaberti
+    where:
+      - tutila
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 31 August 1465
+    detail:
+      losses: al-Andalus 4,786; Flanders 9,772
+      war score: +2.48
+  - id: 1465-08-31-hungary-torn-through
+    'on': '1465-08-31'
+    kind: world
+    what: In the east, the Ottomans and Mamlūks tear through Hungary, and its share of the war's score with it
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - told
+    cite: Trent's account, August 1465
+  - id: 1465-09-19-death-of-the-king-of-banbaluna
+    'on': '1465-09-19'
+    kind: death
+    what: >-
+      Abū al-Ḥasan ʿAlī, king of Banbalūna, dies of pneumonia, his capital fought over twice in the war
+    who:
+      - abu-al-hasan-ali-of-banbaluna
+    where:
+      - banbaluna
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 25 April 1466
+  - id: 1465-10-03-ifragha
+    'on': '1465-10-03'
+    kind: battle
+    what: >-
+      At Ifrāgha, on the Cinca, Jaysh al-Arak and the Moroccans beat an Angevin army and break seven hundred of
+      its guns
+    who:
+      - ahmad-ibn-saad-ibn-ahmad
+    where:
+      - ifragha
+      - jaysh-al-arak
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 3 October 1465
+    detail:
+      losses: al-Andalus and Morocco 6,385; the Angevins 10,482, 728 of 916 guns
+      war score: +2.87
+  - id: 1465-11-01-the-golden-road
+    'on': '1465-11-01'
+    kind: realm
+    what: >-
+      The gold road across the desert becomes an institution: caravans leave and return on schedule, oasis
+      judges settle the merchants' quarrels, and the counting houses of Ishbīliya plan around the convoys. The
+      crown may now send its own caravans south for the gold of the Sahel
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    where:
+      - ishbiliyya
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screen of 1 November 1465
+    detail:
+      The Golden Road: held while colonial dominance stays at 50 for the rest of the age
+  - id: 1465-11-13-colonial-authority
+    'on': '1465-11-13'
+    kind: realm
+    what: >-
+      The burghers' rights are settled: they are granted authority in the colonies. The crown also makes its
+      colonies settled lands, to be farmed and peopled
+    threads:
+      - estates
+      - voyages
+    from:
+      - save
+    cite: save of 25 April 1466
+    detail:
+      raised: 5 February 1463
+  - id: 1465-11-26-tlarn
+    'on': '1465-11-26'
+    kind: battle
+    what: >-
+      The levies cross the Pyrenees. At Ṭlarn, in Languedoc, Rocabertí and the Moroccans beat the army of
+      Aquitaine and sit down to the sieges he was made for
+    who:
+      - ignasi-de-rocaberti
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 26 November 1465
+    detail:
+      losses: al-Andalus and Morocco 2,678; Aquitaine 5,673
+      war score: +1.42
+  - id: 1466-04-15-genoa-besieged
+    'on': '1466-04-15'
+    kind: war
+    minor: true
+    what: Genoa itself is under siege
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - told
+    cite: Trent's account, April 1466
+  - id: 1466-04-24-the-peace-of-arbuna
+    'on': '1466-04-24'
+    kind: peace
+    what: >-
+      The Angevins, believing the tide of African men endless, make a separate peace. They cede their side of
+      the Pyrenees, twenty-six towns from Baiona to Arbūna, and pay from their treasury, and leave their allies
+      to their fate
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    where:
+      - arbuna
+      - qarqashuna
+      - baiona
+    threads:
+      - war-of-the-grand-alliance
+      - grand-alliance
+    from:
+      - told
+      - save
+    cite: Trent's account; save of 25 April 1466
+    detail:
+      ceded: Baiona and Mauléon; Pau, Orthez, Oloron and Tarbes; Auch, Lectoure, Mirande, Nogaro and L'Isle-Jourdain; Muret, Saint-Gaudens, Saint-Lizier and Aspet; Foix, Pamiers and Mirepoix; Qarqashūna, Limoux and Fenouillet; Arbūna, Béziers, Agde, Lodève and Saint-Pons
+      reparations: war reparations from 24 April 1466, and some 712 gold from the Angevin treasury beyond the realm's income
+      held: by the crown directly
+  - id: 1466-04-24-peace-with-genoa
+    'on': '1466-04-24'
+    kind: peace
+    what: >-
+      Genoa makes its peace: its tariffs lifted for al-Andalus, its harbours opened to Andalusī and allied
+      fleets, reparations paid, and Corsica given to Tunis
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+      - save
+    cite: Trent's screen and account; save of 25 April 1466
+  - id: 1466-04-24-peace-with-hungary
+    'on': '1466-04-24'
+    kind: peace
+    what: >-
+      Hungary makes its peace with the Muslim powers: the duchy of Vidin and its Albanian lands to the Ottoman
+      sultan, much of its treasury to the Mamlūks
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - told
+    cite: Trent's account
+  - id: 1466-04-24-the-grand-alliance-humbled
+    'on': '1466-04-24'
+    kind: world
+    what: >-
+      The Grand Alliance is humbled. Its members leave the league, preferring separate survival to shared
+      defeat, and al-Andalus's mastery of Europe rises by ten
+    threads:
+      - grand-alliance
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 24 April 1466
+  - id: 1466-04-25-the-realm-after-the-war
+    'on': '1466-04-25'
+    kind: realm
+    what: >-
+      The realm after the war: 341 towns and 6.29 million souls, nearly 850,000 of them new, Gascon and
+      Languedocien Catholics. Four more towns stand in the colonies. The reserve of men is down to 5,800
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - save
+    cite: saves of 17 June 1465 and 25 April 1466
+    detail:
+      peoples: Gascons +7.6 points of the realm, Languedociens +3.7; Catholics +6.6, Sunnis −6.4
+      the treasury: 2,323; stability 45
+      at court: Saʿd ibn Aḥmad, the Emperor's grandson, is called an architectural visionary
+tellings:
+  - id: 0870-09-08-of-the-peace-of-arbuna
+    'on': '1466-04-24'
+    title: Of the Peace of Arbūna
+    book: book-of-the-franks
+    verse: '33:9'
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+      - ignasi-de-rocaberti
+      - ahmad-ibn-saad-ibn-ahmad
+    where:
+      - tutila
+      - ifragha
+      - arbuna
+      - qarqashuna
+      - baiona
+    covers:
+      - 1465-08-14-tutila
+      - 1465-08-31-second-tutila
+      - 1465-10-03-ifragha
+      - 1465-11-26-tlarn
+      - 1465-08-31-hungary-torn-through
+      - 1466-04-15-genoa-besieged
+      - 1466-04-24-the-peace-of-arbuna
+      - 1466-04-24-peace-with-genoa
+      - 1466-04-24-peace-with-hungary
+      - 1466-04-24-the-grand-alliance-humbled
+    text: |
+      All through the war the fleet that held the Pillars had done a second duty, and done it where the Franks could see. Every few months it crossed from the African shore to the Andalusian with ten thousand men aboard, Moroccans for the Emperor's battles, and landed them in daylight. The Franks' spies counted them in at the harbours. They never saw the half of them that went home again with the next tide. To a Frankish king reckoning his own last levies, the Muslim south seemed a sea that sent men the way the ocean sends waves, and the stories out of the east, of Turks and Mamlūks pouring through Hungary, did nothing to unsettle the impression.
+
+      The court had played this game before. Three generations earlier it had made the kings of Castile believe the same thing, and Castile had made peace on bad terms rather than face a tide that did not exist. In the summer and autumn of 869 the Franks went on losing: at [Tuṭīla](place:tutila) twice in seventeen days, the second time to an army of Flanders that left thirty-four guns behind; at [Ifrāgha](place:ifragha) on the Cinca, where [Jaysh al-Arak](place:jaysh-al-arak) and the Moroccans broke seven hundred more; and in Rabīʿ al-Thānī 870 at Ṭlarn, beyond the mountains, where [Rocabertí](person:ignasi-de-rocaberti) led the levies north and sat down at last to the sieges he was born for. By spring Genoa itself was invested.
+
+      Then the Emperor [Ismāʿīl](person:ismail-ibn-muhammad-ibn-ismail) sent to the Angevin king. The letters threatened, as the court's letters to Castile had threatened: the hordes would keep coming, from Africa and from the East, until there was no Frankish army left to meet them. And they offered, in the name of the Aragonese, a way out. Al-Andalus did not want France. It wanted the mountains: the Franks' slope of the Pyrenees and the first line of their fortresses, and nothing else. Give that, and the tide would stop.
+
+      On 8 Ramaḍān 870 the Angevin king gave it. Twenty-six towns passed to the Emperor that day, the whole northern face of the mountains from [Baiona](place:baiona) on the Ocean through Béarn, Bigorre, Armagnac, Comminges and Foix to [Qarqashūna](place:qarqashuna) and [Arbūna](place:arbuna) on the Middle Sea, with a sum from the Angevin treasury to pay for the war. Arbūna had last been a Muslim city in the year 141; it had waited seven hundred and twenty-nine years. The king made his peace alone and left his allies to make theirs. Genoa opened its harbours to the Emperor's ships and his friends', lifted its tariffs, paid for the war and gave Corsica to Tunis. Hungary gave Vidin and its Albanian lands to the Ottoman sultan and its gold to the Mamlūks.
+
+      The league that had been raised in 851 to contain al-Andalus did not meet again. Its members went home one by one, each preferring, as the court in Ishbīliya put it, separate survival to shared defeat. The princes who had whispered that the ascent of al-Andalus could be halted spoke of it afterwards in another tone. The reserve of men in the realm, by then, was down to five thousand eight hundred. The Franks never learned how close the tide had come to its end.
+
+      *O you who have believed, remember the favour of God upon you when armies came to you and We sent upon them a wind and armies you did not see. And ever is God, of what you do, Seeing.*
+    behind: |
+      **What the save and Trent's screens show.** Tuṭīla (14 August 1465: losses 2,243 and the Angevins' 8,394, an Angevin royal commanding; +1.81); the second Tuṭīla (31 August: Flanders 9,772 lost and 34 guns captured; al-Andalus 4,786; +2.48); Ifrāgha (3 October: Aḥmad with Morocco; losses 6,385 and 10,482; 728 of 916 guns; +2.87); Ṭlarn (26 November: Rocabertí and Morocco against Aquitaine north of the Pyrenees; losses 2,678 and 5,673; +1.42). The save of 25 April 1466: the war gone; 26 towns gained in seven provinces north of the Pyrenees, held by the crown; war reparations from the Angevins and from Genoa, an enforced tariff exemption and fleet basing rights from Genoa, all from 24 April 1466; the treasury about 712 higher than income accounts for over ten months; manpower 5,804. The event *The Grand Alliance Humbled*, 24 April 1466: European dominance +10, and the defeated members leave the organisation.
+
+      **From Trent's account.** The Angevins nearly pushed back to their side of the mountains and flagging. "Another bluff, a favoured trick of al-Andalus": the fleet transporting about 10,000 men from Morocco every few months, looking to the Europeans like an endless tide, as in the earlier wars against Castile, together with the seemingly endless Turks and Mamlūks. Threats, combined with the magnanimous offer of the Aragonese: their side of the Pyrenees and their first line of fortresses, and peace, leaving their allies to their fate; Genoa besieged. The extra gold came from the Angevin treasury. Genoa's four terms and Corsica to Tunis; Hungary's Vidin, Albanian lands and treasury. The Mamlūks and Ottomans tearing through Hungary.
+
+      **Invented colour.**
+      - The landings in daylight and the half that went home unseen (Trent's account says the fleet ferried the men; that the tide was smaller than it looked is the chronicle's reading of the bluff).
+      - The wording of the letters, and "in the name of the Aragonese" as the form of the Aragonese offer.
+      - Arbūna's last Muslim year (141 AH, 759) is history; the count of years is the chronicle's.
+      - The name *the Peace of Arbūna*, for the city at its eastern end (provisional; Trent may rename it).
+  - id: 0870-03-11-of-the-golden-road
+    'on': '1465-11-01'
+    title: Of the Golden Road
+    book: book-of-the-golden-century
+    verse: '62:10'
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    where:
+      - ishbiliyya
+    covers:
+      - 1465-11-01-the-golden-road
+      - 1465-11-13-colonial-authority
+    text: |
+      While the armies fought on the Ebro, the desert quietly became a road. For a generation the merchants of [Ishbīliya](place:ishbiliyya) had sent their factors south to Sijilmāsa and Tinbuktū and the courts of Mālī; in the autumn of 870 the dīwān noticed that it no longer had to worry about them. The caravans left on a calendar and came back on one. The qāḍīs of the oasis towns heard the merchants' quarrels and their judgments were kept. The counting houses of the capital planned around the desert convoys as confidently as farmers plan around a harvest.
+
+      Wealth that arrives once is luck, the treasurers wrote that year; wealth that arrives every season is power. Under the Emperor Ismāʿīl, they said, the desert had become al-Andalus's second sea, and al-Andalus its only fleet. The crown took the hint and fitted out caravans of its own.
+
+      Twelve days later the dīwān settled the question the burghers had raised on the eve of the war. It did not curtail them, as the umarāʾ had been curtailed; it gave them authority beyond the sea, in the colonies of Kūba and the islands, where their money and their ships were already doing the work. The lands across the ocean were declared settled lands, to be farmed and peopled, not merely held.
+
+      *And when the prayer has been concluded, disperse within the land and seek from the bounty of God, and remember God often that you may succeed.*
+    behind: |
+      **What Trent's screen and the save show.** The event *Influence Beyond the Horizon*, 1 November 1465: the gold road an institution, caravans on schedule, the judges of the oasis towns settling merchants' disputes, the counting houses of Šbilya planning around the convoys; "wealth that arrives once is luck; wealth that arrives every season is power"; "the desert has become our second sea, and we are its only fleet". Its option *Let the golden tide run*: The Golden Road while colonial dominance stays at 50, and the action to dispatch a gold caravan. The save of 25 April 1466: laws adopted 13 November 1465, settled colonies (colonial policy) and colonial authority for the burghers (the Rights of the Burghers law raised in February 1463).
+
+      **Invented colour.**
+      - The factors at Sijilmāsa, Tinbuktū and Mālī (the realm's trade offices there are on record; the factors are colour).
+      - The treasurers writing the event's lines; the crown "fitting out" caravans.
+      - The dīwān's reasoning for colonial authority over curtailment.
+questions:
+  - Is "the Peace of Arbūna" the right name for the peace of 24 April 1466, or should it carry another (the Peace of the Mountains, or of Ramaḍān 870)?
+  - The new lands north of the Pyrenees are held by the crown directly. Will they stay so, or go to a ṭāʾifa?

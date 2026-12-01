@@ -780,6 +780,51 @@
   kind: location
   game: santiago_compostela
 # ---- New lands. Until a name is approved the site uses naming.gameName (see NAMING.md and SYSTEMS.md, "Naming new lands").
+- id: kaqa
+  name: Kaqa
+  plain: Jaca
+  kind: location
+  game: jaca
+- id: daruqa
+  name: Dārūqa
+  plain: Daroca
+  arabic: دروقة
+  kind: location
+  game: daroca
+- id: tutila
+  name: Tuṭīla
+  plain: Tudela
+  arabic: تطيلة
+  kind: location
+  game: tudela
+- id: ifragha
+  name: Ifrāgha
+  plain: Fraga
+  arabic: إفراغة
+  kind: location
+  game: fraga
+- id: baiona
+  name: Baiona
+  plain: Bayonne
+  kind: location
+  game: bayonne
+- id: dacs
+  name: Dacs
+  plain: Dax
+  kind: location
+  game: dax
+- id: arbuna
+  name: Arbūna
+  plain: Narbonne
+  arabic: أربونة
+  kind: location
+  game: narbonne
+- id: qarqashuna
+  name: Qarqashūna
+  plain: Carcassonne
+  arabic: قرقشونة
+  kind: location
+  game: carcassonne
 - id: western-ocean
   name: Baḥr al-Ẓulumāt
   plain: the Sea of Darkness
@@ -863,6 +908,61 @@
   kind: location
   game: guanima
   naming: { status: unnamed, gameName: Guanima, meaning: 'The town of the Ilhas Baixas settlement, held by 1462.' }
+- id: bani-cuba
+  name: Bani Cuba
+  kind: location
+  game: bani_cuba
+  naming: { status: unnamed, gameName: Bani Cuba, meaning: 'A town of the Bayamo settlement, held by 1465.' }
+- id: baracoa-town
+  name: Baracoa
+  kind: location
+  game: baracoa
+  naming: { status: unnamed, gameName: Baracoa, meaning: 'A town of the Baracoa settlement, held by 1465.' }
+- id: barajagua
+  name: Barajagua
+  kind: location
+  game: barajagua
+  naming: { status: unnamed, gameName: Barajagua, meaning: 'A town of the Baracoa settlement, held by 1465.' }
+- id: guanimar
+  name: Guanimar
+  kind: location
+  game: guanimar
+  naming: { status: unnamed, gameName: Guanimar, meaning: 'A town of the Havana settlement, held by 1465.' }
+- id: habana
+  name: Habana
+  kind: location
+  game: habana
+  naming: { status: unnamed, gameName: Habana, meaning: 'A town of the Havana settlement, held by 1465.' }
+- id: magon
+  name: Magon
+  kind: location
+  game: magon
+  naming: { status: unnamed, gameName: Magon, meaning: 'A town of the Morón settlement, held by 1465.' }
+- id: west-sabaneneque
+  name: West Sabaneneque
+  kind: location
+  game: west_sabaneneque
+  naming: { status: unnamed, gameName: West Sabaneneque, meaning: 'A town of the Havana settlement, held by 1465.' }
+- id: abacoa
+  name: Abacoa
+  kind: location
+  game: abacoa
+  naming: { status: unnamed, gameName: Abacoa, meaning: 'A town of the Ilhas Baixas settlement, held by 1466.' }
+- id: bayaquitiri
+  name: Bayaquitiri
+  kind: location
+  game: bayaquitiri
+  naming: { status: unnamed, gameName: Bayaquitiri, meaning: 'A town of the Baracoa settlement, held by 1466.' }
+- id: guanamacabibes
+  name: Guanamacabibes
+  kind: location
+  game: guanamacabibes
+  naming: { status: unnamed, gameName: Guanamacabibes, meaning: 'A town of the Havana settlement, held by 1466.' }
+- id: south-camaguey
+  name: South Camagüey
+  kind: location
+  game: south_camaguey
+  naming: { status: unnamed, gameName: South Camagüey, meaning: 'A town of the Camagüey settlement, held by 1466.' }
 - id: bahamas
   name: Ilhas Baixas
   plain: the Bahamas

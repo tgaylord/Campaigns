@@ -32,4 +32,15 @@ None.
 | — |  |  | Mabuya | location |  | The town of the Camagüey settlement, held by 1462. |  |
 | — |  |  | Guantánamo | location |  | The town of the Baracoa settlement, held by 1462. |  |
 | — |  |  | Guanima | location |  | The town of the Ilhas Baixas settlement, held by 1462. |  |
+| — |  |  | Bani Cuba | location |  | A town of the Bayamo settlement, held by 1465. |  |
+| — |  |  | Baracoa | location |  | A town of the Baracoa settlement, held by 1465. |  |
+| — |  |  | Barajagua | location |  | A town of the Baracoa settlement, held by 1465. |  |
+| — |  |  | Guanimar | location |  | A town of the Havana settlement, held by 1465. |  |
+| — |  |  | Habana | location |  | A town of the Havana settlement, held by 1465. |  |
+| — |  |  | Magon | location |  | A town of the Morón settlement, held by 1465. |  |
+| — |  |  | West Sabaneneque | location |  | A town of the Havana settlement, held by 1465. |  |
+| — |  |  | Abacoa | location |  | A town of the Ilhas Baixas settlement, held by 1466. |  |
+| — |  |  | Bayaquitiri | location |  | A town of the Baracoa settlement, held by 1466. |  |
+| — |  |  | Guanamacabibes | location |  | A town of the Havana settlement, held by 1466. |  |
+| — |  |  | South Camagüey | location |  | A town of the Camagüey settlement, held by 1466. |  |
 | — |  |  | Kabinda | province |  | Settlement on the Kongo coast, under way since 1456. |  |

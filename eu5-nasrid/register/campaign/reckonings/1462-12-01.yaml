@@ -1,0 +1,288 @@
+date: '1462-12-01'
+title: The Sea Made Law
+summary: >-
+  From a save, Trent's screens and his account. Twenty-eight months in which the realm made itself ready.
+  The Ottomans, allies since 1459, drew al-Andalus into their war on Kyiv in January 1461; no part of the
+  realm fought in it. Settlers went out to Kūba with the crown's help, the Castilians of Burghush and Qūnka
+  first among them, and six towns rose there. In August 1462 the court took the sea as its law: the
+  Thalassocracy, and the dominion over the seas that came with it. The treasury, 442 in 1460, stood at 3,550.
+  The Angevin league watched al-Andalus's mastery of Europe climb from 64 to 74, one point short of the mark
+  that would free it to strike. Then, on 1 December 1462, the Emperor's half-brother Yūsuf, the realm's most
+  admired captain, let his followers demand the throne. Ismāʿīl refused.
+beats:
+  - id: 1460-11-16-a-fortress-for-kaqa
+    'on': '1460-11-16'
+    kind: realm
+    minor: true
+    what: >-
+      The court orders a fortress at Kaqa to close the last unguarded pass of the Pyrenees, against the
+      Angevins over the mountains. It is due in April 1462
+    where:
+      - kaqa
+    threads:
+      - grand-alliance
+    from:
+      - told
+    cite: Trent's account, 16 November 1460
+  - id: 1460-11-21-native-subjugation
+    'on': '1460-11-21'
+    kind: realm
+    minor: true
+    what: The crown adopts a native policy for the lands beyond the ocean, subjugation
+    threads:
+      - voyages
+    from:
+      - save
+    cite: save of 1 December 1462
+  - id: 1461-01-07-called-to-the-kyiv-war
+    'on': '1461-01-07'
+    kind: war
+    what: >-
+      The Ottomans, at war with Wallachia and Kyiv, call al-Andalus to their side, and it comes in with its
+      ṭāʾifas. No part of the realm fights; even Athens, restless under the crown, keeps to its fortress
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    threads:
+      - kyiv-war
+      - europe
+    from:
+      - save
+      - told
+    cite: save of 1 December 1462; Trent's account
+    detail:
+      Athens: loyalty 43 of 100 (Trent)
+  - id: 1461-03-25-a-son-for-the-king-of-banbaluna
+    'on': '1461-03-25'
+    kind: birth
+    minor: true
+    what: A son, Mukhtār, is born to Abū al-Ḥasan ʿAlī, king of Banbalūna
+    who:
+      - abu-al-hasan-ali-of-banbaluna
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 1 December 1462
+  - id: 1461-05-02-a-son-for-lubna
+    'on': '1461-05-02'
+    kind: birth
+    minor: true
+    what: A son, Saʿd, is born to the Emperor's daughter Lubnā
+    who:
+      - lubna-bint-ismail-ibn-muhammad
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 1 December 1462
+  - id: 1461-07-03-the-dewan-turns-to-the-colonies
+    'on': '1461-07-03'
+    kind: office
+    what: >-
+      Prince Aḥmad, head of the council, turns his seat to sending settlers to the colonies; in October Umm
+      al-Fatḥ follows him. Two of the six seats of the dīwān now work for the lands beyond the ocean
+    who:
+      - ahmad-ibn-muhammad-ibn-ismail
+      - umm-al-fath-bint-muhammad
+    threads:
+      - voyages
+    from:
+      - save
+    cite: save of 1 December 1462
+  - id: 1462-01-13-a-son-for-saad-ibn-ahmad
+    'on': '1462-01-13'
+    kind: birth
+    minor: true
+    what: A son, Aḥmad, is born to Saʿd, son of Aḥmad ibn Ismāʿīl
+    who:
+      - saad-ibn-ahmad-ibn-ismail
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 1 December 1462
+  - id: 1462-01-15-settlers-for-kuba
+    'on': '1462-01-15'
+    kind: realm
+    what: >-
+      As Sicily's integration nears its end, the crown grants money and favours to settlers who will cross to
+      the new islands, the Castilians of Burghush and Qūnka above all. By December six towns stand in Kūba
+    where:
+      - cuba
+      - qunka
+    threads:
+      - voyages
+      - sicily
+    from:
+      - told
+      - save
+    cite: Trent's account, January 1462; save of 1 December 1462
+    detail:
+      new towns: Guaniguanico and Marién (Havana), Guamuhaya (Morón), Mabuya (Camagüey), Guantánamo (Baracoa), Guanima (Ilhas Baixas)
+  - id: 1462-04-02-shams-promotes-andalusi-ways
+    'on': '1462-04-02'
+    kind: office
+    minor: true
+    what: Shams bint Muḥammad turns her seat in the dīwān from the new lands to spreading Andalusī ways
+    who:
+      - shams-bint-muhammad
+    from:
+      - save
+    cite: save of 1 December 1462
+  - id: 1462-07-14-a-daughter-for-aisha
+    'on': '1462-07-14'
+    kind: birth
+    minor: true
+    what: A daughter, Shams, is born to ʿĀʾisha bint Aḥmad
+    who:
+      - aisha-bint-ahmad-ibn-muhammad
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 1 December 1462
+  - id: 1462-08-07-the-thalassocracy
+    'on': '1462-08-07'
+    kind: realm
+    what: >-
+      The fleet's great expansion is judged a success, and the court makes the sea its law: the Thalassocracy,
+      and dominion over the seas. War galleys are on the stocks in every arsenal from Barshalūna to the Algarve
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    threads:
+      - grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screens and account of 7 August 1462
+    detail:
+      Thalassocracy reform: +10% maritime trade advantage, +20% ship-building speed, a monthly push toward the sea
+      Dominion over the Seas (to the end of the age): one more naval governor, −10% manpower, slower decay of maritime presence
+      the realm that day: treasury 1,090; stability 49; 5.40 million souls; prestige 84
+  - id: 1462-11-16-the-angevin-fleet
+    'on': '1462-11-16'
+    kind: world
+    minor: true
+    what: >-
+      The dīwān's count of the Angevin navy: thirty-one heavy ships and sixteen galleys. The fleet must grow
+      before any war
+    threads:
+      - grand-alliance
+    from:
+      - told
+    cite: Trent's account
+  - id: 1462-12-01-yusufs-claim
+    'on': '1462-12-01'
+    kind: crown
+    what: >-
+      The Emperor's half-brother Yūsuf, whose following has grown to rival the throne's, is named by his
+      supporters as the rightful emperor; they demand that Ismāʿīl abdicate or face civil war. Ismāʿīl refuses
+    who:
+      - yusuf-ibn-muhammad-ibn-ismail
+      - ismail-ibn-muhammad-ibn-ismail
+    where:
+      - gharnata
+    threads:
+      - yusufs-claim
+      - house
+    from:
+      - seen
+      - told
+      - save
+    cite: Trent's screen and account of 1 December 1462; save of 1 December 1462
+  - id: 1462-12-01-the-realm-before-the-war
+    'on': '1462-12-01'
+    kind: realm
+    minor: true
+    what: >-
+      The treasury stands at 3,550, from 442 in August 1460; society keeps moving toward free subjects; the
+      mastery of Europe stands at 74
+    threads:
+      - grand-alliance
+      - estates
+    from:
+      - save
+    cite: saves of 10 August 1460 and 1 December 1462
+    detail:
+      the meters: European dominance 63.6 to 73.9, colonial 35.8 to 43.1, flashpoint 28.5 to 47.6; the league may declare at 75
+      serfdom against free subjects: 49.9 to 55.6
+      building: fine cloth guilds +5, masons +3, markets +3, clay pits +3
+tellings:
+  - id: 0866-11-11-of-the-sea-made-law
+    'on': '1462-08-07'
+    title: Of the Sea Made Law
+    book: book-of-the-encircling-sea
+    verse: '22:65'
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+      - yusuf-ibn-ismail-ibn-muhammad
+      - ahmad-ibn-muhammad-ibn-ismail
+      - umm-al-fath-bint-muhammad
+    where:
+      - ishbiliyya
+      - cuba
+      - qunka
+    covers:
+      - 1461-07-03-the-dewan-turns-to-the-colonies
+      - 1462-01-15-settlers-for-kuba
+      - 1462-08-07-the-thalassocracy
+      - 1462-11-16-the-angevin-fleet
+    text: |
+      For thirty years the sea had been one man's passion. The Emperor Muḥammad had loved boats more than the dīwān; his son [Ismāʿīl](person:ismail-ibn-muhammad-ibn-ismail) had made the crown prince [Yūsuf](person:yusuf-ibn-ismail-ibn-muhammad) admiral at sixteen; the arsenals of 835 had been built against one Genoese fleet and one crusade. The old umarāʾ of the interior had borne it as they bore the weather. A passion passes with the man who holds it.
+
+      This one did not. By the summer of 866 the clerks of the Dār al-Ṣināʿa in [Ishbīliya](place:ishbiliyya) could report what the court had half forgotten it was waiting to hear: the fleet's great building was done, and it had worked. The new hulls rode in every harbour from Barshalūna to the Algarve, the crews were seasoned, the corsairs had learned to keep away, and a governor could reach a coast a month's sail off as surely as a valley a week's ride away. On 11 Dhū al-Qaʿda 866 the Emperor put it into law. The realm would be ruled by the sea and from it: the shipwrights given every precedence, the coasts governed as provinces, and the whole of the state turned, a little more each year, to face the water. The jurists called it the dominion over the seas, and wrote that it would hold until the age was out.
+
+      The dīwān had already turned. [Prince Aḥmad](person:ahmad-ibn-muhammad-ibn-ismail), who had spent his life on roads and mills, gave his seat in 865 to sending settlers across the Sea of Darkness, and his niece [Umm al-Fatḥ](person:umm-al-fath-bint-muhammad) followed him. In the winter of 866, as Sicily was nearly folded into the crown, the treasury paid passage, seed and land to any who would go, and the Castilians of Burghush and [Qūnka](place:qunka), the poorest of the Emperor's subjects and the least loved at court, went first. By the end of the year six towns stood in [Kūba](place:cuba) and the low islands beside it.
+
+      There was a reason for the haste beyond the sea's own pull. The Angevin king kept thirty-one great ships and sixteen galleys, and the dīwān counted them every season. When the Franks came, they would come by the mountains; but whoever held the sea would decide how long they could stay.
+
+      *Do you not see that God has subjected to you whatever is on the earth and the ships which run through the sea by His command? And He restrains the sky from falling upon the earth, unless by His permission. Indeed God, to the people, is Kind and Merciful.*
+    behind: |
+      **What the save shows.** This note draws on the saves of 10 August 1460 and 1 December 1462.
+      - *The dīwān:* Aḥmad ibn Muḥammad's seat moved from changing the societal values to sending settlers to the colonies on 3 July 1461; Umm al-Fatḥ's from integrating the new lands on 4 October 1461. Native policy: subjugation, from 21 November 1460.
+      - *The colonies:* six new towns in Cuba and the Bahamas (Guaniguanico, Marién, Guamuhaya, Mabuya, Guantánamo, Guanima).
+      - *The realm:* treasury 442 to 3,550; society toward free subjects, 49.9 to 55.6.
+
+      **From Trent's account and screens.** The settlers' incentives of January 1462, especially Castilians near Burgos and Cuenca, as Sicily's integration completes. The event of 7 August 1462, *The Fruits of our Labor*: the naval expansion a success, ships and sailors, pirates no longer a hindrance, distant shores easier to govern; the Thalassocracy reform unlocked and Dominion over the Seas to the end of the game. The naval focus taking root at court, no longer one emperor's obsession but part of the fabric of al-Andalus. The Angevin navy of 31 heavy ships and 16 galleys (November 1460).
+
+      **Invented colour.**
+      - The old umarāʾ bearing the sea "as they bore the weather".
+      - The Dār al-Ṣināʿa's clerks reporting; the jurists' wording of the reform.
+      - Passage, seed and land as the settlers' incentives; the Castilians as the least loved at court (from the court's long coldness to Castilians, SYSTEMS §5).
+  - id: 0867-03-08-of-the-pretender
+    'on': '1462-12-01'
+    title: Of the Pretender
+    book: book-of-the-golden-century
+    verse: '2:247'
+    who:
+      - yusuf-ibn-muhammad-ibn-ismail
+      - ismail-ibn-muhammad-ibn-ismail
+      - muhammad-ibn-yusuf-ibn-muhammad
+    where:
+      - gharnata
+      - ishbiliyya
+    covers:
+      - 1462-12-01-yusufs-claim
+      - 1462-12-01-the-realm-before-the-war
+    text: |
+      Six years before, the Emperor had brought his half-brother to court against advice. [Yūsuf ibn Muḥammad](person:yusuf-ibn-muhammad-ibn-ismail) was the old Emperor Muḥammad's son by the lady Jadīla, of the same blood as Ismāʿīl on one side and a better one, some said, on the other; and he was the one prince of the house whom common soldiers would follow anywhere. The court had warned that such a man near the throne would want to sit on it. Ismāʿīl had answered that such a man far from the throne would want it more.
+
+      On 8 Rabīʿ al-Awwal 867 the court learned which of them was right. Yūsuf's friends in [Gharnāṭa](place:gharnata), and then in half the garrisons of the south, began to say aloud that the realm stood on the edge of the greatest war of its age with an emperor who talked where it needed one who fought. They named Yūsuf the rightful sultan and sent [Ishbīliya](place:ishbiliyya) an ultimatum, couched as a petition: let Ismāʿīl lay down the crown in his brother's favour, for the sake of al-Andalus, or let al-Andalus decide between them.
+
+      Ismāʿīl read it in the dīwān and answered in one line, that he would never give up the rule to a pretender. Then he did what he had always done. He did not arrest his brother, nor exile him, nor touch his house. He sent for Yūsuf's eldest son, [Muḥammad](person:muhammad-ibn-yusuf-ibn-muhammad), twenty-four and already a hardened soldier, and within three months gave him an army.
+
+      Whether that was trust or a hostage, nobody at court could decide. The faction did not rise. It did not disperse either.
+
+      *And their prophet said to them, "Indeed, God has sent to you Saul as a king." They said, "How can he have kingship over us while we are more worthy of kingship than him and he has not been given any measure of wealth?" He said, "Indeed, God has chosen him over you and has increased him abundantly in knowledge and stature. And God gives His sovereignty to whom He wills. And God is all-Encompassing and Knowing."*
+    behind: |
+      **What the save shows.** The save of 1 December 1462, taken before the event was answered, has a pretender rebel faction in the realm naming Yūsuf ibn Muḥammad (born 1416), son of the Emperor Muḥammad by Jadīla, as its target character. His son Muḥammad (born 1438) commands Jayš 5 by the save of 25 February 1463.
+
+      **From Trent's screen and account.** The event *Rebellion of Yūsuf Nasrid*, 1 December 1462: the courtier, using his popularity, now rivals the Emperor; his supporters demand abdication in his favour or civil war. Trent chose "We will never give up the rulership to a pretender!" He reads it as a pretender whose support remains to be seen, suppressed for now. Yūsuf's invitation to court in 1456 is from Trent's screens of that year.
+
+      **Invented colour.**
+      - Ismāʿīl's answer to the court in 1456.
+      - The faction's arguments and the garrisons of the south.
+      - The ultimatum "couched as a petition".
+      - The Emperor's giving Yūsuf's son an army as a deliberate answer: the save shows only that he commands one by February 1463.
+questions:
+  - Was the fortress at Kaqa finished in April 1462 as planned?

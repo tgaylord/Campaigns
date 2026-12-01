@@ -3,11 +3,12 @@ arabic: أحمد بن محمد
 house: Naṣrid
 tier: central
 born: '1403-06-10'
+died: '1465-04-10'
 father: muhammad-ibn-ismail-ibn-saad
 mother: isabel-de-montsoriu
 roles:
   - member of the dīwān (from 1429)
-  - head of the Emperor Ismāʿīl's council (from 1453)
+  - head of the Emperor Ismāʿīl's council (1453–1465)
 traits:
   - architect
 stats:
@@ -73,6 +74,8 @@ note: >-
   Saʿd. Children: Saʿd (29 April 1423) by Muʾmina, Muʾmina (14 June 1423) by ʿĀʾisha, Ismāʿīl (1 August 1424)
   by Dīma (saves of 1423 and 1424). In June 1430 the game marked him an architect; like his forebears a
   builder, he imagined the greatest structures for the capital (Trent's account and screenshot).
+  He died of fever on 10 April 1465, at sixty-one, in the third year of the war with the Angevins; his seat
+  went to the Emperor's daughter Mumina (save of 17 June 1465).
 game:
   id: 16805391
   name: Ahmad

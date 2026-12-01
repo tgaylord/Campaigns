@@ -38,12 +38,14 @@
 - kind: story
   id: grand-alliance
   title: The Grand Alliance
-  state: open
+  state: closed
   from: '1447-08-01'
+  to: '1466-04-24'
   premise: >-
     A league of Christian powers against al-Andalus, called together by the Angevins in 1447 and grown after
     the conquest of Sicily. Its members embargo al-Andalus and stand together if it attacks any of them; they
-    may make war on it only once its mastery of Europe or of the seas grows past bearing.
+    may make war on it only once its mastery of Europe or of the seas grows past bearing. Broken in the War of
+    the Grand Alliance (1463–1466): each member made its own peace on 24 April 1466 and left the league.
 - kind: story
   id: voyages
   title: The voyages
@@ -77,11 +79,65 @@
     Yūsuf ibn Muḥammad, the Emperor's half-brother and the realm's most admired leader, brought to court in
     1456 despite the court's fears. In December 1462 his following demands that Ismāʿīl abdicate in his
     favour, and the Emperor refuses.
+- id: war-of-the-grand-alliance
+  kind: war
+  title: The War of the Grand Alliance
+  state: closed
+  from: '1463-02-25'
+  to: '1466-04-24'
+  premise: >-
+    The Emperor Ismāʿīl's war on the Angevins, declared on 25 February 1463 a point short of the mastery of
+    Europe that would have freed their league to strike first, to show which crown stood higher (the war goal
+    'show superiority'). The whole Grand Alliance came in against him, France with it, and all four of his
+    allies came in for him.
+  outcome: >-
+    Three separate peaces on 24 April 1466, after a bluff. The Angevins ceded their side of the Pyrenees, 26
+    towns from Bayonne to Narbonne, and paid reparations from their treasury; Genoa opened its ports to
+    Andalusī and allied fleets, lifted its tariffs, paid reparations and gave Corsica to Tunis; Hungary gave
+    Vidin and its Albanian lands to the Ottomans and much of its treasury to the Mamlūks. The Grand Alliance
+    broke up.
+  sides:
+    attackers:
+      - al-Andalus
+      - Taifa of León
+      - Aragon
+      - Taifa of Galicia
+      - Taifa of Burgos
+      - Taifa of Pamplona
+      - Mamluks
+      - Morocco
+      - Tunis
+      - Ottomans
+    defenders:
+      - Angevins
+      - France
+      - Aquitaine
+      - Normandy
+      - Brittany
+      - Toulouse
+      - Burgundy
+      - Flanders
+      - Genoa
+      - Hungary
+      - Montferrat
+      - Savoy
+      - Viennois
+      - Arborea
+  note: >-
+    About 91 battles to June 1465 and more after. The Emperor's side won the field 18 times to 8 by then, and the
+    Franks lost some 294,000 men to its 189,000 (Trent's war screen of 17 June 1465). War score at that date
+    +22.9: 17 from battles, 8 from the war goal held, −2.1 from occupations. The professional armies, Jaysh
+    al-Zallāqa and Jaysh al-Arak, fought in nearly every battle from mid-1463; N'Ignasi de Rocabertí led the
+    levies, sixty thousand at the start and sixteen thousand by 1465. In the east the Ottomans and Mamlūks
+    tore through Hungary (Trent).
+  game: 1st Andalusia–Anjou War
 - id: kyiv-war
   kind: war
   title: The Ottoman War on Kyiv
-  state: open
+  state: closed
   from: '1461-01-05'
+  to: '1463-02-25'
+  outcome: Over by February 1463, with no part of al-Andalus having fought in it (Trent; save of 25 February 1463).
   premise: >-
     The Ottomans' war for a province (the casus belli 'conquer province', backed by their assembly) against
     Wallachia, Kyiv and their friends. Al-Andalus, their ally since 1459, is called in two days later with
@@ -111,7 +167,7 @@
   note: >-
     Al-Andalus joined on 7 January 1461 (Trent dates it 6 March 1461), but no part of the realm fought, not
     even Athens, still restless (loyalty 43 of 100) in its fortress (Trent). Ten battles to July 1462, all in
-    the east. Over by February 1463 (Trent).
+    the east.
 - id: galician-nobles-war
   kind: war
   title: The Galician Nobles' War

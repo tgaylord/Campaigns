@@ -1,0 +1,19 @@
+name: Aḥmad ibn Saʿd ibn Aḥmad
+arabic: أحمد بن سعد بن أحمد
+house: Naṣrid
+born: '1444-12-18'
+traits:
+  - born_to_the_saddle
+roles:
+  - general of Jaysh al-Arak (from 1463)
+stats:
+  adm: 75
+  dip: 58
+  mil: 86
+note: >-
+  Grandson of Prince Aḥmad, son of Saʿd ibn Aḥmad and of Umm al-Fatḥ bint Ismāʿīl. At eighteen he led Jayš 4,
+  which the court named Jaysh al-Arak; after the second battle of Dacs (19 June 1463) he was called born to the
+  saddle. He commanded at Pedraza, Lerma, Villadiego and Fraga (Trent's screens; save of 25 February 1463).
+game:
+  id: 96485
+  name: Ahmad

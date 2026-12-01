@@ -1,0 +1,20 @@
+name: Muḥammad ibn Yūsuf ibn Muḥammad
+arabic: محمد بن يوسف بن محمد
+house: Naṣrid
+born: '1438-08-05'
+father: yusuf-ibn-muhammad-ibn-ismail
+traits:
+  - hardy_warrior
+roles:
+  - general of Jaysh al-Zallāqa (from 1463)
+stats:
+  adm: 64
+  dip: 47
+  mil: 68
+note: >-
+  Son of the pretender Yūsuf by his wife ʿĀʾisha, and nephew of the Emperor Ismāʿīl. Three months after his
+  father's following demanded the throne, the Emperor gave him an army, Jayš 5, which the court named Jaysh
+  al-Zallāqa. He won at Dacs in June 1463 (Trent's screens; save of 25 February 1463).
+game:
+  id: 16803780
+  name: Muhammad

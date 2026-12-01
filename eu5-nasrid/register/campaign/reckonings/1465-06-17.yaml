@@ -1,0 +1,565 @@
+date: '1465-06-17'
+title: The War of the Grand Alliance
+summary: >-
+  From a save, Trent's many screens and his account. Twenty-eight months of the greatest war al-Andalus has
+  fought. The crown prince destroyed an Angevin squadron in the Gulf of Roses in March 1463; the ʿulamāʾ
+  proclaimed the struggle; the two professional armies, soon named Jaysh al-Zallāqa and Jaysh al-Arak, won
+  four battles on the far side of the Pyrenees and sprang the trap at Baiona. Then France came south with
+  a host of a hundred and forty thousand and twice beat the levies before Banbalūna, at a cost the Franks
+  could not repay. From January 1465 the war moved into Aragon and Castile, and the Franks lost seven battles
+  running. Prince Aḥmad, the builder, died of fever in April. By June the Franks had lost 294,000 men to
+  189,000, and the war stood at +22.9 for al-Andalus.
+beats:
+  - id: 1463-03-24-the-gulf-of-roses
+    'on': '1463-03-24'
+    kind: battle
+    what: >-
+      In the Gulf of Roses the crown prince Yūsuf, with forty-six galleys, meets an Angevin squadron of
+      fifteen sail, six of them great ships, and sinks or takes every one, for the loss of four galleys
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account of 24 March 1463
+    detail:
+      war score: +2.82
+  - id: 1463-04-01-ascendancy-in-europe
+    'on': '1463-04-01'
+    kind: crown
+    what: >-
+      With al-Andalus at the summit of Europe's measure, the Emperor Ismāʿīl takes on a harder face: men begin
+      to call him malevolent. While the realm holds that height, its armies are the Sword of the West
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - save
+    cite: Trent's screens of 1 April 1463; save of 17 June 1465
+    detail:
+      Malevolent: less political influence and subject loyalty, harder marriages; he may banish courtiers
+      Sword of the West: +10% damage against unbelievers, while European dominance stays at 75
+  - id: 1463-04-01-the-fatwa
+    'on': '1463-04-01'
+    kind: realm
+    what: The ʿulamāʾ, summoned by the Emperor, proclaim the struggle against the unbeliever
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 1 April 1463
+  - id: 1463-05-31-donibane-garazi
+    'on': '1463-05-31'
+    kind: battle
+    what: >-
+      At Donibane Garazi, on the northern slope of the Pyrenees, nine and a half thousand Andalusīs beat an
+      Aquitanian host of nearly twenty-eight thousand: the first great skirmish of the north
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account of 31 May 1463
+    detail:
+      losses: al-Andalus 1,122; Aquitaine 2,440
+  - id: 1463-06-14-dacs
+    'on': '1463-06-14'
+    kind: battle
+    what: >-
+      At Dacs, Muḥammad, son of the pretender Yūsuf, with twenty-two thousand of the professional army, breaks
+      a force of Angevin mercenaries
+    who:
+      - muhammad-ibn-yusuf-ibn-muhammad
+    where:
+      - dacs
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screens of 14 June 1463
+    detail:
+      losses: al-Andalus 598; the Angevins 3,282 of 4,904
+  - id: 1463-06-19-second-dacs
+    'on': '1463-06-19'
+    kind: battle
+    what: >-
+      On the day of the feast that ends Ramaḍān, at Dacs again, Aḥmad ibn Saʿd, eighteen, beats the main
+      Aquitanian army. He is called born to the saddle from that day
+    who:
+      - ahmad-ibn-saad-ibn-ahmad
+    where:
+      - dacs
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screens of 19 June 1463
+    detail:
+      losses: al-Andalus 1,879; Aquitaine 5,852 of 25,423
+      war score: +1.31
+  - id: 1463-07-03-the-trap-at-baiona
+    'on': '1463-07-03'
+    kind: battle
+    what: >-
+      The beaten Aquitanians fall back on their fortress of Baiona to regroup, and find it already besieged by
+      the Aragonese and Navarrese of the ṭāʾifas. The Andalusī army comes up behind them. Caught between,
+      they lose four thousand men
+    where:
+      - baiona
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screens and account, June and 3 July 1463
+    detail:
+      losses: al-Andalus and the ṭāʾifas 1,273; Aquitaine 4,041
+  - id: 1463-07-03-the-armies-named
+    'on': '1463-07-03'
+    kind: office
+    what: >-
+      The court names its two professional armies for the great victories of the old Andalusīs over the
+      northern kings: Jayš 5 under Muḥammad ibn Yūsuf becomes Jaysh al-Zallāqa, Jayš 4 under Aḥmad ibn Saʿd
+      Jaysh al-Arak
+    who:
+      - muhammad-ibn-yusuf-ibn-muhammad
+      - ahmad-ibn-saad-ibn-ahmad
+    where:
+      - jaysh-al-zallaqa
+      - jaysh-al-arak
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - told
+    cite: Trent, November 2026
+  - id: 1464-02-09-first-iruna
+    'on': '1464-02-09'
+    kind: battle
+    what: >-
+      Before Banbalūna, at the battle the Navarrese call Iruña, the professional armies and Rocabertí's levies
+      catch a French host besieging the city. Reinforcements pour in on both sides for months, a quarter of a
+      million men in all. The French keep the field, at the cost of a third of their host
+    who:
+      - ignasi-de-rocaberti
+    where:
+      - banbaluna
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screens and account, 1463–9 February 1464
+    detail:
+      engaged: France and its allies about 142,900; al-Andalus and its allies about 113,500
+      losses: France 48,941; al-Andalus 28,340
+      war score: −11.27
+  - id: 1464-04-15-the-catalan-merchants-dismissed
+    'on': '1464-04-15'
+    kind: realm
+    what: >-
+      The Christian merchants of the Catalan privileges, backed by the Aragonese burghers, demand still more
+      in the middle of the war. The Emperor strips them of their privileges altogether
+    who:
+      - ismail-ibn-muhammad-ibn-ismail
+    threads:
+      - estates
+    from:
+      - seen
+      - told
+      - save
+    cite: Trent's screen and account of 15 April 1464; save of 17 June 1465
+    detail:
+      the Catalan Merchant Privileges: granted 1410; they had held the nobles' power down by a fifth and the burghers' by a tenth
+      Aragon: 40 points of good will lost
+  - id: 1464-04-19-a-son-for-the-king-of-banbaluna
+    'on': '1464-04-19'
+    kind: birth
+    minor: true
+    what: A son, Ramaḍān, is born to Abū al-Ḥasan ʿAlī, king of Banbalūna
+    who:
+      - abu-al-hasan-ali-of-banbaluna
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 17 June 1465
+  - id: 1464-06-02-death-of-manar
+    'on': '1464-06-02'
+    kind: death
+    minor: true
+    what: Mänär of Valencia, explorer and one of the crown's favourites, falls in battle
+    who:
+      - manar-yavantey
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - save
+      - told
+    cite: save of 17 June 1465; Trent
+  - id: 1464-08-03-second-iruna
+    'on': '1464-08-03'
+    kind: battle
+    what: >-
+      The second battle of Iruña. The French keep the field again, and lose another thirty-two thousand. From
+      friends at the French court word comes that the Angevins, the French, the Aquitanians and the
+      Toulousains have no more men to raise
+    who:
+      - ignasi-de-rocaberti
+    where:
+      - banbaluna
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account of 3 August 1464
+    detail:
+      engaged: France and its allies about 129,400; al-Andalus about 83,600
+      losses: France 32,602; al-Andalus 23,386
+      war score: −8.16
+      al-Andalus's own reserve: 25,000 men, 9,000 needed to bring the regulars back to strength, more arriving from the East
+  - id: 1465-01-13-a-son-for-saad-ibn-ahmad
+    'on': '1465-01-13'
+    kind: birth
+    minor: true
+    what: A son, Ismāʿīl, is born to Saʿd, son of Aḥmad ibn Ismāʿīl
+    who:
+      - saad-ibn-ahmad-ibn-ismail
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 17 June 1465
+  - id: 1465-01-16-qalat-ayyub
+    'on': '1465-01-16'
+    kind: battle
+    what: The war turns mobile in the interior. At Qalʿat Ayyūb an Angevin army is beaten in the Ebro country
+    where:
+      - qalat-ayyub
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account, January 1465
+    detail:
+      engaged: al-Andalus 22,300; the Angevins 18,948
+      losses: al-Andalus 2,237; the Angevins 9,394
+  - id: 1465-02-01-risa
+    'on': '1465-02-01'
+    kind: battle
+    what: Rocabertí beats the Angevins at Risa and takes a hundred and four of their guns
+    who:
+      - ignasi-de-rocaberti
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 1 February 1465
+    detail:
+      losses: al-Andalus 9,653; the Angevins 10,369
+      war score: +3.41
+  - id: 1465-02-21-daruqa
+    'on': '1465-02-21'
+    kind: battle
+    what: At Dārūqa the army of Normandy, fifty-three thousand strong, is beaten by forty-three thousand
+    who:
+      - ignasi-de-rocaberti
+    where:
+      - daruqa
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 21 February 1465
+    detail:
+      losses: al-Andalus 4,690; Normandy 11,065
+      war score: +2.68
+  - id: 1465-03-12-a-daughter-for-abd-al-jalil
+    'on': '1465-03-12'
+    kind: birth
+    minor: true
+    what: A daughter, Hājar, is born to ʿAbd al-Jalīl al-Qubbāṣī
+    who:
+      - abd-al-jalil-al-qubbasi
+    from:
+      - save
+    cite: save of 17 June 1465
+  - id: 1465-03-13-second-qalat-ayyub
+    'on': '1465-03-13'
+    kind: battle
+    what: At Qalʿat Ayyūb again, the army of Toulouse, seventeen thousand men, is destroyed to the last man
+    who:
+      - ignasi-de-rocaberti
+    where:
+      - qalat-ayyub
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 13 March 1465
+    detail:
+      losses: al-Andalus 1,354; Toulouse 17,147, all it had in the field
+      war score: +3.15
+  - id: 1465-04-08-sepulveda
+    'on': '1465-04-08'
+    kind: battle
+    minor: true
+    what: At Sepúlveda, on the meseta, an Angevin column of seventeen hundred is cut down
+    who:
+      - ignasi-de-rocaberti
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 8 April 1465
+    detail:
+      losses: al-Andalus 264; the Angevins 1,723
+  - id: 1465-04-10-death-of-prince-ahmad
+    'on': '1465-04-10'
+    kind: death
+    what: >-
+      Prince Aḥmad, the Emperor's half-brother, head of his council for twelve years and the builder of the
+      reign, dies of fever at sixty-one. His seat passes to the Emperor's daughter Mumina, his son's wife
+    who:
+      - ahmad-ibn-muhammad-ibn-ismail
+      - mumina-bint-ismail
+      - ismail-ibn-muhammad-ibn-ismail
+    threads:
+      - two-princes
+      - towns
+      - house
+    from:
+      - save
+    cite: save of 17 June 1465
+  - id: 1465-05-14-pedraza
+    'on': '1465-05-14'
+    kind: battle
+    what: >-
+      At Pedraza, Jaysh al-Arak under Aḥmad ibn Saʿd beats an Angevin army led by a prince of the royal house,
+      and takes or breaks seven hundred of its eight hundred guns
+    who:
+      - ahmad-ibn-saad-ibn-ahmad
+    where:
+      - jaysh-al-arak
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+    cite: Trent's screen of 14 May 1465
+    detail:
+      losses: al-Andalus 3,809; the Angevins 10,360
+      war score: +2.41
+  - id: 1465-06-17-lerma
+    'on': '1465-06-17'
+    kind: battle
+    what: >-
+      At Lerma the two named armies, without the levies, meet France's own professional army and break it
+    who:
+      - ahmad-ibn-saad-ibn-ahmad
+      - muhammad-ibn-yusuf-ibn-muhammad
+    where:
+      - jaysh-al-zallaqa
+      - jaysh-al-arak
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account of 17 June 1465
+    detail:
+      losses: al-Andalus 1,954; France 6,385 of 10,700, and 696 of its 1,000 guns
+  - id: 1465-06-17-the-ottomans-step-back
+    'on': '1465-06-17'
+    kind: world
+    what: >-
+      The alliance with the Ottomans has lapsed: the Turks have taken the mastery of arms in the Muslim world
+      from al-Andalus. The courts stay friendly, and the sultan's armies stay in the war, tearing through
+      Hungary beside the Mamlūks
+    threads:
+      - war-of-the-grand-alliance
+      - europe
+    from:
+      - save
+      - told
+    cite: save of 17 June 1465; Trent's account
+  - id: 1465-06-17-the-war-as-it-stands
+    'on': '1465-06-17'
+    kind: realm
+    what: >-
+      The war as it stands: +22.9 for al-Andalus, eighteen battles won to eight, and the Franks bled of 294,000
+      men to the Emperor's side's 189,000. At home the army has grown from 42 regiments to 64; the treasury has
+      fallen to 2,358, the reserve of men to 13,000, stability to 45
+    threads:
+      - war-of-the-grand-alliance
+    from:
+      - seen
+      - save
+    cite: Trent's war screen of 17 June 1465; saves of 25 February 1463 and 17 June 1465
+    detail:
+      war score: 17 from 91 battles, 8 from the war goal held, −2.1 from occupations and blockades
+      men under arms: al-Andalus's side 354,000; the Grand Alliance's 279,000
+      in Kūba: seven more towns, Habana and Guanimar among them
+tellings:
+  - id: 0867-10-15-of-the-northern-passes
+    'on': '1463-07-03'
+    title: Of the Gulf of Roses and the Northern Passes
+    book: book-of-the-franks
+    verse: '3:13'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+      - ismail-ibn-muhammad-ibn-ismail
+      - muhammad-ibn-yusuf-ibn-muhammad
+      - ahmad-ibn-saad-ibn-ahmad
+    where:
+      - dacs
+      - baiona
+      - jaysh-al-zallaqa
+      - jaysh-al-arak
+    covers:
+      - 1463-03-24-the-gulf-of-roses
+      - 1463-04-01-ascendancy-in-europe
+      - 1463-04-01-the-fatwa
+      - 1463-05-31-donibane-garazi
+      - 1463-06-14-dacs
+      - 1463-06-19-second-dacs
+      - 1463-07-03-the-trap-at-baiona
+      - 1463-07-03-the-armies-named
+    text: |
+      The first blow fell at sea, where the court had always meant it to. On 3 Rajab 867 the crown prince [Yūsuf](person:yusuf-ibn-ismail-ibn-muhammad), who had held the admiralty since he was sixteen, found an Angevin squadron in the Gulf of Roses: fifteen sail, six of them the great round-hulled ships the Franks had been building against him for a decade. He had forty-six galleys. When the smoke cleared there were no Angevin ships left on the water, and four of his own were gone. The Franks' road by sea into the Middle Sea was shut, and stayed shut.
+
+      Eight days later the Emperor [Ismāʿīl](person:ismail-ibn-muhammad-ibn-ismail) summoned the ʿulamāʾ and asked them to proclaim the struggle against the unbeliever, and they did. Men noticed that spring that something in him had hardened. He had always been the talker of the two princes, the one who told men in private what they wished to hear; now he told them what he wished, and smiled less. The courts of Europe began to call him malevolent. At home the soldiers called their armies the Sword of the West.
+
+      The armies themselves went over the mountains. Al-Andalus had marched north of the Pyrenees before, in the days of al-Samḥ and ʿAbd al-Raḥmān al-Ghāfiqī, and had not done it since. On 12 Ramaḍān nine thousand men beat an Aquitanian host three times their number at Donibane Garazi, below the pass. On 26 Ramaḍān, at [Dacs](place:dacs) on the Adour, [Muḥammad](person:muhammad-ibn-yusuf-ibn-muhammad), the pretender's son, given his army only that spring, destroyed a column of the Angevin king's mercenaries. Five days later, on the morning of ʿĪd al-Fiṭr, the Aquitanians came back to Dacs with twenty-five thousand men, and [Aḥmad ibn Saʿd](person:ahmad-ibn-saad-ibn-ahmad), eighteen years old and Prince Aḥmad's grandson, broke them with his horse. His troopers said afterwards he had been born in the saddle.
+
+      What was left of the Aquitanians fell back on their fortress of [Baiona](place:baiona), on the sea, to rest behind its walls. They came over the last rise to find the walls already ringed: the Aragonese and Navarrese of the ṭāʾifas had marched along the coast and sat down before the town a week earlier. While the Aquitanians formed to break the siege, the army they had fled came up behind them. On 15 Shawwāl four thousand Franks died between the two, against a thousand of the Emperor's men.
+
+      The court in Ishbīliya named the two armies that summer, for victories the Andalusīs of old had won over the kings of the north. Muḥammad's became [Jaysh al-Zallāqa](place:jaysh-al-zallaqa), for the field where Yūsuf ibn Tāshfīn broke Alfonso in 479: a Yūsuf's victory for a Yūsuf's son. Aḥmad's, all horse and fury, became [Jaysh al-Arak](place:jaysh-al-arak), for the great cavalry day of 591. Nobody said aloud what the first name meant. Everybody understood it.
+
+      *Already there has been for you a sign in the two armies which met, one fighting in the cause of God and another of disbelievers. They saw them to be twice their number by their eyesight. But God supports with His victory whom He wills. Indeed in that is a lesson for those of vision.*
+    behind: |
+      **What the saves and Trent's screens show.** Battle screens for the Gulf of Roses (24 March 1463: 46 Andalusī galleys under the heir against 8 galleys, a cog and 6 heavy ships, all lost; 4 Andalusī galleys lost; +2.82), Donibane Garazi (31 May: 9,496 against 27,868; losses 1,122 and 2,440), Dacs (14 June: Muḥammad, 22,100 against Anjou's 4,904 mercenaries; losses 598 and 3,282), the second Dacs (19 June: Aḥmad, 21,501 against Aquitaine's 25,423; losses 1,879 and 5,852) and Baiona (3 July: Aragon's general with al-Andalus's army, 30,995 against Aquitaine's 19,560; losses 1,273 and 4,041). The events *Ascendancy in Europe* (Ismāʿīl gains Malevolent; the Sword of the West while European dominance stays at 75) and *Proclaiming a Fatwā* ("Let them proclaim the struggle", +5 army and navy tradition), 1 April 1463. Aḥmad gained Born to the Saddle after the second Dacs. The save of 17 June 1465 confirms the trait Malevolent.
+
+      **From Trent's account.** The heir destroys Angevin navies in the Mediterranean. First major skirmishing in the north. The trap at Baiona: the Aquitanians retreated to regroup at their fortress, unaware that an Aragonese and Pamplonese force was already besieging it. The two generals; the armies fully professional; the names Jaysh al-Zallāqa and Jaysh al-Arak (chosen by Trent from Claude's proposals).
+
+      **Invented colour.**
+      - Ismāʿīl's change of manner as the face of the trait.
+      - The soldiers' use of "the Sword of the West"; Aḥmad's troopers' saying.
+      - The ṭāʾifa army's march along the coast "a week earlier", and the Aquitanians coming over the last rise.
+      - The naming of the armies as an act of the court in the summer of 1463; the court's unspoken reading of al-Zallāqa.
+      - Al-Samḥ and al-Ghāfiqī are history, not campaign record.
+  - id: 0868-11-29-of-iruna
+    'on': '1464-08-03'
+    title: Of Iruña
+    book: book-of-the-franks
+    verse: '2:214'
+    who:
+      - ignasi-de-rocaberti
+      - ismail-ibn-muhammad-ibn-ismail
+      - manar-yavantey
+    where:
+      - banbaluna
+    covers:
+      - 1464-02-09-first-iruna
+      - 1464-04-15-the-catalan-merchants-dismissed
+      - 1464-06-02-death-of-manar
+      - 1464-08-03-second-iruna
+    text: |
+      The Franks answered the summer of Baiona as Franks do, with numbers. Through the autumn of 867 the kingdom of France, the Angevin king's second crown, emptied its provinces into the passes, and by the winter a French host was camped before [Banbalūna](place:banbaluna), the city its Basque townsmen call Iruña, and had begun to dig. The two named armies came up from the south with the levies of the realm behind them, under the Catalan N'Ignasi de Rocabertí, and fell on the besiegers.
+
+      It should have been one battle. It became a season. Every week more Frenchmen came down from the passes and more Andalusīs up from the Ebro, and the fighting before the walls went on through the winter until a quarter of a million men had stood in it. [Rocabertí](person:ignasi-de-rocaberti) was a great administrator, a better envoy, and a siege-master by gift; he was not a man for an open field against a host twice the size of anything al-Andalus had ever faced. On 30 Jumādā al-Ūlā 868 he gave ground, and the French kept the field. They had lost forty-nine thousand men doing it. He had lost twenty-eight thousand.
+
+      In Shaʿbān, with the levies still burying their dead, the Catalan merchants of the coast chose their moment to ask for more: more privileges, more quarters, more of their own law, or their mother country would close its markets. The Emperor's answer is remembered in the form the court liked to repeat. Bah, he said; we do not need their services. The privileges of 813 were struck out the same day. Aragon sulked. The umarāʾ, whom the privileges had held down for fifty years, quietly rejoiced.
+
+      Mänär of Valencia, who had sailed for the crown to Benin and been one of its favourites, fell that Ramaḍān. In Dhū al-Qaʿda the French came again before Banbalūna, and again they kept the field, and again it cost them, thirty-two thousand this time against twenty-three. The court in Ishbīliya received the news with a long face. A week later it received another letter, from friends at the court of France: the Angevins, the French, the Aquitanians and the Toulousains had raised their last men. There were no more to come. Al-Andalus had twenty-five thousand in reserve, and ships arriving from the East every month.
+
+      *Or do you think that you will enter Paradise while such has not yet come to you as came to those who passed on before you? They were touched by poverty and hardship and were shaken until even their messenger and those who believed with him said, "When is the help of God?" Unquestionably, the help of God is near.*
+    behind: |
+      **What Trent's screens show.** The first battle of Iruña in progress (attackers France and the Angevins with nine more banners; defenders al-Andalus under N'Ignasi de Rocabertí, Catalan, Sunni, 92/98/57) and its end on 9 February 1464: France about 142,900 engaged, 48,941 lost; al-Andalus and allies about 113,500, 28,340 lost; −11.27. The second, 3 August 1464: France about 129,400, 32,602 lost; al-Andalus about 83,600, 23,386 lost; −8.16. The event *Economic Stranglehold*, 15 April 1464, with "Bah! We do not need their services" chosen: Aragon −40 opinion and the Catalan Merchant Privileges removed (gone in the save of 17 June 1465). Mänär Yavantey died in battle on 2 June 1464 (save).
+
+      **From Trent's account.** The professional armies caught some 200,000 Frenchmen attempting to besiege Iruña, then thousands of reinforcements streamed in on both sides. A defeat, but a costly one for the Angevins. The Catalan merchants pushing for more in the middle of a war. The news from old friends at the French court: the Angevins, French, Aquitanians and Toulousains are out of manpower, while al-Andalus has 25,000, 9,000 needed to restore its regulars, and more streaming in from the East. Rocabertí commands the levies, and is ideally a siege commander.
+
+      **Invented colour.**
+      - The French digging before the city; the fighting lasting "a season" (the screens show the first battle running from 1463 to February 1464).
+      - The Emperor's "Bah" as the court's remembered phrase (it is the event option's wording); the umarāʾ rejoicing.
+      - The court's long face and the letter arriving "a week later".
+  - id: 0869-08-13-of-the-death-of-the-builder
+    'on': '1465-04-10'
+    title: Of the Death of the Builder
+    book: book-of-the-golden-century
+    verse: '16:96'
+    who:
+      - ahmad-ibn-muhammad-ibn-ismail
+      - ismail-ibn-muhammad-ibn-ismail
+      - mumina-bint-ismail
+      - ahmad-ibn-saad-ibn-ahmad
+    where:
+      - ishbiliyya
+    covers:
+      - 1465-04-10-death-of-prince-ahmad
+    text: |
+      [Aḥmad ibn Muḥammad](person:ahmad-ibn-muhammad-ibn-ismail) died of a fever on 13 Shaʿbān 869, at sixty-one, in the third year of the war, with his grandson in the saddle on the meseta and his half-brother on the throne.
+
+      There had been two princes. They were born a year apart to the heir Muḥammad, Ismāʿīl to Magdalena de Borja and Aḥmad to Isabel de Montsoriu, and their grandfather the Emperor Ismāʿīl had looked at the pair of them in 1408 and decided the succession could wait, because two such boys were enough. He had been right. Ismāʿīl talked; Aḥmad built. Through the long reign of their slow father they had held the realm between them, and when Ismāʿīl took the throne in 857 Aḥmad took his council, as everyone had expected since they were children. For twelve years the roads, the mills, the markets and the council halls of the reign were his. The lands beyond the ocean had his last seat.
+
+      The Emperor did not leave Ishbīliya for the funeral. It was said he could not bear to, and it was said he could not spare the days; both may have been true. The dīwān gave Aḥmad's seat to Ismāʿīl's daughter [Mumina](person:mumina-bint-ismail), who was married to Aḥmad's son. So the two branches of the brothers' blood still sat together at the table, and the work went on: settlers for Kūba, from the chair where Aḥmad had left it.
+
+      *Whatever you have will end, but what God has is lasting. And We will surely give those who were patient their reward according to the best of what they used to do.*
+    behind: |
+      **What the save shows.** The save of 17 June 1465: Aḥmad ibn Muḥammad (born 10 June 1403) died of fever on 10 April 1465; Mumina (born 8 August 1424), the Emperor's daughter by Tella and wife of Ismāʿīl son of Aḥmad, joined the dīwān, sending settlers to the colonies. The princes' parentage and the succession of 1408 are on record from earlier saves and Trent's accounts (SYSTEMS §5, the two princes).
+
+      **Invented colour.**
+      - The Emperor's staying in Ishbīliya for the funeral, and the two reasons given.
+      - The dīwān as the one that chose Mumina (the save shows only that she took a seat).
+  - id: 0869-10-22-of-the-ebro
+    'on': '1465-06-17'
+    title: Of the Ebro and the Meseta
+    book: book-of-the-franks
+    verse: '8:65'
+    who:
+      - ignasi-de-rocaberti
+      - ahmad-ibn-saad-ibn-ahmad
+      - muhammad-ibn-yusuf-ibn-muhammad
+    where:
+      - qalat-ayyub
+      - daruqa
+      - jaysh-al-zallaqa
+      - jaysh-al-arak
+    covers:
+      - 1465-01-16-qalat-ayyub
+      - 1465-02-01-risa
+      - 1465-02-21-daruqa
+      - 1465-03-13-second-qalat-ayyub
+      - 1465-04-08-sepulveda
+      - 1465-05-14-pedraza
+      - 1465-06-17-lerma
+      - 1465-06-17-the-ottomans-step-back
+      - 1465-06-17-the-war-as-it-stands
+    text: |
+      The French had won the field at Iruña twice and could not hold it. In the winter of 868 their armies came south through the passes anyway, into Aragon and up the Ebro, living off the country and looking for the battle that would end the war. It was the first Frankish army inside al-Andalus since the Istirdād, and the court made sure every mosque in the realm knew it.
+
+      They found their battles. On 18 Jumādā al-Ūlā 869, at [Qalʿat Ayyūb](place:qalat-ayyub), nine thousand of them fell for two thousand of the Emperor's. On 4 Jumādā al-Ākhira, at Risa, Rocabertí's levies stood against an Angevin army of their own size and took a hundred and four of its guns. On the 24th, at [Dārūqa](place:daruqa), the army of Normandy, fifty-three thousand strong, broke against forty-three. On 15 Rajab the Toulousains came back to Qalʿat Ayyūb, seventeen thousand of them, and not one left the field. The Catalan who had lost Iruña twice had not lost since.
+
+      In the spring the war climbed onto the meseta. A column was cut down at Sepúlveda. At Pedraza [Aḥmad ibn Saʿd](person:ahmad-ibn-saad-ibn-ahmad) and [Jaysh al-Arak](place:jaysh-al-arak) beat an army commanded by a prince of the Angevin blood and took or broke seven hundred of its eight hundred guns. On 22 Shawwāl, at Lerma, the two named armies met France's own professional army, regulars against regulars, with no levies on either side, and the French lost two men in three.
+
+      The Ottoman sultan, whose armies were by then deep in Hungary beside the Mamlūks', let the alliance of 863 lapse that spring. His were now the first arms of the Muslim world, and an alliance of equals no longer fitted; the letters from Istanbul stayed warm, and the Turks stayed in the war. The dīwān took the count in Shawwāl. Eighteen battles won, eight lost. Two hundred and ninety-four thousand Franks dead or taken, against a hundred and eighty-nine thousand of the Emperor and his friends. The levies were down to sixteen thousand. The Franks' were gone.
+
+      *O Prophet, urge the believers to battle. If there are among you twenty who are steadfast, they will overcome two hundred. And if there are among you one hundred who are steadfast, they will overcome a thousand of those who have disbelieved because they are a people who do not understand.*
+    behind: |
+      **What Trent's screens show.** Qalʿat Ayyūb (16 January 1465: 22,300 against 18,948; losses 2,237 and 9,394; +1.98); Risa (1 February: about 51,100 against the Angevins' 34,800; losses 9,653 and 10,369; 104 guns captured; +3.41); Dārūqa (21 February: Rocabertí, 42,987 against Normandy's 53,000; losses 4,690 and 11,065; +2.68); the second Qalʿat Ayyūb (13 March: 7,092 against Toulouse's 17,147, all lost; +3.15); Sepúlveda (8 April: losses 264 and 1,723); Pedraza (14 May: the Angevin commander in a royal frame; losses 3,809 and 10,360; 701 of 799 guns; +2.41); Lerma (17 June: France's army of about 10,700, 6,385 lost, 696 of 1,000 guns; al-Andalus 1,954). The war screen of 17 June 1465: war score +22.9 (ticking +8, 91 battles +17, occupations −2.1); attackers 354K men, 189K losses, 18 battles won; defenders 279K, 294K losses, 8 won.
+
+      **From the save of 17 June 1465.** The Ottoman alliance (from 7 March 1459) is gone; the royal marriage of 1421 remains; the Ottomans are still in the war. Regiments 42 to 64; treasury 3,626 to 2,358; manpower 32,582 to 13,263; stability 50 to 44.6.
+
+      **From Trent's account.** The war turning mobile in the interior; the named armies in nearly every battle from mid-1463; the two named armies against the fully professional French force at Lerma, losses the French cannot restore; the levies whittled to 16,000 from 60,000. The Ottoman alliance seems broken because they took the military hegemony; the courts remain friendly; they are still in the war, which is enough. The Mamlūks and Ottomans tearing through Hungary.
+
+      **Invented colour.**
+      - The French living off the country "looking for the battle that would end the war", and the court's word to the mosques.
+      - The Pedraza commander as "a prince of the Angevin blood" (the screen shows a royal frame; his name is not known).
+      - The sultan's letters; the dīwān's count taken in Shawwāl.
+questions:
+  - Who was the Angevin royal who commanded at Pedraza and again at the first Tuṭīla?
