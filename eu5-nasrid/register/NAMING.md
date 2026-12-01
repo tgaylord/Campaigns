@@ -5,7 +5,11 @@ The rules are in ../SYSTEMS.md, under "Naming new lands".
 
 ## Named
 
-None.
+| Name | Arabic | Language | Game's name | Kind | How | Meaning and reason | Decided |
+|---|---|---|---|---|---|---|---|
+| Baḥr al-Ẓulumāt | بحر الظلمات | arabic | the Atlantic | sea | kept from the realm's own usage | "The Sea of Darkness", the medieval Arab geographers' own name for the Atlantic. Kept for the ocean ʿAbd al-Jalīl crossed in 1457–1458, which the court had called the Western Ocean. | 2026-11-30 |
+| Kūba | كوبة | arabic | Cuba | island | an adapted native name | The islanders' own name, taken into Arabic. The great island of the first settlements (1458), with settlements under way at Havana, Morón, Camagüey, Bayamo and Baracoa. | 2026-11-30 |
+| Ilhas Baixas |  | portuguese | the Bahamas | province | a new name | Portuguese for "the Low Islands": a captain's name for the flat islands and their shallows, which the court let stand. Settlement under way since 1458. | 2026-11-30 |
 
 ## Proposed, awaiting Trent
 
@@ -15,12 +19,9 @@ None.
 
 | Name | Arabic | Language | Game's name | Kind | How | Meaning and reason | Decided |
 |---|---|---|---|---|---|---|---|
-| — |  |  | the Atlantic | sea |  | The ocean ʿAbd al-Jalīl crossed in 1457–1458. The court has called it the Western Ocean so far; the expedition's own title. |  |
-| — |  |  | Cuba | island |  | The great island of the first settlements (1458). Settlements under way at Havana, Morón, Camagüey, Bayamo and Baracoa. |  |
 | — |  |  | Havana | province |  |  |  |
 | — |  |  | Morón | province |  |  |  |
 | — |  |  | Camagüey | province |  |  |  |
 | — |  |  | Bayamo | province |  |  |  |
 | — |  |  | Baracoa | province |  |  |  |
-| — |  |  | the Bahamas | province |  | Settlement under way since 1458. |  |
 | — |  |  | Kabinda | province |  | Settlement on the Kongo coast, under way since 1456. |  |

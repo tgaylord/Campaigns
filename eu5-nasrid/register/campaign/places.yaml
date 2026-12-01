@@ -781,19 +781,33 @@
   game: santiago_compostela
 # ---- New lands. Until a name is approved the site uses naming.gameName (see NAMING.md and SYSTEMS.md, "Naming new lands").
 - id: western-ocean
-  name: the Western Ocean
+  name: Baḥr al-Ẓulumāt
+  plain: the Sea of Darkness
+  arabic: بحر الظلمات
   kind: sea
   naming:
-    status: unnamed
+    status: approved
+    how: kept
+    language: arabic
     gameName: the Atlantic
-    meaning: The ocean ʿAbd al-Jalīl crossed in 1457–1458. The court has called it the Western Ocean so far; the expedition's own title.
+    meaning: >-
+      "The Sea of Darkness", the medieval Arab geographers' own name for the Atlantic. Kept for the ocean
+      ʿAbd al-Jalīl crossed in 1457–1458, which the court had called the Western Ocean.
+    decided: '2026-11-30'
 - id: cuba
-  name: Cuba
+  name: Kūba
+  plain: Cuba
+  arabic: كوبة
   kind: island
   naming:
-    status: unnamed
+    status: approved
+    how: adapted
+    language: arabic
     gameName: Cuba
-    meaning: The great island of the first settlements (1458). Settlements under way at Havana, Morón, Camagüey, Bayamo and Baracoa.
+    decided: '2026-11-30'
+    meaning: >-
+      The islanders' own name, taken into Arabic. The great island of the first settlements (1458), with
+      settlements under way at Havana, Morón, Camagüey, Bayamo and Baracoa.
 - id: havana
   name: Havana
   kind: province
@@ -820,10 +834,19 @@
   game: baracoa_province
   naming: { status: unnamed, gameName: Baracoa }
 - id: bahamas
-  name: the Bahamas
+  name: Ilhas Baixas
+  plain: the Bahamas
   kind: province
   game: bahamas_province
-  naming: { status: unnamed, gameName: the Bahamas, meaning: Settlement under way since 1458. }
+  naming:
+    status: approved
+    how: new
+    language: portuguese
+    gameName: the Bahamas
+    meaning: >-
+      Portuguese for "the Low Islands": a captain's name for the flat islands and their shallows, which the
+      court let stand. Settlement under way since 1458.
+    decided: '2026-11-30'
 - id: kabinda
   name: Kabinda
   kind: province
