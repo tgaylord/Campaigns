@@ -1067,3 +1067,61 @@
       Arbūna, the seat of al-Andalus's province beyond the mountains from 719 to 759, whose name the Arab
       geographers gave the whole coast to the Rhône. The eastern ṭāʾifa, from Foix and Qarqashūna to the sea.
     decided: '2026-12-01'
+# The viceroyalties of the Caribbean, from 1468 (Trent: four, Cuba with the Bahamas, Jamaica, Hispaniola and
+# the Antilles). Named like the lands (SYSTEMS.md §12); `game` to be filled from the save that shows each.
+- id: viceroyalty-of-kuba
+  name: Kūba
+  plain: the Viceroyalty of Cuba
+  arabic: كوبة
+  kind: viceroyalty
+  naming:
+    status: approved
+    how: kept
+    language: arabic
+    gameName: Cuba
+    meaning: >-
+      Kūba and Ilhas Baixas, the first and largest of the four viceroyalties, established 5 October 1468. It keeps
+      the island's approved name.
+    decided: '2026-12-02'
+- id: unaydilus
+  name: Unaydilus
+  plain: Hispaniola
+  arabic: أنيدلس
+  kind: viceroyalty
+  naming:
+    status: approved
+    how: new
+    language: arabic
+    gameName: Hispaniola
+    meaning: >-
+      The Arabic diminutive of al-Andalus, "little Andalus": the homeland's name on the second island, as the
+      Spanish gave Hispaniola its own, "little Spain". A grammarian's name; the court will have to explain it.
+    decided: '2026-12-02'
+- id: al-yusufiyya
+  name: al-Yūsufiyya
+  plain: Jamaica
+  arabic: اليوسفية
+  kind: viceroyalty
+  naming:
+    status: approved
+    how: honour
+    after: yusuf-ibn-ismail-ibn-muhammad
+    language: arabic
+    gameName: Jamaica
+    meaning: >-
+      Named for the reigning Emperor Yūsuf II, the admiral-emperor: his island in the middle of the sea he rules.
+    decided: '2026-12-02'
+- id: illes-de-sobrevent
+  name: Illes de Sobrevent
+  plain: the Antilles
+  arabic: جزائر الريح
+  kind: viceroyalty
+  naming:
+    status: approved
+    how: new
+    language: catalan
+    gameName: the Antilles
+    meaning: >-
+      Catalan for "the Windward Isles", a captain's name for the chain of islands facing the trade winds, which
+      the court let stand; its clerks write it Jazāʾir al-Rīḥ. It balances the Portuguese of Ilhas Baixas.
+    decided: '2026-12-02'

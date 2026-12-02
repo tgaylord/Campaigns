@@ -14,6 +14,10 @@ The rules are in ../SYSTEMS.md, under "Naming new lands".
 | Jaysh al-Arak | جيش الأرك | arabic | Jayš 4 | army | a new name | For al-Arak (Alarcos, 1195), the great victory over Castile, won largely by cavalry. A professional army, led in 1463 by Aḥmad ibn Saʿd, grandson of Prince Aḥmad, a general born to the saddle. | 2026-11-30 |
 | Ghashkūniya | غشكونية | arabic | Gascony | taifa | kept from the realm's own usage | The Arab geographers' form of Gascony. The western ṭāʾifa beyond the Pyrenees, from Béarn to Comminges, ruled from Auch. It takes up the old duchy's name and with it a claim on half of Aquitaine, as Aragon's name carries Aragon's claims (Trent). | 2026-12-01 |
 | Arbūna | أربونة | arabic | Narbonne | taifa | kept from the realm's own usage | Arbūna, the seat of al-Andalus's province beyond the mountains from 719 to 759, whose name the Arab geographers gave the whole coast to the Rhône. The eastern ṭāʾifa, from Foix and Qarqashūna to the sea. | 2026-12-01 |
+| Kūba | كوبة | arabic | Cuba | viceroyalty | kept from the realm's own usage | Kūba and Ilhas Baixas, the first and largest of the four viceroyalties, established 5 October 1468. It keeps the island's approved name. | 2026-12-02 |
+| Unaydilus | أنيدلس | arabic | Hispaniola | viceroyalty | a new name | The Arabic diminutive of al-Andalus, "little Andalus": the homeland's name on the second island, as the Spanish gave Hispaniola its own, "little Spain". A grammarian's name; the court will have to explain it. | 2026-12-02 |
+| al-Yūsufiyya | اليوسفية | arabic | Jamaica | viceroyalty | named for a person (Yūsuf ibn Ismāʿīl ibn Muḥammad) | Named for the reigning Emperor Yūsuf II, the admiral-emperor: his island in the middle of the sea he rules. | 2026-12-02 |
+| Illes de Sobrevent | جزائر الريح | catalan | the Antilles | viceroyalty | a new name | Catalan for "the Windward Isles", a captain's name for the chain of islands facing the trade winds, which the court let stand; its clerks write it Jazāʾir al-Rīḥ. It balances the Portuguese of Ilhas Baixas. | 2026-12-02 |
 
 ## Proposed, awaiting Trent
 
