@@ -887,6 +887,7 @@
   game: habana
   naming:
     status: approved
+    inGame: true
     how: honour
     after: abd-al-jalil-al-qubbasi
     language: arabic

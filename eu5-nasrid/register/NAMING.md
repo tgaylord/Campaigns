@@ -11,7 +11,6 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 
 | Name | Arabic | Level | Game's name now | Kind |
 |---|---|---|---|---|
-| al-Jalīliyya | الجليلية | location | Habana | location |
 | Jaysh al-Zallāqa | جيش الزلاقة | army | Jayš 5 | army |
 | Jaysh al-Arak | جيش الأرك | army | Jayš 4 | army |
 | Ghashkūniya | غشكونية | country | Gascony | taifa |
