@@ -9,16 +9,11 @@ in `naming.repeat`.
 
 Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry once it is done.
 
-| Name | Arabic | Level | Game's name now | Kind |
-|---|---|---|---|---|
-| Jaysh al-Zallāqa | جيش الزلاقة | army | Jayš 5 | army |
-| Jaysh al-Arak | جيش الأرك | army | Jayš 4 | army |
-| Ghashkūniya | غشكونية | country | Gascony | taifa |
-| Arbūna | أربونة | country | Narbonne | taifa |
-| Kūba | كوبة | country | Cuba | viceroyalty |
-| Unaydilus | أنيدلس | country | Hispaniola | viceroyalty |
-| al-Yūsufiyya | اليوسفية | country | Jamaica | viceroyalty |
-| Illes de Sobrevent | جزائر الريح | country | the Antilles | viceroyalty |
+| Name | Arabic | Level | Game's name now | Kind | Note |
+|---|---|---|---|---|---|
+| Unaydilus | أنيدلس | country | Hispaniola | viceroyalty | Not yet founded; to be given this name when it is created. |
+| al-Yūsufiyya | اليوسفية | country | Jamaica | viceroyalty | Not yet founded; to be given this name when it is created. |
+| Illes de Sobrevent | جزائر الريح | country | the Antilles | viceroyalty | Not yet founded; to be given this name when it is created. |
 
 ## Named
 
@@ -32,8 +27,6 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 
 | Name | Arabic | Language | Game's name | Kind | How | Meaning and reason | Decided |
 |---|---|---|---|---|---|---|---|
-| Ghashkūniya | غشكونية | arabic | Gascony | taifa | kept from the realm's own usage | The Arab geographers' form of Gascony. The western ṭāʾifa beyond the Pyrenees, from Béarn to Comminges, ruled from Auch. It takes up the old duchy's name and with it a claim on half of Aquitaine, as Aragon's name carries Aragon's claims (Trent). | 2026-12-01 |
-| Arbūna | أربونة | arabic | Narbonne | taifa | kept from the realm's own usage | Arbūna, the seat of al-Andalus's province beyond the mountains from 719 to 759, whose name the Arab geographers gave the whole coast to the Rhône. The eastern ṭāʾifa, from Foix and Qarqashūna to the sea. | 2026-12-01 |
 | Kūba | كوبة | arabic | Cuba | viceroyalty | kept from the realm's own usage | Kūba and Ilhas Baixas, the first and largest of the four viceroyalties, established 5 October 1468. It keeps the island's approved name. | 2026-12-02 |
 | Unaydilus | أنيدلس | arabic | Hispaniola | viceroyalty | a new name | The Arabic diminutive of al-Andalus, "little Andalus": the homeland's name on the second island, as the Spanish gave Hispaniola its own, "little Spain". A grammarian's name; the court will have to explain it. | 2026-12-02 |
 | al-Yūsufiyya | اليوسفية | arabic | Jamaica | viceroyalty | named for a person (Yūsuf ibn Ismāʿīl ibn Muḥammad) | Named for the reigning Emperor Yūsuf II, the admiral-emperor: his island in the middle of the sea he rules. | 2026-12-02 |
@@ -53,6 +46,8 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 | Baḥr al-Ẓulumāt | بحر الظلمات | arabic | the Atlantic | sea | kept from the realm's own usage | "The Sea of Darkness", the medieval Arab geographers' own name for the Atlantic. Kept for the ocean ʿAbd al-Jalīl crossed in 1457–1458, which the court had called the Western Ocean. | 2026-11-30 |
 | Kūba | كوبة | arabic | Cuba | island | an adapted native name | The islanders' own name, taken into Arabic. The great island of the first settlements (1458), with settlements under way at Havana, Morón, Camagüey, Bayamo and Baracoa. | 2026-11-30 |
 | Ilhas Baixas |  | portuguese | the Bahamas | province | a new name | Portuguese for "the Low Islands": a captain's name for the flat islands and their shallows, which the court let stand. Settlement under way since 1458. | 2026-11-30 |
+| Ghashkūniya | غشكونية | arabic | Gascony | taifa | kept from the realm's own usage | The Arab geographers' form of Gascony. The western ṭāʾifa beyond the Pyrenees, from Béarn to Comminges, ruled from Auch. It takes up the old duchy's name and with it a claim on half of Aquitaine, as Aragon's name carries Aragon's claims (Trent). | 2026-12-01 |
+| Arbūna | أربونة | arabic | Narbonne | taifa | kept from the realm's own usage | Arbūna, the seat of al-Andalus's province beyond the mountains from 719 to 759, whose name the Arab geographers gave the whole coast to the Rhône. The eastern ṭāʾifa, from Foix and Qarqashūna to the sea. | 2026-12-01 |
 
 ## Named after people
 

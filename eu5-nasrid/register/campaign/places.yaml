@@ -924,6 +924,7 @@
   game: Jayš 5
   naming:
     status: approved
+    inGame: true
     how: new
     language: arabic
     gameName: Jayš 5
@@ -940,6 +941,7 @@
   game: Jayš 4
   naming:
     status: approved
+    inGame: true
     how: new
     language: arabic
     gameName: Jayš 4
@@ -956,6 +958,8 @@
   game: GUY
   naming:
     status: approved
+    level: court
+    note: The game names a ṭāʾifa only when it is created, so the map keeps the game's name.
     how: kept
     language: arabic
     gameName: Gascony
@@ -972,6 +976,8 @@
   game: NRB
   naming:
     status: approved
+    level: court
+    note: The game names a ṭāʾifa only when it is created, so the map keeps the game's name.
     how: kept
     language: arabic
     gameName: Narbonne
@@ -989,6 +995,7 @@
   kind: viceroyalty
   naming:
     status: approved
+    inGame: true
     how: kept
     language: arabic
     gameName: Cuba
@@ -1004,6 +1011,7 @@
   kind: viceroyalty
   naming:
     status: approved
+    note: Not yet founded; to be given this name when it is created.
     how: new
     language: arabic
     gameName: Hispaniola
@@ -1018,6 +1026,7 @@
   kind: viceroyalty
   naming:
     status: approved
+    note: Not yet founded; to be given this name when it is created.
     how: honour
     after: yusuf-ibn-ismail-ibn-muhammad
     language: arabic
@@ -1032,6 +1041,7 @@
   kind: viceroyalty
   naming:
     status: approved
+    note: Not yet founded; to be given this name when it is created.
     how: new
     language: catalan
     gameName: the Antilles
