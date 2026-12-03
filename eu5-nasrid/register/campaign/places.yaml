@@ -897,6 +897,23 @@
       harbour of Kūba, to be the viceroyalty's seat, named for the man whose voyage made it. Named while he was
       away in the Florida swamps after the fountain of youth.
     decided: '2026-12-02'
+- id: jazirat-tilla
+  name: Jazīrat Tilla
+  plain: St Helena
+  arabic: جزيرة تلّة
+  kind: location
+  game: st_helena
+  naming:
+    status: approved
+    inGame: true
+    how: honour
+    after: tella-of-fas
+    language: arabic
+    gameName: St Helena
+    meaning: >-
+      "Tella's Island", for the Emperor Yūsuf II's mother, Tella of Fās, mirroring the island's Christian name,
+      which honours Helena, mother of an emperor. A stepping-stone for ships bound for the Cape.
+    decided: '2026-12-02'
 - id: bahamas
   name: Ilhas Baixas
   plain: the Bahamas
