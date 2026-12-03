@@ -23,6 +23,7 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 |---|---|---|---|---|---|---|---|
 | al-Jalīliyya | الجليلية | arabic | Habana | location | named for a person (ʿAbd al-Jalīl al-Qubbāṣī) | For ʿAbd al-Jalīl al-Qubbāṣī, the first of the realm to cross the Sea of Darkness (1457–1458): the great harbour of Kūba, to be the viceroyalty's seat, named for the man whose voyage made it. Named while he was away in the Florida swamps after the fountain of youth. | 2026-12-02 |
 | Jazīrat Tilla | جزيرة تلّة | arabic | St Helena | location | named for a person (Tella) | "Tella's Island", for the Emperor Yūsuf II's mother, Tella of Fās, mirroring the island's Christian name, which honours Helena, mother of an emperor. A stepping-stone for ships bound for the Cape. | 2026-12-02 |
+| al-Rajāʾ | الرجاء | arabic | Goringhaiqua | location | a new name | "Hope", from Raʾs al-Rajāʾ al-Ṣāliḥ, the Arabic name of the Cape of Good Hope: the first town of the Cape colony, the realm's waystation on the road to India. Mirrors the Christian name of the cape, as Jazīrat Tilla mirrors St Helena. The colony's own name is to be decided later. | 2026-12-02 |
 
 ### Countries (renamed in the game)
 

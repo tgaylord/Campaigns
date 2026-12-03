@@ -9,6 +9,43 @@ summary: >-
   Emperor's granddaughter Shams was betrothed to the Ottoman heir, and N'Ignasi de Rocabertí, who had held
   the levies through the war with the Angevins, choked to death at table.
 beats:
+  - id: 1468-10-14-tuscany-takes-croatia
+    'on': '1468-10-14'
+    kind: world
+    minor: true
+    what: Tuscany takes much of Croatia from King Róbert of Hungary
+    threads:
+      - bohemian-war-for-hungary
+    from:
+      - save
+      - told
+    cite: saves of 13 July 1469 and 23 April 1470; Trent's account
+    detail:
+      Tuscany: 24 towns from Hungary
+  - id: 1469-12-11-bohemia-takes-from-poland
+    'on': '1469-12-11'
+    kind: world
+    minor: true
+    what: Poland, Hungary's ally, makes its peace with the Emperor Baldwin and cedes him eighteen towns
+    threads:
+      - bohemian-war-for-hungary
+    from:
+      - save
+      - told
+    cite: save of 23 April 1470; Trent's account
+  - id: 1470-04-19-peace-of-hungary
+    'on': '1470-04-19'
+    kind: peace
+    what: >-
+      The Emperor's war for Hungary ends without the union he fought for. Róbert keeps his three crowns, but
+      gives up twenty-four towns to Bohemia
+    threads:
+      - bohemian-war-for-hungary
+      - europe
+    from:
+      - save
+      - told
+    cite: save of 23 April 1470; Trent's account
   - id: 1469-09-01-moron-to-kuba
     'on': '1469-09-01'
     kind: land
@@ -90,13 +127,16 @@ beats:
   - id: 1469-11-03-a-claim-on-naples
     'on': '1469-11-03'
     kind: world
-    minor: true
-    what: The crown's lawyers begin to build a case for holy war against Naples
+    what: >-
+      The crown's lawyers begin, deliberately, to build a case for holy war against Naples, whose king is
+      losing his war for Hungary
     threads:
       - europe
+      - bohemian-war-for-hungary
     from:
       - save
-    cite: save of 23 April 1470
+      - told
+    cite: save of 23 April 1470; Trent's account
     detail:
       the claim: a casus belli of holy war on Naples, being fabricated from 3 November 1469, about a quarter done by April 1470
   - id: 1469-11-10-death-of-abd-al-jalil
@@ -219,7 +259,7 @@ tellings:
     'on': '1470-02-19'
     title: Of the Plains
     book: book-of-the-encircling-sea
-    verse: '31:34'
+    verse: '62:8'
     who:
       - abd-al-jalil-al-qubbasi
       - najib-alawi
@@ -238,7 +278,7 @@ tellings:
 
       Three weeks later a brown fog rose on the horizon, and under it a hill that moved. The herd parted around the column like a river round a rock, and the quartermaster rode through it counting nothing, a man who had walked into a storehouse the size of a province. Najīb halted the march and hunted until the racks were full. In Shaʿbān, among a people who poured wine for strangers, the guides began to talk. Yes, they had heard of the country the Andalusīs were asking after; there was a city beyond the next sierra, two weeks on. One man had seen the sun rise on its walls, and the walls were the colour of gold. Another's uncle had traded there a season and come home rich. A third said it was a tale for children, and the first two would swear to anything for a cup of brandy. The column's Castilians carried brandy for trading, as Castilians do. Najīb bought it for the men with the best stories, and the chronicler wrote them down.
 
-      *Indeed, God alone has knowledge of the Hour and sends down the rain and knows what is in the wombs. And no soul perceives what it will earn tomorrow, and no soul perceives in what land it will die. Indeed, God is Knowing and Acquainted.*
+      *Say: Indeed, the death from which you flee, indeed, it will meet you. Then you will be returned to the Knower of the unseen and the witnessed, and He will inform you about what you used to do.*
     behind: |
       **What Trent's screens show.** *The Thirty Lances* (7 September 1469): the country can feed thirty at best; the muster rolls on a sea-chest; Trent chose "The full train and herds. We arrive as a power, or not." *The Sea of Grass* (1 November 1469): the guide who promised only grass, as good as his word; the rivers, the herds, the stars, the ashes; "there is no gold in his country, he says, but there are worse things for a country to lack"; "Trust the man who has not lied to us", the Navigator trait. *Command Passes On* (10 November 1469): the dispatch by the last returning boat; the company settles the command among themselves; Najīb ʿAlawī (32) takes it; "The work is bigger than any one man." *The Hunchbacked Cattle* (4 December 1469): the brown fog, the moving hill, the river round a rock, the quartermaster in a storehouse the size of a province; Trent chose to halt and hunt. *A Shining City in the Distance* (19 February 1470): the wine and trade goods, the city beyond the sierra, the golden walls, the uncle who came back rich, the third man and the brandy; Trent chose "Brandy for the men with the best stories" (128 gold).
 
@@ -251,6 +291,34 @@ tellings:
       - Najīb as a soldier with little to say (his diplomacy is 1).
       - The Castilians carrying brandy for trade (the screen has the expedition give brandy; whose it was is the chronicle's).
       - An earlier telling made ʿAbd al-Jalīl "nearly sixty" in 1467 and "past sixty" in 1469; the save's birth date makes him fifty-one and fifty-three, and those lines are corrected.
+  - id: 0874-10-17-of-the-crowns-of-robert
+    'on': '1470-04-19'
+    title: Of the Crowns of Róbert
+    book: book-of-the-franks
+    verse: '13:41'
+    covers:
+      - 1468-10-14-tuscany-takes-croatia
+      - 1469-11-03-a-claim-on-naples
+      - 1469-12-11-bohemia-takes-from-poland
+      - 1470-04-19-peace-of-hungary
+    text: |
+      King Róbert wore three crowns, Hungary's, Croatia's and Naples', and in 870 the Emperor of the Germans, Baldwin of Bohemia, came to take the first of them, and the others with it if he could. The court in Ishbīliya watched the war as a merchant watches a rival's warehouse burn: with sympathy for nobody and a careful eye on the price of everything.
+
+      It was a long burning. Hungary had already lost Vidin to the Turks and its treasury to the Mamlūks at the Peace of Arbūna, and had barely eight hundred men to put in the field. The Tuscans, who were not in Baldwin's camp and not in Róbert's, came down the Adriatic shore in Rabīʿ al-Awwal 873 and took the Croatian ports while both kings were looking north. Poland, which had marched to Róbert's aid, made its own peace in Jumādā al-Ākhira 874 and paid for it with eighteen towns. In Shawwāl, four days before this reckoning, Róbert made his. He kept all three crowns. He gave Baldwin twenty-four towns of Hungary to keep the one the Emperor had come for, and the Emperor went home with land instead of a throne.
+
+      The dīwān read the terms with interest. The jurists had been at work since Rabīʿ al-Thānī on a case for holy war against Naples, the southernmost of Róbert's crowns and the nearest to Sicily. A king who has just bought his peace with a third of a kingdom has nothing left to buy the next one with, said the Emperor's secretaries; the case should be ready by the time Róbert has finished counting what he lost.
+
+      *Have they not seen that We set upon the land, reducing it from its borders? And God decides; there is no adjuster of His decision. And He is swift in account.*
+    behind: |
+      **What the saves show.** Between the saves of 31 August 1466 and 13 July 1469, Tuscany took 24 towns from Hungary, on 14 October 1468. In the save of 23 April 1470, Bohemia holds 18 towns taken from Poland on 11 December 1469 and 24 from Hungary on 19 April 1470, and the war is over. Al-Andalus has been fabricating a holy-war casus belli on Naples since 3 November 1469, about a quarter done.
+
+      **From Trent's account.** The Bohemian war ended without an enforced union but with significant territorial losses: Tuscany took much of Croatia, and Bohemia carved into Poland and Hungary. The claim on Naples is deliberate.
+
+      **Invented colour.**
+      - The merchant watching the warehouse burn.
+      - Tuscany "in neither camp", the Croatian ports taken while both kings looked north (the save shows only who took what, and when).
+      - That Róbert kept his three crowns (Trent: no union was enforced; that Croatia and Naples stayed his is inferred).
+      - The secretaries' reasoning about Naples, and its nearness to Sicily as a motive.
   - id: 0874-10-21-of-the-bread-of-the-islands
     'on': '1470-04-23'
     title: Of the Bread of the Islands
@@ -283,6 +351,3 @@ tellings:
       - The clerks of the market; the Guadalquivir fields; "a field takes a year to pay".
       - The charter's terms read as the settlers' holdings being confirmed (the save shows the province passing to Kūba on the day its last town was settled).
       - The treasurers' complaint and the Emperor's recorded answer.
-questions:
-  - The crown has been building a holy-war claim on Naples since November 1469. Is that a plan, and against whom is it meant (Naples alone, or Bohemia's union with it)?
-  - Does the crown mean to move Kūba's capital to al-Jalīliyya, or keep Guantánamo as both seat and market?

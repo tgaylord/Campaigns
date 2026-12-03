@@ -914,6 +914,23 @@
       "Tella's Island", for the Emperor Yūsuf II's mother, Tella of Fās, mirroring the island's Christian name,
       which honours Helena, mother of an emperor. A stepping-stone for ships bound for the Cape.
     decided: '2026-12-02'
+- id: al-raja
+  name: al-Rajāʾ
+  plain: the first town at the Cape (Goringhaiqua)
+  arabic: الرجاء
+  kind: location
+  game: goringhaiqua
+  naming:
+    status: approved
+    inGame: true
+    how: new
+    language: arabic
+    gameName: Goringhaiqua
+    meaning: >-
+      "Hope", from Raʾs al-Rajāʾ al-Ṣāliḥ, the Arabic name of the Cape of Good Hope: the first town of the Cape
+      colony, the realm's waystation on the road to India. Mirrors the Christian name of the cape, as Jazīrat
+      Tilla mirrors St Helena. The colony's own name is to be decided later.
+    decided: '2026-12-02'
 - id: bahamas
   name: Ilhas Baixas
   plain: the Bahamas

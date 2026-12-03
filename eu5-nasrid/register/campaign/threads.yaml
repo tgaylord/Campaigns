@@ -134,8 +134,13 @@
 - id: bohemian-war-for-hungary
   kind: war
   title: The Emperor's War for Hungary
-  state: open
+  state: closed
   from: '1466-07-04'
+  to: '1470-04-19'
+  outcome: >-
+    Ended on 19 April 1470 without the union Bohemia fought for: Róbert kept his crowns, but lost heavily.
+    Tuscany took much of Croatia (24 towns, October 1468); Bohemia took 18 towns from Poland (December 1469)
+    and 24 from Hungary at the peace (Trent; saves of 13 July 1469 and 23 April 1470).
   premise: >-
     Three months after the Peace of Arbūna, the Holy Roman Emperor Baldwin, king of Bohemia, claims the throne
     of Hungary from King Róbert, who also wears the crowns of Naples and Croatia. Hungary, stripped by the
