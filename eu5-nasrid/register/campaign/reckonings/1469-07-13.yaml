@@ -227,13 +227,14 @@ beats:
     detail:
       also built since 1466: fine cloth guilds +5, docks +4, markets +3, gunsmiths +3, cannon makers +2
       the cost: about 9,000 gold beyond running costs, on the universities, the qāḍī offices and the expeditions (Trent)
-  - id: 1469-06-20-the-jamaa-of-the-harvest
-    'on': '1469-06-20'
+  - id: 1468-12-23-the-jamaa-of-the-harvest
+    'on': '1468-12-23'
     kind: realm
     minor: true
     what: >-
-      A minor Jamāʿa sits on the realm's food production. As its compromise the crown gives up a rotten borough,
-      a seat kept for the few. Within weeks the harvests fail
+      A minor Jamāʿa sits on the realm's food production and orders common food stores laid up against bad
+      years; as its compromise the crown gives up a rotten borough, a seat kept for the few. Six months later
+      the harvests fail
     threads:
       - estates
     from:
@@ -241,7 +242,8 @@ beats:
       - told
     cite: save of 13 July 1469; Trent's account
     detail:
-      the date: not on record; some time before the famine of July 1469 (Trent)
+      Common Food Stores: +15% food capacity and +5% food production, until 23 December 1478 (Trent's screen)
+      the date: the stores run ten years by Trent's recollection, which puts the Jamāʿa at 23 December 1468; a fifteen-year term would put it in 1463, before the save of 1466 that still shows the borough
   - id: 1469-07-01-dearth-and-riot
     'on': '1469-07-01'
     kind: realm
@@ -363,13 +365,13 @@ tellings:
       - ishbiliyya
     covers:
       - 1468-05-13-the-embargoes-return
-      - 1469-06-20-the-jamaa-of-the-harvest
+      - 1468-12-23-the-jamaa-of-the-harvest
       - 1469-07-01-dearth-and-riot
       - 1469-07-13-the-realm-in-the-lean-year
     text: |
       The Franks had lost the war and kept their counting houses. In Shawwāl 872 Genoa, which had opened its harbours at the Peace of Arbūna, closed them again, and Ireland with it. The court called it the revenge of men who could not win in the field, and took less notice than it should have.
 
-      It took notice a year later. That spring a Jamāʿa had sat on the question of the realm's food, and the crown, by way of compromise, had given up one of the rotten boroughs that kept a seat for a handful of voters. The delegates went home pleased with their work. Within weeks the harvests failed across the peninsula. Bread rose beyond the reach of common folk; in the cities the hungry gathered at the granaries and turned to riot, and in the countryside whole villages took to the roads in search of a fuller table. A ruler is judged in lean years far more harshly than in fat ones, the old secretaries said, for a starving people cares nothing for silver won abroad if there is no loaf at home. The treasury, which had just paid for twenty-seven colleges and a Dīwān and two expeditions, had four hundred and fifty dinars left in it.
+      It took notice a year later. In Jumādā al-Ākhira 873 a Jamāʿa had sat on the question of the realm's food, and ordered common stores of grain laid up in every province against bad years; the crown, by way of compromise, gave up one of the rotten boroughs that kept a seat for a handful of voters. The delegates went home pleased with their work. Six months later the harvests failed across the peninsula, and the new granaries, barely half filled, were all that stood between the cities and the worst of it. Bread rose beyond the reach of common folk; in the cities the hungry gathered at the granaries and turned to riot, and in the countryside whole villages took to the roads in search of a fuller table. A ruler is judged in lean years far more harshly than in fat ones, the old secretaries said, for a starving people cares nothing for silver won abroad if there is no loaf at home. The treasury, which had just paid for twenty-seven colleges and a Dīwān and two expeditions, had four hundred and fifty dinars left in it.
 
       The Emperor had his namesake's example before him. The prophet Yūsuf had read the king of Egypt's dream of the lean cows, and stored the grain of seven good years against seven hard ones. Al-Andalus had had its good years. It had not stored its grain; it had spent it on ships and schools and a crown. Now the lean years had come, and the roads out of the villages ran, as roads in al-Andalus had always run, to the harbours, where the ships of the Viceroyalty were taking passengers at the crown's expense for the islands across the sea.
 
@@ -381,7 +383,7 @@ tellings:
 
       **Invented colour.**
       - The court taking less notice than it should have.
-      - The delegates going home pleased (the Jamāʿa on food production and the rotten borough given up as its compromise are Trent's account; its date is not on record).
+      - The delegates going home pleased; the granaries "barely half filled" (the Jamāʿa on food production, the rotten borough given up as its compromise and the Common Food Stores are Trent's account and screen; the date, 23 December 1468, is reckoned from the stores' ten-year term).
       - The old secretaries' saying (the event's own words).
       - The prophet Yūsuf's example set beside the Emperor's name (the Qurʾān's story of the seven years, Sūrat Yūsuf).
       - The roads to the harbours and the subsidised passages (the colonial subsidy is on record; that the hungry took it is the chronicle's reading of Trent's account).
