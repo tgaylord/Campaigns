@@ -316,9 +316,13 @@ From 1462 the realm is settling lands across the ocean and on the African coasts
 
 ### How a place gets its name
 
-1. When a save or Trent's account shows a new land, Claude adds it to `register/campaign/places.yaml` with `naming: { status: unnamed, gameName: … }`. Until it is named, the Register uses the game's name and marks it "not yet named". `reckon.py` lists new lands outside the home map's frame under *To settle by hand*, so none is missed.
+1. **Most locations keep the game's name** (Trent, December 2026); only the important ones are named: a colony's seat, a great port, a place the story turns on. `reckon.py` lists new towns beyond the home map in the report for reference, not as things to settle. When Trent picks one out, or Claude suggests one worth naming, it goes into `register/campaign/places.yaml`; one marked `status: unnamed` keeps the game's name meanwhile.
 2. Claude proposes one to three names, each with its form, language, meaning and reason, and sets `status: proposed`. A proposed name never reaches the site or the story.
 3. Trent approves, picks or changes one. The place becomes `status: approved`, with the date decided. From then on the story uses that name, and a telling can mark the naming itself when it matters.
+
+### Levels: what the game can carry
+
+The game lets Trent rename **locations**, **countries** (ṭāʾifas, viceroyalties) and **armies**; provinces, areas, islands and seas keep the game's names on the map. So every named entry has a level, taken from its kind: `location`, `country`, `army`, or `court` (the court's name only, used by the Register and the story, never on the map). A name at the first three levels is one Trent types into the game; once he has, its entry gets `inGame: true`, and until then `NAMING.md` lists it under *To rename in the game*. A court-only name can still reach the map by going on a town or a country (Kūba the island lives on in the game as Kūba the viceroyalty).
 
 ### The forms (`naming.how`)
 
