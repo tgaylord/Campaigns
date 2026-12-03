@@ -886,14 +886,16 @@
   kind: location
   game: habana
   naming:
-    status: proposed
+    status: approved
     how: honour
     after: abd-al-jalil-al-qubbasi
     language: arabic
     gameName: Habana
     meaning: >-
       For ʿAbd al-Jalīl al-Qubbāṣī, the first of the realm to cross the Sea of Darkness (1457–1458): the great
-      harbour of Kūba, to be the viceroyalty's seat, named for the man whose voyage made it.
+      harbour of Kūba, to be the viceroyalty's seat, named for the man whose voyage made it. Named while he was
+      away in the Florida swamps after the fountain of youth.
+    decided: '2026-12-02'
 - id: bahamas
   name: Ilhas Baixas
   plain: the Bahamas

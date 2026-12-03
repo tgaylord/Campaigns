@@ -11,6 +11,7 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 
 | Name | Arabic | Level | Game's name now | Kind |
 |---|---|---|---|---|
+| al-Jalīliyya | الجليلية | location | Habana | location |
 | Jaysh al-Zallāqa | جيش الزلاقة | army | Jayš 5 | army |
 | Jaysh al-Arak | جيش الأرك | army | Jayš 4 | army |
 | Ghashkūniya | غشكونية | country | Gascony | taifa |
@@ -24,7 +25,9 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 
 ### Locations (renamed in the game)
 
-None.
+| Name | Arabic | Language | Game's name | Kind | How | Meaning and reason | Decided |
+|---|---|---|---|---|---|---|---|
+| al-Jalīliyya | الجليلية | arabic | Habana | location | named for a person (ʿAbd al-Jalīl al-Qubbāṣī) | For ʿAbd al-Jalīl al-Qubbāṣī, the first of the realm to cross the Sea of Darkness (1457–1458): the great harbour of Kūba, to be the viceroyalty's seat, named for the man whose voyage made it. Named while he was away in the Florida swamps after the fountain of youth. | 2026-12-02 |
 
 ### Countries (renamed in the game)
 
@@ -59,7 +62,7 @@ Every person a name honours, and each place named for them.
 | Person | Place | Kind | Status | Decided | Why more than one |
 |---|---|---|---|---|---|
 | Yūsuf ibn Ismāʿīl ibn Muḥammad | al-Yūsufiyya | viceroyalty | approved | 2026-12-02 |  |
-| ʿAbd al-Jalīl al-Qubbāṣī | al-Jalīliyya | location | proposed |  |  |
+| ʿAbd al-Jalīl al-Qubbāṣī | al-Jalīliyya | location | approved | 2026-12-02 |  |
 
 ## Names used twice on purpose
 
@@ -70,9 +73,7 @@ Every person a name honours, and each place named for them.
 
 ## Proposed, awaiting Trent
 
-| Name | Arabic | Language | Game's name | Kind | How | Meaning and reason | Decided |
-|---|---|---|---|---|---|---|---|
-| al-Jalīliyya | الجليلية | arabic | Habana | location | named for a person (ʿAbd al-Jalīl al-Qubbāṣī) | For ʿAbd al-Jalīl al-Qubbāṣī, the first of the realm to cross the Sea of Darkness (1457–1458): the great harbour of Kūba, to be the viceroyalty's seat, named for the man whose voyage made it. |  |
+None.
 
 ## Marked to name later (the game's name is used meanwhile)
 
