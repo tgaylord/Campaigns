@@ -863,127 +863,37 @@
   name: Havana
   kind: province
   game: havana_province
-  naming: { status: unnamed, gameName: Havana }
 - id: moron
   name: Morón
   kind: province
   game: moron_province
-  naming: { status: unnamed, gameName: Morón }
 - id: camaguey
   name: Camagüey
   kind: province
   game: camaguey_province
-  naming: { status: unnamed, gameName: Camagüey }
 - id: bayamo
   name: Bayamo
   kind: province
   game: bayamo_province
-  naming: { status: unnamed, gameName: Bayamo }
 - id: baracoa
   name: Baracoa
   kind: province
   game: baracoa_province
-  naming: { status: unnamed, gameName: Baracoa }
-- id: guaniguanico
-  name: Guaniguanico
-  kind: location
-  game: guaniguanico
-  naming: { status: unnamed, gameName: Guaniguanico, meaning: 'A town of the Havana settlement, held by 1462.' }
-- id: marien-cuba
-  name: Marién
-  kind: location
-  game: marien_cuba
-  naming: { status: unnamed, gameName: Marién, meaning: 'A town of the Havana settlement, held by 1462.' }
-- id: guamuhaya
-  name: Guamuhaya
-  kind: location
-  game: guamuhaya
-  naming: { status: unnamed, gameName: Guamuhaya, meaning: 'The town of the Morón settlement, held by 1462.' }
-- id: mabuya
-  name: Mabuya
-  kind: location
-  game: mabuya
-  naming: { status: unnamed, gameName: Mabuya, meaning: 'The town of the Camagüey settlement, held by 1462.' }
-- id: guantanamo
-  name: Guantánamo
-  kind: location
-  game: guantanamo
-  naming: { status: unnamed, gameName: Guantánamo, meaning: 'The town of the Baracoa settlement, held by 1462.' }
-- id: guanima
-  name: Guanima
-  kind: location
-  game: guanima
-  naming: { status: unnamed, gameName: Guanima, meaning: 'The town of the Ilhas Baixas settlement, held by 1462.' }
-- id: bani-cuba
-  name: Bani Cuba
-  kind: location
-  game: bani_cuba
-  naming: { status: unnamed, gameName: Bani Cuba, meaning: 'A town of the Bayamo settlement, held by 1465.' }
-- id: baracoa-town
-  name: Baracoa
-  kind: location
-  game: baracoa
-  naming: { status: unnamed, gameName: Baracoa, meaning: 'A town of the Baracoa settlement, held by 1465.' }
-- id: barajagua
-  name: Barajagua
-  kind: location
-  game: barajagua
-  naming: { status: unnamed, gameName: Barajagua, meaning: 'A town of the Baracoa settlement, held by 1465.' }
-- id: guanimar
-  name: Guanimar
-  kind: location
-  game: guanimar
-  naming: { status: unnamed, gameName: Guanimar, meaning: 'A town of the Havana settlement, held by 1465.' }
 - id: habana
-  name: Habana
+  name: al-Jalīliyya
+  plain: Havana
+  arabic: الجليلية
   kind: location
   game: habana
-  naming: { status: unnamed, gameName: Habana, meaning: 'A town of the Havana settlement, held by 1465.' }
-- id: magon
-  name: Magon
-  kind: location
-  game: magon
-  naming: { status: unnamed, gameName: Magon, meaning: 'A town of the Morón settlement, held by 1465.' }
-- id: west-sabaneneque
-  name: West Sabaneneque
-  kind: location
-  game: west_sabaneneque
-  naming: { status: unnamed, gameName: West Sabaneneque, meaning: 'A town of the Havana settlement, held by 1465.' }
-- id: abacoa
-  name: Abacoa
-  kind: location
-  game: abacoa
-  naming: { status: unnamed, gameName: Abacoa, meaning: 'A town of the Ilhas Baixas settlement, held by 1466.' }
-- id: bayaquitiri
-  name: Bayaquitiri
-  kind: location
-  game: bayaquitiri
-  naming: { status: unnamed, gameName: Bayaquitiri, meaning: 'A town of the Baracoa settlement, held by 1466.' }
-- id: guanamacabibes
-  name: Guanamacabibes
-  kind: location
-  game: guanamacabibes
-  naming: { status: unnamed, gameName: Guanamacabibes, meaning: 'A town of the Havana settlement, held by 1466.' }
-- id: south-camaguey
-  name: South Camagüey
-  kind: location
-  game: south_camaguey
-  naming: { status: unnamed, gameName: South Camagüey, meaning: 'A town of the Camagüey settlement, held by 1466.' }
-- id: cueiba
-  name: Cueiba
-  kind: location
-  game: cueiba
-  naming: { status: unnamed, gameName: Cueiba, meaning: 'A town of the Bayamo settlement, held by 1466.' }
-- id: hanabana
-  name: Hanabana
-  kind: location
-  game: hanabana
-  naming: { status: unnamed, gameName: Hanabana, meaning: 'A town of the Havana settlement, held by 1466.' }
-- id: sagua
-  name: Sagua
-  kind: location
-  game: sagua
-  naming: { status: unnamed, gameName: Sagua, meaning: 'A town of the Baracoa settlement, held by 1466.' }
+  naming:
+    status: proposed
+    how: honour
+    after: abd-al-jalil-al-qubbasi
+    language: arabic
+    gameName: Habana
+    meaning: >-
+      For ʿAbd al-Jalīl al-Qubbāṣī, the first of the realm to cross the Sea of Darkness (1457–1458): the great
+      harbour of Kūba, to be the viceroyalty's seat, named for the man whose voyage made it.
 - id: bahamas
   name: Ilhas Baixas
   plain: the Bahamas
@@ -1002,7 +912,6 @@
   name: Kabinda
   kind: province
   game: kabinda_province
-  naming: { status: unnamed, gameName: Kabinda, meaning: 'Settlement on the Kongo coast, under way since 1456.' }
 # The standing armies. Named like the lands (SYSTEMS.md, "Naming new lands"); `game` is the army's name in the save.
 - id: jaysh-al-zallaqa
   name: Jaysh al-Zallāqa
