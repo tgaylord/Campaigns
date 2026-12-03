@@ -1,0 +1,19 @@
+name: ʿAbd al-ʿAzīz Šaybān
+arabic: عبد العزيز شيبان
+born: '1446-12-16'
+roles:
+  - explorer; leader of the first gold caravan across the Sahara (1469–1471)
+traits:
+  - cartographer
+stats:
+  adm: 67
+  dip: 17
+  mil: 52
+note: >-
+  An Andalusī Sunni courtier of Shantarīn (Santarém), sent at twenty-two with salt and cloth across the Sahara
+  for the gold of the Sahel. The caravan came home to Ishbīliya on 3 December 1471 with 44 measures of gold for
+  the market and 110 dinars for the treasury, and men began to call him the Golden (Trent's screens; save of 30
+  September 1472).
+game:
+  id: 33591058
+  name: Abd al-Aziz Shayban

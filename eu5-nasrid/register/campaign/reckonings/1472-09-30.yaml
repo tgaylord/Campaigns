@@ -1,0 +1,262 @@
+date: '1472-09-30'
+title: The Sea Without Sails
+summary: >-
+  From a save, Trent's screens and his account. Ten months of the war for Naples. The admiral Yūsuf ibn Aḥmad
+  sank King Róbert's heavy fleet off Spartivento, and the allied squadrons of Būna, Algiers and Barqa finished
+  the rest, until no Neapolitan ship was left on the sea. The Andalusī armies took Calabria, Basilicata and
+  Apulia town by town, while the Tunisians, Algerians and Moroccans who marched on Naples itself were beaten
+  in the field by Róbert's general, until the Algerians turned him at Lanciano in September. The gold caravan
+  came home from the Sahel, a second granddaughter was promised to the Mamlūk heir, and Jadīla, the pretender's
+  mother, died at seventy-eight.
+beats:
+  - id: 1471-12-03-the-gold-caravan-returns
+    'on': '1471-12-03'
+    kind: realm
+    what: >-
+      The gold caravan comes home to Ishbīliya from across the Sahara. ʿAbd al-ʿAzīz Šaybān, who led it, is
+      called the Golden from that day; merchants flock to the crown's trade, and the Emperor, they say, has
+      been touched by the caravan's riches
+    who:
+      - abd-al-aziz-shayban
+      - yusuf-ibn-ismail-ibn-muhammad
+    where:
+      - ishbiliyya
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screens of 3 December 1471
+    detail:
+      the return: 44 gold for the market of Ishbīliya, 110 gold for the treasury, +1 colonial dominance; Caravan Windfall for five years, easing (+10% merchant maintenance efficiency, +5% trade income)
+      ʿAbd al-ʿAzīz: nicknamed the Golden, +2/+4/+5; the Emperor gains the trait Midas Touched
+  - id: 1471-12-29-battle-of-spartivento
+    'on': '1471-12-29'
+    kind: battle
+    what: >-
+      Off Cape Spartivento, at the toe of Calabria, the admiral Yūsuf ibn Aḥmad with forty-three galleys falls
+      on Naples' eleven great ships and sinks every one, for the loss of seven galleys
+    who:
+      - yusuf-ibn-ahmad-ibn-muhammad
+    threads:
+      - war-for-naples
+    from:
+      - seen
+      - save
+    cite: Trent's screens of 29 December 1471; save of 30 September 1472
+    detail:
+      war score: +7.63
+  - id: 1472-01-13-the-neapolitan-fleet-ends
+    'on': '1472-01-13'
+    kind: battle
+    minor: true
+    what: >-
+      The allies finish what Spartivento began: the squadron of Būna, fifty-nine sail, destroys nineteen of
+      Naples' last twenty-one ships in the Gulf of Naples on 13 January; the Algerians take the last on the
+      coast of Lazio five days later, and in March a Barqan fleet catches a straggler in the Bay of Drin
+    threads:
+      - war-for-naples
+    from:
+      - save
+    cite: save of 30 September 1472
+  - id: 1472-01-23-unaydilus-supported
+    'on': '1472-01-23'
+    kind: realm
+    minor: true
+    what: The crown begins to pay a subsidy to Unaydilus, as to Kūba, and Zaynab bint Saʿd returns to sending it settlers
+    who:
+      - zaynab-bint-saad
+    where:
+      - unaydilus
+    threads:
+      - voyages
+    from:
+      - save
+    cite: save of 30 September 1472
+  - id: 1472-03-16-the-allies-before-naples
+    'on': '1472-03-16'
+    kind: battle
+    what: >-
+      The Tunisians march on Naples itself and are thrown back from its walls by King Róbert's general Charles;
+      the Algerians try a fortnight later and fare no better. Through the summer Charles beats the Tunisians
+      again before Rome and at Aquila, and the Moroccans at Venafro
+    threads:
+      - war-for-naples
+    from:
+      - save
+    cite: save of 30 September 1472
+    detail:
+      the battles: Naples, 16 March (Tunis lose 4,000 of 8,200); Naples, 31 March (Algiers lose 1,500 of 4,500); Rome, 11 June (Tunis lose 5,300 of 7,600); Aquila, 30 July (940 Tunisians lost); Venafro, 18 August (990 Moroccans lost)
+  - id: 1472-03-22-the-allies-in-the-east
+    'on': '1472-03-22'
+    kind: world
+    minor: true
+    what: >-
+      In the east the Mamlūks take Naxos from its duke, and the Ottomans march into Serbia and Macedonia
+      against Hungary's and Naples' Balkan vassals, winning more than they lose
+    threads:
+      - war-for-naples
+    from:
+      - save
+    cite: save of 30 September 1472
+  - id: 1472-03-23-betrothal-of-umm-al-fath
+    'on': '1472-03-23'
+    kind: marriage
+    what: >-
+      Umm al-Fatḥ, thirteen, younger sister of Shams and the heir's daughter, is betrothed to Nurasyl, son of the
+      sultan Aktai and heir of the Mamlūks. The wedding waits on her coming of age
+    who:
+      - umm-al-fath-bint-ismail-ibn-yusuf
+      - ismail-ibn-yusuf-ibn-ismail
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 30 September 1472
+    detail:
+      kind: betrothal
+      with: MAM
+      Nurasyl: born 4 November 1443; two wives; a naval showman
+  - id: 1472-05-30-birth-of-ahmad-of-banbaluna
+    'on': '1472-05-30'
+    kind: birth
+    minor: true
+    what: A son, Aḥmad, is born to Saʿd ibn ʿAlī, king of Banbalūna
+    who:
+      - saad-ibn-ali-of-banbaluna
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 30 September 1472
+  - id: 1472-07-09-death-of-jadila
+    'on': '1472-07-09'
+    kind: death
+    what: >-
+      Jadīla bint Saʿd, widow of the Emperor Muḥammad and mother of the pretender Yūsuf, dies of old age at
+      seventy-eight, the last of her generation. Her son is at war in Calabria
+    who:
+      - jadila-bint-saad-ibn-faraj
+      - yusuf-ibn-muhammad-ibn-ismail
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 30 September 1472
+  - id: 1472-09-24-battle-of-lanciano
+    'on': '1472-09-24'
+    kind: battle
+    what: >-
+      At Lanciano the Algerians, nine thousand four hundred strong and most of them horse, at last beat Charles
+      and his eleven thousand, who lose four thousand men
+    threads:
+      - war-for-naples
+    from:
+      - save
+    cite: save of 30 September 1472
+  - id: 1472-09-30-calabria-held
+    'on': '1472-09-30'
+    kind: realm
+    what: >-
+      The Andalusī armies hold the whole south of the kingdom of Naples: Calabria from Reggio to Cosenza,
+      Basilicata from Potenza to Matera, Bari and Lanciano, twenty-one towns in all, taken by siege without a
+      battle in the field
+    who:
+      - abu-al-hasan-ali-ibn-yusuf-ibn-ismail
+      - yusuf-ibn-muhammad-ibn-ismail
+    threads:
+      - war-for-naples
+    from:
+      - save
+    cite: save of 30 September 1472
+    detail:
+      also held by the alliance: six towns of Croatia, four of Upper Macedonia and others in Serbia and Wallachia
+      the realm: treasury 942; 55 regiments, up from 42; Muḥammad of Liyūn is found an embezzler
+tellings:
+  - id: 0876-07-16-of-the-sea-without-sails
+    'on': '1471-12-29'
+    title: Of the Sea Without Sails
+    book: book-of-the-franks
+    verse: '35:12'
+    who:
+      - yusuf-ibn-ahmad-ibn-muhammad
+    covers:
+      - 1471-12-29-battle-of-spartivento
+      - 1472-01-13-the-neapolitan-fleet-ends
+    text: |
+      King Róbert's galleys had gone down off Talamone in the first week of the war. His great ships, the round-bellied carracks that could carry a regiment and throw a broadside, he kept in harbour, where galleys could not reach them. In Rajab 876 his admirals brought eleven of them out to drive the Andalusīs from the Strait of Messina, and [Yūsuf ibn Aḥmad](person:yusuf-ibn-ahmad-ibn-muhammad) met them off Cape Spartivento, at the very toe of Calabria.
+
+      A great ship is a fortress on the water, and a galley is a dagger. The admiral had forty-three daggers. He took his galleys in under the carracks' guns, where the broadsides passed over their heads, and boarded them one by one with the Andalusī marines; seven galleys went down to the cannon before it was done, and when the smoke cleared all eleven of Róbert's great ships were sunk or burning. The admiral's cousin the Emperor sent him a robe of honour and a pension, and Yūsuf, an honest man, wrote back that the robe belonged to the oarsmen.
+
+      What was left of the Neapolitan navy did not last the winter. On 1 Shaʿbān a squadron of Būna, fifty-nine sail, caught the last twenty-one ships in the Gulf of Naples under the castle walls and sank or took nineteen. Five days later the Algerians found another off the coast of Lazio, and in Shawwāl a Barqan fleet ran the last straggler down in the Bay of Drin. From Ṣafar 877 there was no ship on the Tyrrhenian Sea that did not fly the crescent or a friend's flag, and the Neapolitans called it, bitterly, the sea without sails.
+
+      *And not alike are the two bodies of water. One is fresh and sweet, palatable for drinking, and one is salty and bitter. And from each you eat tender meat and extract ornaments which you wear, and you see the ships ploughing through them that you might seek of His bounty; and perhaps you will be grateful.*
+    behind: |
+      **What the save and Trent's screens show.** The Battle of Spartivento Cape, 29 December 1471: al-Andalus 43 galleys under Yūsuf (Joseph), 7 lost; Naples 11 heavy ships under Galahad, all 11 lost; +7.63 war score; "the second destroying their heavy fleet" (Trent). The admiral is Yūsuf ibn Aḥmad (38, the ruler's first cousin, 59/98/82). Gulf of Naples, 13 January 1472: Būna (ABA05) 59 ships under Joseph, 4 lost, against Naples' 21 under Alvin, 19 lost. Coast of Lazio, 18 January: Algiers 4 against Naples 1. Bay of Drin, 25 March: Barqa 36 against Naples 1.
+
+      **Invented colour.**
+      - The carracks kept in harbour; their sortie to drive the Andalusīs from the strait.
+      - The tactics of the galleys under the guns, the marines and the boarding (the save records the losses only).
+      - The robe of honour and the admiral's reply (he is honest; the reply is the chronicle's).
+      - "The sea without sails" as the Neapolitans' phrase.
+  - id: 0877-04-20-of-calabria
+    'on': '1472-09-24'
+    title: Of Calabria
+    book: book-of-the-franks
+    verse: '21:35'
+    who:
+      - abu-al-hasan-ali-ibn-yusuf-ibn-ismail
+      - yusuf-ibn-muhammad-ibn-ismail
+      - jadila-bint-saad-ibn-faraj
+    covers:
+      - 1472-03-16-the-allies-before-naples
+      - 1472-03-22-the-allies-in-the-east
+      - 1472-07-09-death-of-jadila
+      - 1472-09-24-battle-of-lanciano
+      - 1472-09-30-calabria-held
+    text: |
+      The two armies crossed the strait from Messina as soon as the sea was theirs, and did not fight a battle all year. They did not need to. Calabria was a country of hill towns with old walls and small garrisons, and Róbert's one field army was far to the north, guarding his capital. Jaysh al-Zallāqa under the pretender [Yūsuf](person:yusuf-ibn-muhammad-ibn-ismail) went up the Tyrrhenian side, Jaysh al-Arak under the Emperor's son [Abū al-Ḥasan ʿAlī](person:abu-al-hasan-ali-ibn-yusuf-ibn-ismail) up the Ionian, and the towns opened one after another as the siege lines closed: Reggio and Palmi, Catanzaro and Crotone, Cosenza, Rossano and Castrovillari. By the autumn they held Basilicata from Potenza to Matera, and Bari on the Adriatic. Men noticed that the uncle and the nephew raced each other for every town, and that neither ever asked the other for help.
+
+      The allies who went for the head did worse. Róbert's general Charles was a better soldier than any king deserved. In Shawwāl 876 the Tunisians marched on Naples itself and were thrown back from its walls with half their men dead, and the Algerians who tried a fortnight later fared no better. Through the summer Charles beat the Tunisians again before Rome and at Aquila, and the Moroccans at Venafro. In the east the Mamlūks took Naxos and the Ottomans fought their way into Serbia and Macedonia, but in Italy the war was a war of two halves: the south fell, and the north held. On 20 Rabīʿ al-Thānī 877 the Algerians caught Charles at Lanciano with nine thousand men, most of them horse, and broke him at last; he lost four thousand.
+
+      Word reached the army in Calabria that summer that [Jadīla bint Saʿd](person:jadila-bint-saad-ibn-faraj) had died in Ishbīliya at seventy-eight, the last widow of the Emperor Muḥammad. She had sat in his dīwān for sixty years and borne him the son who now commanded Jaysh al-Zallāqa, the son who had once claimed the throne her husband's line still held. Yūsuf heard the news in his tent before Cosenza, the officers said, and gave orders that the siege go on.
+
+      *Every soul will taste death. And We test you with evil and with good as trial; and to Us you will be returned.*
+    behind: |
+      **What the save shows.** In the save of 30 September 1472 al-Andalus controls 21 Neapolitan towns (Reggio, Palmi, Catanzaro, Cotrone, Monteleone, Nicastro, Cosenza, Cassano, Castrovillari, Scalea, Paola, Rossano, Potenza, Acerenza, Lagonegro, Matera, Melfi, Montepeloso, Santarcangelo, Bari, Lanciano), six of Croatia, four of Upper Macedonia and others in Serbia and Wallachia; no field battle fought by an Andalusī army in 1472. Battles: Tunis lose before Naples (16 March), Algiers lose at Naples (31 March), Tunis lose at Rome (11 June) and Aquila (30 July), Morocco lose at Venafro (18 August), all to Naples' Charles; Algiers beat Charles at Lanciano (24 September; 9,379 against 11,765, Naples losing 3,958). The Mamlūks win at Naxos (22 March); Ottoman battles in Serbia and Macedonia. Jadīla bint Saʿd (born 26 July 1393), dead of old age on 9 July 1472. Regiments 42 to 55.
+
+      **From Trent's screens.** The siege of Gìràci and the occupation of Reggio di Calabria (29 December 1471); the two armies at Balarm and Messina.
+
+      **Invented colour.**
+      - Which army went up which coast, and the race between uncle and nephew.
+      - Charles as a better soldier than his king deserved.
+      - Yūsuf hearing of his mother's death before Cosenza.
+  - id: 0876-10-12-of-gold-and-daughters
+    'on': '1472-03-23'
+    title: Of Gold and Daughters
+    book: book-of-the-golden-century
+    verse: '3:14'
+    who:
+      - abd-al-aziz-shayban
+      - yusuf-ibn-ismail-ibn-muhammad
+      - umm-al-fath-bint-ismail-ibn-yusuf
+      - shams-bint-ismail-ibn-yusuf
+    where:
+      - ishbiliyya
+    covers:
+      - 1471-12-03-the-gold-caravan-returns
+      - 1472-03-23-betrothal-of-umm-al-fath
+    text: |
+      On 19 Jumādā al-Ākhira 876, eleven days after the war began, the gold caravan came home. [ʿAbd al-ʿAzīz Šaybān](person:abd-al-aziz-shayban) had led it out two and a half years before, twenty-two and untried, with salt and cloth for the gold of the Sahel; he brought it back across the sand to the gates of Ishbīliya with its camels loaded and its men alive, and the market weighed out forty-four measures of gold the hungry city had not seen in years. The merchants who had laughed at the venture fell over themselves to send their own caravans after it. The court began to call him the Golden, and he let it.
+
+      The Emperor took the gold in his own hands, the clerks wrote, and those who saw his face said the caravan's riches had touched him. He had his treasurers work out what forty-four measures of gold would buy at the Genoese exchange, and was pleased.
+
+      In Shawwāl he spent a different kind of treasure. [Umm al-Fatḥ](person:umm-al-fath-bint-ismail-ibn-yusuf), the heir's second daughter, thirteen, was promised to Nurasyl, heir of the Mamlūk sultan Aktai, a prince of twenty-eight with two wives and a love of fine ships. Her sister [Shams](person:shams-bint-ismail-ibn-yusuf) was already promised to the Ottoman heir. The secretaries remarked that the Emperor had now married his granddaughters into both the great houses of Islam in the east, and that whichever of them won their next quarrel, a Naṣrid would sit beside its throne.
+
+      *Beautified for people is the love of that which they desire: of women and sons, heaped-up sums of gold and silver, fine branded horses, and cattle and tilled land. That is the enjoyment of worldly life, but God has with Him the best return.*
+    behind: |
+      **What Trent's screens and the save show.** *The Gold Caravan: Expedition Returns* (3 December 1471): 44 gold to the market of Šbilya, colonial dominance +1, +110.44 gold; Caravan Windfall for five years; ʿAbd al-ʿAzīz Šaybān's nickname becomes the Golden; Emperor Yūsuf II gains the Midas Touched trait; ʿAbd al-ʿAzīz +2/+4/+5. The save of 30 September 1472: a betrothal with the Mamlūks from 23 March 1472, between Umm al-Fatḥ (born 27 July 1458, daughter of the heir Ismāʿīl) and Nurasyl (born 4 November 1443, heir of the Mamlūks, son of Aktai, two wives, naval showman).
+
+      **Invented colour.**
+      - The merchants who had laughed; "he let it".
+      - The Emperor's face, and the treasurers' sum at the Genoese exchange (the trait is Midas Touched).
+      - The secretaries' remark on the two marriages.
