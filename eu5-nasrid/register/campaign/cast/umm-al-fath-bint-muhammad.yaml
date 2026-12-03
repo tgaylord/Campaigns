@@ -4,10 +4,11 @@ sex: f
 house: Naṣrid
 tier: key
 born: '1411-07-10'
+died: '1467-09-03'
 father: muhammad-ibn-ismail-ibn-saad
 mother: jadila-bint-saad-ibn-faraj
 roles:
-  - member of the dīwān (from 1425)
+  - member of the dīwān (1425–1467)
 stats:
   adm: 62
   dip: 66
@@ -21,7 +22,9 @@ stations:
 note: >-
   Daughter of the heir Muḥammad and his third wife Jadīla bint Saʿd, named for her grandmother Umm al-Fatḥ. On
   17 December 1425, at fourteen, she took a seat in the dīwān, integrating the new lands; she sits there
-  beside her mother (save of 25 May 1428).
+  beside her mother (save of 25 May 1428). She sat there forty-two years, under four emperors. She died on
+  3 September 1467, at fifty-six; the court gave out a short illness, the save records suicide (save of
+  13 July 1469; SYSTEMS §5, deaths the court keeps quiet).
 game:
   id: 16795814
   name: Umm al-Fath

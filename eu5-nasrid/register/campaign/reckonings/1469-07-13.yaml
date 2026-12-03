@@ -1,0 +1,373 @@
+date: '1469-07-13'
+title: The Crown of al-Andalus
+summary: >-
+  From a save, Trent's screens and his account. Three years of the reign of Yūsuf II. The realm reached the
+  summit of both its measures, mastery of Europe at 100 in May 1467 and of the seas at 75 in June 1469, and
+  on 2 June 1469 the Emperor proclaimed the Crown of al-Andalus, one throne over the old ṭāʾifas, as the
+  caliphs once held. The Viceroyalty of Kūba was founded under ʿAbd al-Wahhāb in October 1467, settlement
+  reached Unaydilus, al-Yūsufiyya and the Cape, and twenty-seven universities rose in the secondary towns.
+  ʿAbd al-Jalīl went looking for the fountain of youth and found a spring. The Emperor's mother Tella and his
+  aunt Umm al-Fatḥ died, and the Angevins brought back their embargoes. Then, in the summer of 1469, the
+  harvests failed.
+beats:
+  - id: 1466-11-19-athens-restless
+    'on': '1466-11-19'
+    kind: realm
+    minor: true
+    what: >-
+      Athens, three months a Muslim duchy, begins to look for its freedom; by May 1469 the crown is backing
+      loyalists there
+    where:
+      - athens
+    from:
+      - save
+    cite: save of 13 July 1469
+    detail:
+      Athens: a cause for war of independence from 19 November 1466; the crown supports loyalists from 15 May 1469
+  - id: 1467-02-26-the-fountain-of-bimini
+    'on': '1467-02-26'
+    kind: realm
+    what: >-
+      ʿAbd al-Jalīl al-Qubbāṣī is sent to the Florida coast in search of the spring the Taíno call Bimini, which
+      the elders say makes the old young again
+    who:
+      - abd-al-jalil-al-qubbasi
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screens of 26 February 1467
+  - id: 1467-05-01-dominance-in-europe
+    'on': '1467-05-01'
+    kind: world
+    what: >-
+      The realm's mastery of Europe reaches its height. The name of Yūsuf II is spoken with the awe once
+      granted to the caliphs of Qurṭuba; the Dār aṣ-Ṣaqāliba, a guard of slave-soldiers loyal to the throne
+      alone, may be revived, and the faith is renewed
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    threads:
+      - europe
+    from:
+      - seen
+    cite: Trent's screens of 1 May 1467
+    detail:
+      while European dominance holds at 100: the Ṣaqāliba corps may take the field; Renewed Faith, +20% conversion and +1 tolerance of the true faith
+  - id: 1467-07-15-the-old-mans-hope
+    'on': '1467-07-15'
+    kind: realm
+    minor: true
+    what: >-
+      On the Florida coast ʿAbd al-Jalīl studies the maps late into the night; the men murmur that he seeks the
+      waters for the face in the shaving glass. The search goes on
+    who:
+      - abd-al-jalil-al-qubbasi
+    threads:
+      - voyages
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account, mid-July 1467
+  - id: 1467-09-03-death-of-umm-al-fath
+    'on': '1467-09-03'
+    kind: death
+    what: >-
+      Umm al-Fatḥ bint Muḥammad, the Emperor's aunt, forty-two years a member of the dīwān, dies at fifty-six.
+      The court gives out a short illness
+    who:
+      - umm-al-fath-bint-muhammad
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 13 July 1469
+    detail:
+      the game's cause: suicide (the court's version is told; SYSTEMS §5)
+  - id: 1467-10-01-the-viceroyalty-of-kuba
+    'on': '1467-10-01'
+    kind: land
+    what: >-
+      The Viceroyalty of Kūba is founded under ʿAbd al-Wahhāb, an Andalusī, with its seat at Guantánamo: the
+      towns of Havana, Baracoa and Camagüey, al-Jalīliyya among them. From 28 October the crown pays it a
+      subsidy, and Zaynab bint Saʿd joins the dīwān to send it settlers
+    who:
+      - zaynab-bint-saad
+    where:
+      - viceroyalty-of-kuba
+      - habana
+    threads:
+      - voyages
+    from:
+      - save
+      - told
+    cite: save of 13 July 1469; Trent's account
+    detail:
+      the viceroyalty: 22 towns, 50,600 people
+      the subsidy: 10 gold a month, to grow with the colony's need (Trent)
+  - id: 1468-05-13-the-embargoes-return
+    'on': '1468-05-13'
+    kind: world
+    what: The Angevins prove sore losers. Genoa and Ireland embargo al-Andalus again
+    threads:
+      - europe
+    from:
+      - save
+      - told
+    cite: save of 13 July 1469; Trent's account
+    detail:
+      ended: the embargoes of Aquitaine and Flanders
+  - id: 1468-06-27-the-curative-spring
+    'on': '1468-06-27'
+    kind: realm
+    minor: true
+    what: >-
+      The guides lead ʿAbd al-Jalīl to a cold, clear pool under palms; a lame pikeman drinks and swears the
+      ache has left his legs. The waters are bottled and the guides paid
+    who:
+      - abd-al-jalil-al-qubbasi
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screen of 27 June 1468
+    detail:
+      the cost: 142 gold
+  - id: 1468-12-10-death-of-tella
+    'on': '1468-12-10'
+    kind: death
+    what: The Emperor's mother, Tella of Fās, dies of old age at sixty-six
+    who:
+      - tella-of-fas
+      - yusuf-ibn-ismail-ibn-muhammad
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 13 July 1469
+  - id: 1469-06-01-ascendancy-beyond-the-horizon
+    'on': '1469-06-01'
+    kind: realm
+    what: >-
+      The realm's mastery of the seas reaches 75. The Dīwān al-Daʿwa is founded as the sixth arm of the state,
+      to send preachers and qāḍīs where dominion has outrun the mosque, and the crown may seat a judge of the
+      holy law in the capital of any subject realm
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    threads:
+      - voyages
+    from:
+      - seen
+      - told
+    cite: Trent's screens and account of 1 June 1469
+    detail:
+      Daʿwa colonial administration: +1 bureaucracy, +1 tolerance of heathens, cheaper Golden Century actions, while colonial dominance holds at 75
+      the Dīwān al-Daʿwa: funded in full; +25% conversion of heathens
+      qāḍī office: in a subject's capital, a council seat and +20 loyalty
+  - id: 1469-06-02-the-crown-of-al-andalus
+    'on': '1469-06-02'
+    kind: crown
+    what: >-
+      The Emperor proclaims the Crown of al-Andalus: the ṭāʾifas of Iberia, sundered since the fall of Qurṭuba,
+      gathered beneath a single throne, faithful and dhimmī alike answering to the house of Naṣr
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    where:
+      - ishbiliyya
+    from:
+      - save
+      - seen
+    cite: save of 13 July 1469; Trent's screens
+    detail:
+      the reform: +20% crown power, +10% maximum tax on the dhimmī, +2 tolerance of heathens; it takes the slot it opens, and holds while European dominance stays at 100
+  - id: 1469-06-11-a-refreshing-spring
+    'on': '1469-06-11'
+    kind: realm
+    what: >-
+      The spring at the heart of the legend is found: real, clear, cool in every season, a Timucua place of
+      healing, and no fountain of youth. ʿAbd al-Jalīl claims it for al-Andalus and orders a shrine built on
+      the site; the bottled water is sent to the Emperor and the heir
+    who:
+      - abd-al-jalil-al-qubbasi
+      - yusuf-ibn-ismail-ibn-muhammad
+      - ismail-ibn-yusuf-ibn-ismail
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screens of 11 June 1469
+    detail:
+      the return: 146 gold, 10 prestige, fruit for the market of Ishbīliya, and rejuvenating waters for the Emperor and the heir
+  - id: 1469-06-15-two-expeditions
+    'on': '1469-06-15'
+    kind: realm
+    what: >-
+      The spring's success sends out two more: ʿAbd al-ʿAzīz Šaybān, twenty-two, leads the first gold caravan
+      across the Sahara; ʿAbd al-Jalīl, past sixty, sails for the plains in search of Quivira, and berths the
+      guide who promised only grass
+    who:
+      - abd-al-jalil-al-qubbasi
+    threads:
+      - voyages
+    from:
+      - seen
+      - told
+    cite: Trent's screens and account, June 1469
+  - id: 1469-06-30-the-universities
+    'on': '1469-06-30'
+    kind: realm
+    what: >-
+      Universities rise in the secondary towns of the empire, twenty-seven of them, to school explorers,
+      scholars and administrators for the new lands
+    threads:
+      - towns
+    from:
+      - save
+      - told
+    cite: save of 13 July 1469; Trent's account
+    detail:
+      also built since 1466: fine cloth guilds +5, docks +4, markets +3, gunsmiths +3, cannon makers +2
+      the cost: about 9,000 gold beyond running costs, on the universities, the qāḍī offices and the expeditions (Trent)
+  - id: 1469-07-01-dearth-and-riot
+    'on': '1469-07-01'
+    kind: realm
+    what: >-
+      The harvests fail. Bread is dear beyond the reach of common folk, hungry crowds riot at the granaries, and
+      the countryside empties as the desperate take to the roads
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    from:
+      - seen
+      - told
+    cite: Trent's screen and account of 1 July 1469
+    detail:
+      Dearth in the Land: −50% food and −15% production, for ten years, easing
+      Trent: a time of struggle on the mainland, which only feeds the desire for new lands overseas
+  - id: 1469-07-13-the-realm-in-the-lean-year
+    'on': '1469-07-13'
+    kind: realm
+    minor: true
+    what: >-
+      The realm in the lean year: the treasury spent to 459, income up to 1,143 a month, stability 42. The
+      Emperor is called a babbler at court; the young king of Banbalūna has taken to drink
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+      - saad-ibn-ali-of-banbaluna
+    from:
+      - save
+    cite: save of 13 July 1469
+    detail:
+      new towns: in al-Yūsufiyya (Anaya), Unaydilus (Azua, Boya, Samaná), Ilhas Baixas (Eleuthera, Caicos), Kūba (Morón and Bayamo), Tortuga, and at the Cape (Goringhaiqua)
+      births: twelve in the house since 1466, among them the heir's son Aḥmad (1 December 1467)
+tellings:
+  - id: 0873-11-21-of-the-crown-of-al-andalus
+    'on': '1469-06-02'
+    title: Of the Crown of al-Andalus
+    book: book-of-the-golden-century
+    verse: '39:21'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+      - tella-of-fas
+      - umm-al-fath-bint-muhammad
+      - zaynab-bint-saad
+    where:
+      - ishbiliyya
+      - viceroyalty-of-kuba
+      - jazirat-tilla
+    covers:
+      - 1467-05-01-dominance-in-europe
+      - 1467-09-03-death-of-umm-al-fath
+      - 1467-10-01-the-viceroyalty-of-kuba
+      - 1468-12-10-death-of-tella
+      - 1469-06-01-ascendancy-beyond-the-horizon
+      - 1469-06-02-the-crown-of-al-andalus
+      - 1469-06-30-the-universities
+    text: |
+      In the spring of 871 the clerks who kept the measure of al-Andalus against Christendom found they had nothing left to count. The kingdoms beyond the mountains treated with the Emperor or kept silent; his fleets held the western sea and his garrisons every pass, and in the courts of Europe the name of [Yūsuf II](person:yusuf-ibn-ismail-ibn-muhammad) was spoken, so the ambassadors reported, as men had once spoken of the caliphs of Qurṭuba. The jurists found him a precedent for a guard of Ṣaqāliba, soldiers bought and drilled to answer to the throne alone, such as ʿAbd al-Raḥmān had kept, and the ʿulamāʾ declared the faith renewed.
+
+      The house paid for its glory in the usual coin. On 3 Ṣafar 872 the Emperor's aunt [Umm al-Fatḥ](person:umm-al-fath-bint-muhammad) died, at fifty-six, after forty-two years in the dīwān under four emperors. The court said it was a short illness, and the physicians who had attended her said nothing at all. The next winter took his mother, [Tella](person:tella-of-fas) of the house of Fās, at sixty-six; the island on the road to the Cape had been given her name, and now kept it in her memory.
+
+      The new lands went on growing. On 2 Rabīʿ al-Awwal 872 the towns of the great island were made the Viceroyalty of [Kūba](place:viceroyalty-of-kuba) under ʿAbd al-Wahhāb, with a subsidy from the treasury and [Zaynab bint Saʿd](person:zaynab-bint-saad) in the dīwān to send it settlers. Settlers reached the island that would be al-Yūsufiyya, and the one that would be Unaydilus, and a handful sailed on past [Jazīrat Tilla](place:jazirat-tilla) to the Cape itself. In the summer of 873, when the measure of the seas had climbed as high as the measure of Europe, the Emperor founded the Dīwān al-Daʿwa as the sixth arm of the state, to send qāḍīs and preachers where the soldiers and the tax clerks had gone before them, and he paid for it in full. In the secondary towns of the realm the builders were raising twenty-seven colleges at once, to school the men who would govern what the ships had found.
+
+      On 21 Dhū al-Qaʿda 873 he proclaimed the Crown of al-Andalus. The ṭāʾifas of Iberia, sundered since the fall of Qurṭuba four centuries before, were gathered beneath one throne, and faithful and dhimmī alike answered to the house of Naṣr. Nobody at court missed the irony that the man who wore it was said, in the same court, to talk more than he listened. Nobody said it aloud either.
+
+      *Do you not see that God sends down rain from the sky and makes it flow as springs in the earth; then He produces thereby crops of varying colours; then they dry and you see them turned yellow; then He makes them scattered debris? Indeed in that is a reminder for those of understanding.*
+    behind: |
+      **What the save shows.** The save of 13 July 1469: the reform *crown of al-Andalus* from 2 June 1469; Umm al-Fatḥ bint Muḥammad (born 1411) dead 3 September 1467, cause suicide; Tella (born 1402) dead of old age 10 December 1468; a colonial nation (AAA47) from 1 October 1467, ruled by ʿAbd al-Wahhāb (born 1438, Andalusī) from Guantánamo, 22 towns, with economic support from 28 October 1467; Zaynab (Zenobia, born 1447) in the dīwān from 5 October 1467, sending settlers to the colonies; university +27 and 32 other building levels; 17 new towns overseas; the Emperor gained the trait babbling buffoon.
+
+      **From Trent's screens and account.** *Dominance in Europe* (1 May 1467): first power of Iberia again, the awe once granted to the caliphs of Qurṭuba, the Dār aṣ-Ṣaqāliba and Renewed Faith. *Ascendancy Beyond the Horizon* (1 June 1469): the Dīwān al-Daʿwa and the qāḍī office; Trent: funded, the sixth major arm of the state. *The Crown of al-Andalus*: "One crown now binds them all." The viceroyalty of Kūba; the subsidy of 10 gold a month. The universities in the secondary cities, for explorers, sharp minds and administrators. St Helena named Jazīrat Tilla for the Emperor's mother.
+
+      **Invented colour.**
+      - The clerks with nothing left to count; the ambassadors' reports; the jurists' precedent of ʿAbd al-Raḥmān's Ṣaqāliba (history, as the advance's own text says).
+      - The physicians' silence (the court's version of a death the save records as suicide; SYSTEMS §5).
+      - The island "now keeping the name in her memory" (the name was given in this sitting; the chronicle places it before her death).
+      - The court's unspoken joke about the babbling Emperor.
+  - id: 0873-11-30-of-the-spring-of-bimini
+    'on': '1469-06-11'
+    title: Of the Spring of Bimini
+    book: book-of-the-encircling-sea
+    verse: '47:15'
+    who:
+      - abd-al-jalil-al-qubbasi
+      - yusuf-ibn-ismail-ibn-muhammad
+    where:
+      - habana
+    covers:
+      - 1467-02-26-the-fountain-of-bimini
+      - 1467-07-15-the-old-mans-hope
+      - 1468-06-27-the-curative-spring
+      - 1469-06-11-a-refreshing-spring
+      - 1469-06-15-two-expeditions
+    text: |
+      The Taíno told the settlers of Kūba of a spring on the mainland to the north, which they called Bimini: a water, their elders said, that gave back to a man the vigour and to a woman the beauty they had at twenty. The Castilian settlers laughed at it. The old men of the islands did not. In Rajab 871 the Emperor sent [ʿAbd al-Jalīl al-Qubbāṣī](person:abd-al-jalil-al-qubbasi) to find it, the man who had first crossed the Sea of Darkness, ten years before, and was now nearly sixty.
+
+      He was not a young man, and that summer the years sat heavily on him. His officers noticed a new hunger in how he studied the maps late into the night, a sharpness when the pace slackened, and they began to murmur that their commander sought the waters less for crown and country than for the face in his shaving glass. He heard it and pressed on. In Dhū al-Ḥijja 872 the guides led the column off the trail to a pool welling up cold and clear beneath a stand of palms and would not let them pass without drinking. An old woman of the village mimed a bent back straightening and a grey head turning dark. A pikeman lame with fever since the coast drank his fill, and by evening swore the ache had left his legs. The surgeon muttered that a man who wants badly enough to be well will feel well for a day or two whatever he drinks. ʿAbd al-Jalīl paid the guides and filled every skin. They had crossed oceans, he said, on thinner promises than this.
+
+      The spring at the heart of the legend was found on the last day of Dhū al-Qaʿda 873. It was real, in the modest sense: a grove, and water of an unusual clarity at a coolness that did not change with the season. The men felt refreshed when they drank from it, and the physician said the same; none of them grew younger. The Timucua chief called it a place of healing, good for fevers and aching joints. ʿAbd al-Jalīl claimed it for al-Andalus and ordered a shrine built over it. The fountain was not what the legend had made it. But the spring was a thing.
+
+      The bottled water went home to Ishbīliya, where the Emperor and his heir drank it. In the harbour that already bore ʿAbd al-Jalīl's name, al-Jalīliyya, the court made ready two more expeditions on the strength of it: a young man of twenty-two, ʿAbd al-ʿAzīz Šaybān, to lead the first gold caravan across the Sahara, and ʿAbd al-Jalīl himself, to sail for the plains beyond the Pueblos in search of a kingdom called Quivira. Of the two captive guides who claimed to know the way, he chose the one who promised only grass.
+
+      *Is the description of Paradise, which the righteous are promised, wherein are rivers of water unaltered, rivers of milk the taste of which never changes, rivers of wine delicious to those who drink, and rivers of purified honey, in which they will have from all fruits and forgiveness from their Lord, like that of those who abide eternally in the Fire and are given to drink scalding water that will sever their intestines?*
+    behind: |
+      **What Trent's screens show.** The expedition *Search for the Fountain of Youth*, launched 26 February 1467 under ʿAbd al-Jalīl al-El-Qbasai (the Taíno's Fountain of Bimini; "the Spanish soldiers laugh at the idea. The old men of the islands do not."). *The Old Man's Hope* (mid-July 1467): the years sit heavily, the maps late into the night, the face in the shaving glass; Trent chose "Let the old man's hope carry us onward". *The Curative Spring* (27 June 1468): the pool under palms, the old woman, the lame pikeman, the surgeon, "we have crossed oceans on thinner promises than this"; Trent chose to bottle the waters and pay the guides (142 gold). *A Refreshing Spring* (11 June 1469): the spring real in the modest sense, the Timucua chief, the shrine; "Claim the spring for al-Andalus": +146 gold, +10 prestige, the Timucua's Fountain of Youth Discovered, Rejuvenating Waters for the Emperor and Crown Prince Ismāʿīl. The Gold Caravan under ʿAbd al-ʿAzīz Šaybān (22, of Shantarīn) and the Search for Quivira under ʿAbd al-Jalīl; *Two Guides*: Trent chose "Berth the younger. The smaller promise is easier to keep."
+
+      **From Trent's account.** The "success" spurs two further expeditions, one under a young hungry explorer, the other under the crown's favourite.
+
+      **Invented colour.**
+      - The Taíno telling the settlers of Kūba (the screen says the Taíno call it Bimini; who told whom is the chronicle's).
+      - The Castilians as the laughing "Spanish soldiers" of the screen.
+      - ʿAbd al-Jalīl hearing the murmurs and pressing on; the line about thin promises given to him (the screen gives it to the company).
+      - The court making ready the expeditions "in al-Jalīliyya" (where they sailed from is not on record).
+  - id: 0873-12-20-of-the-lean-year
+    'on': '1469-07-01'
+    title: Of the Lean Year
+    book: book-of-the-call
+    verse: '12:48'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    where:
+      - ishbiliyya
+    covers:
+      - 1468-05-13-the-embargoes-return
+      - 1469-07-01-dearth-and-riot
+      - 1469-07-13-the-realm-in-the-lean-year
+    text: |
+      The Franks had lost the war and kept their counting houses. In Shawwāl 872 Genoa, which had opened its harbours at the Peace of Arbūna, closed them again, and Ireland with it. The court called it the revenge of men who could not win in the field, and took less notice than it should have.
+
+      It took notice a year later. In the summer of 873 the harvests failed across the peninsula. Bread rose beyond the reach of common folk; in the cities the hungry gathered at the granaries and turned to riot, and in the countryside whole villages took to the roads in search of a fuller table. A ruler is judged in lean years far more harshly than in fat ones, the old secretaries said, for a starving people cares nothing for silver won abroad if there is no loaf at home. The treasury, which had just paid for twenty-seven colleges and a Dīwān and two expeditions, had four hundred and fifty dinars left in it.
+
+      The Emperor had his namesake's example before him. The prophet Yūsuf had read the king of Egypt's dream of the lean cows, and stored the grain of seven good years against seven hard ones. Al-Andalus had had its good years. It had not stored its grain; it had spent it on ships and schools and a crown. Now the lean years had come, and the roads out of the villages ran, as roads in al-Andalus had always run, to the harbours, where the ships of the Viceroyalty were taking passengers at the crown's expense for the islands across the sea.
+
+      *Then will come after that seven difficult years which will consume what you saved for them, except a little from which you will store.*
+    behind: |
+      **What the save and Trent's screens show.** Embargoes from Genoa and Ireland from 13 May 1468 (Trent dates them 18 May); those of Aquitaine and Flanders ended. *Dearth and Riot* (1 July 1469): the failed harvests, the riots at the granaries, the emptying countryside, "a ruler is judged in lean years far more harshly than in fat ones"; Dearth in the Land, −50% food and −15% production for ten years. Treasury 459 at 13 July 1469.
+
+      **From Trent's account.** The Angevins are sore losers; their embargoes snap back in Ireland and Genoa. A time of struggle on the mainland, which only furthers the desire to find new lands overseas. The money went to the universities, the qāḍī offices and the expeditions.
+
+      **Invented colour.**
+      - The court taking less notice than it should have.
+      - The old secretaries' saying (the event's own words).
+      - The prophet Yūsuf's example set beside the Emperor's name (the Qurʾān's story of the seven years, Sūrat Yūsuf).
+      - The roads to the harbours and the subsidised passages (the colonial subsidy is on record; that the hungry took it is the chronicle's reading of Trent's account).
+questions:
+  - The save founds the Viceroyalty of Kūba on 1 October 1467, a year before the 5 October 1468 of your account. Is 1467 right?
+  - A rotten borough is gone from a town the crown held. Was that deliberate?
