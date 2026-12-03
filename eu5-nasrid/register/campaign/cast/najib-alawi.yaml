@@ -1,0 +1,18 @@
+name: Najīb ʿAlawī
+arabic: نجيب علوي
+born: '1437-04-27'
+roles:
+  - explorer; leader of the search for Quivira (from 1469)
+traits:
+  - navigator
+stats:
+  adm: 42
+  dip: 1
+  mil: 73
+note: >-
+  An Andalusī Sunni explorer, a soldier with no gift for words. Second in the search for Quivira; when ʿAbd
+  al-Jalīl al-Qubbāṣī died at Chawasha on 10 November 1469 the survivors gave him the command without waiting
+  for word from home, and he pressed on into the plains (Trent's screens; save of 23 April 1470).
+game:
+  id: 104932
+  name: Najib Alawi

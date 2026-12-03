@@ -1,0 +1,288 @@
+date: '1470-04-23'
+title: The Bread of the Islands
+summary: >-
+  From a save, Trent's screens and his account. Nine months of the second lean year. ʿAbd al-Jalīl
+  al-Qubbāṣī died on the plains in search of Quivira, and Najīb ʿAlawī led the column on toward a city of
+  golden walls that the locals swear to over brandy. The granaries of Ishbīliya ran down toward empty while
+  the crown sent its money across the sea: the province of Morón went to the Viceroyalty of Kūba, and the
+  crown paid for farms, timber and a mason in the islands so that Kūba's market might feed itself. The
+  Emperor's granddaughter Shams was betrothed to the Ottoman heir, and N'Ignasi de Rocabertí, who had held
+  the levies through the war with the Angevins, choked to death at table.
+beats:
+  - id: 1469-09-01-moron-to-kuba
+    'on': '1469-09-01'
+    kind: land
+    what: >-
+      The settlement of Morón is complete, and by the charter's terms the whole province passes to the
+      Viceroyalty of Kūba: eight towns of central Cuba, from Ornofay to the Sabana coast
+    where:
+      - viceroyalty-of-kuba
+    threads:
+      - voyages
+    from:
+      - save
+    cite: save of 23 April 1470
+    detail:
+      the towns: Ornofay, Magón, Guamuhaya, Cubanacán, East Cubanacán, Sabana, Central and East Sabaneque
+      Kūba: 22 towns and 50,600 people in July 1469, 30 towns and 72,000 people in April 1470
+  - id: 1469-09-07-the-thirty-lances
+    'on': '1469-09-07'
+    kind: realm
+    minor: true
+    what: >-
+      The country between the anchorage and Quivira can feed thirty riders, no more. ʿAbd al-Jalīl takes the
+      full train and the herds regardless: they will arrive as a power, or not at all
+    who:
+      - abd-al-jalil-al-qubbasi
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screen of 7 September 1469
+  - id: 1469-09-11-death-of-rocaberti
+    'on': '1469-09-11'
+    kind: death
+    what: >-
+      N'Ignasi de Rocabertí, the Catalan who held the levies through the war with the Angevins, chokes to death
+      at table, at fifty-six
+    who:
+      - ignasi-de-rocaberti
+    from:
+      - save
+    cite: save of 23 April 1470
+  - id: 1469-09-15-betrothal-of-shams
+    'on': '1469-09-15'
+    kind: marriage
+    what: >-
+      Shams, twelve, daughter of the heir Ismāʿīl, is betrothed to Süleyman, son of Muṣṭafā and heir of the
+      Ottoman house. The wedding waits on her coming of age
+    who:
+      - shams-bint-ismail-ibn-yusuf
+      - ismail-ibn-yusuf-ibn-ismail
+      - yusuf-ibn-ismail-ibn-muhammad
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 23 April 1470
+    detail:
+      kind: betrothal
+      with: TUR
+      Süleyman: born 17 August 1448; heir of the Ottomans and of Vidin
+  - id: 1469-11-01-the-sea-of-grass
+    'on': '1469-11-01'
+    kind: realm
+    minor: true
+    what: >-
+      The guide who promised only grass reads the plains as a pilot reads water, and every night's reckoning
+      in the ashes proves true by day. ʿAbd al-Jalīl trusts the man who has not lied to him, and learns to
+      steer by the land
+    who:
+      - abd-al-jalil-al-qubbasi
+    threads:
+      - voyages
+    from:
+      - seen
+      - save
+    cite: Trent's screens of 1 November 1469; save of 23 April 1470
+    detail:
+      ʿAbd al-Jalīl gains the trait navigator
+  - id: 1469-11-03-a-claim-on-naples
+    'on': '1469-11-03'
+    kind: world
+    minor: true
+    what: The crown's lawyers begin to build a case for holy war against Naples
+    threads:
+      - europe
+    from:
+      - save
+    cite: save of 23 April 1470
+    detail:
+      the claim: a casus belli of holy war on Naples, being fabricated from 3 November 1469, about a quarter done by April 1470
+  - id: 1469-11-10-death-of-abd-al-jalil
+    'on': '1469-11-10'
+    kind: death
+    what: >-
+      ʿAbd al-Jalīl al-Qubbāṣī, who first crossed the Sea of Darkness and found the spring of Bimini, dies on
+      the plains at Chawasha, of a burst ulcer, at fifty-three. The company does not wait for word from home:
+      Najīb ʿAlawī takes command and the search goes on
+    who:
+      - abd-al-jalil-al-qubbasi
+      - najib-alawi
+    threads:
+      - voyages
+    from:
+      - save
+      - seen
+    cite: save of 23 April 1470; Trent's screens of 10 November 1469
+  - id: 1469-12-04-the-hunchbacked-cattle
+    'on': '1469-12-04'
+    kind: realm
+    minor: true
+    what: >-
+      A hill on the horizon moves: shaggy hunchbacked cattle in numbers no man has words for. Najīb halts the
+      column and hunts until the racks are full
+    who:
+      - najib-alawi
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screen of 4 December 1469
+  - id: 1469-12-20-the-granaries-run-low
+    'on': '1469-12-20'
+    kind: realm
+    what: >-
+      The great stores the crown laid up after the Pestilence and the wars with the Christians are nearly gone:
+      the market of Ishbīliya has half a year of food left, in the depth of winter. The ṭāʾifa of Arbūna opens
+      its granaries to the crown, and in March the Tunisians follow
+    where:
+      - ishbiliyya
+    threads:
+      - estates
+    from:
+      - told
+      - save
+    cite: Trent's account, December 1469 (the day is approximate); save of 23 April 1470
+    detail:
+      food access: from Arbūna, 8 December 1469; with Tunis, 7 March 1470
+      the market of Ishbīliya in April 1470: about 5,700 food in store of 73,000, and falling by some 850 a month
+      Trent: the food-producing lands can be seen growing
+  - id: 1470-02-19-a-shining-city
+    'on': '1470-02-19'
+    kind: realm
+    minor: true
+    what: >-
+      Over wine and trade goods the guides talk: a city beyond the next sierra, two weeks on, with walls the
+      colour of gold. One man swears he saw the sun rise on them, another that his uncle traded there and came
+      home rich; a third says they will say anything for brandy. Najīb buys brandy for the best stories
+    who:
+      - najib-alawi
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screen of 19 February 1470
+    detail:
+      the cost: 128 gold
+  - id: 1470-04-23-food-for-the-islands
+    'on': '1470-04-23'
+    kind: realm
+    what: >-
+      The crown begins to build food in the market of Kūba: new maize fields at Cubanacán and at Lora, timber
+      at Ornofay, a mason at Sagua and a tar kiln at al-Jalīliyya, while the viceroy raises a granary and a
+      library at Guantánamo. The islands' harvest has more than doubled since the summer before
+    where:
+      - viceroyalty-of-kuba
+      - habana
+    threads:
+      - voyages
+      - towns
+    from:
+      - save
+      - told
+    cite: save of 23 April 1470; Trent's account
+    detail:
+      the market of Kūba: food produced 51 a month in July 1469, 121 in April 1470, against 144 eaten; 748 in store of 3,600
+      the realm: treasury 30, down from 459; income 936 a month, down 207; 37 building levels added, among them bridges +12, tools guilds +7 and cloth guilds +6
+      new towns: Bayamo and Jiguaní on Cuba, Exuma in the Bahamas, Cayguani and Guahaba on Hispaniola, Gorachouqua at the Cape
+tellings:
+  - id: 0874-03-08-of-a-betrothal-and-a-feast
+    'on': '1469-09-15'
+    title: Of a Betrothal and a Feast
+    book: book-of-the-golden-century
+    verse: '4:1'
+    who:
+      - shams-bint-ismail-ibn-yusuf
+      - ismail-ibn-yusuf-ibn-ismail
+      - yusuf-ibn-ismail-ibn-muhammad
+      - ignasi-de-rocaberti
+    covers:
+      - 1469-09-11-death-of-rocaberti
+      - 1469-09-15-betrothal-of-shams
+    text: |
+      The alliance with the Ottomans had lapsed in the year of the Peace of Arbūna, when the sultan's men took the mastery of arms from al-Andalus and saw no more need to treat with it as a master. The courts had stayed friendly. In Rabīʿ al-Awwal 874 the Emperor bound them closer in the oldest way there is. [Shams](person:shams-bint-ismail-ibn-yusuf), the daughter of the heir [Ismāʿīl](person:ismail-ibn-yusuf-ibn-ismail) and his wife Maryam, was promised to Süleyman, son of Muṣṭafā, heir of the Ottoman house and of Vidin, which the Hungarians had yielded at the peace. She was twelve and named for a great-aunt who had sat in the dīwān; he was twenty-one, with three wives already in his household. The contract was sealed in Ishbīliya and carried to the Bosporus. The wedding would wait until the girl was grown, and the envoys of both courts agreed that a marriage that waits is still a treaty.
+
+      Four days before the betrothal, at a feast in Barshilūna, [N'Ignasi de Rocabertí](person:ignasi-de-rocaberti) choked at table and died before the physicians could reach him. He was fifty-six. He had been a clerk and an envoy of the first rank and only a middling captain, and in the war with the Angevins the crown had given him the levies anyway: sixty thousand men, of whom sixteen thousand were left after the two battles of Iruña. He lost those two and won the next ten, and no fortress he sat down before held out against him. The Catalans buried him in the house of his fathers, and the court sent its condolences in Catalan.
+
+      *O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women. And fear God, through whom you ask one another, and the wombs. Indeed God is ever, over you, an Observer.*
+    behind: |
+      **What the save shows.** The save of 23 April 1470: a betrothal between al-Andalus and the Ottomans from 15 September 1469, between Shams (game name Sun; born 6 June 1457, daughter of the heir Ismāʿīl and of Maryam, born 1438) and Süleyman (game name Salomon; born 17 August 1448, son of Muṣṭafā, heir of the Ottomans and of Vidin, three spouses). N'Ignasi de Rocabertí (born 2 September 1413) dead on 11 September 1469, of a choking accident.
+
+      **From Trent's account.** The Ottoman alliance lapsed when the Ottomans took the military hegemony; the courts remained friendly (April 1466).
+
+      **Invented colour.**
+      - The contract sealed in Ishbīliya and carried to the Bosporus; the envoys' saying about a marriage that waits.
+      - That the betrothal mended the lapsed alliance (only the betrothal is on record).
+      - The feast, its place in Barshilūna, the physicians, the burial in the house of his fathers and the condolences in Catalan (the save gives only the cause and the day).
+  - id: 0874-08-17-of-the-plains
+    'on': '1470-02-19'
+    title: Of the Plains
+    book: book-of-the-encircling-sea
+    verse: '31:34'
+    who:
+      - abd-al-jalil-al-qubbasi
+      - najib-alawi
+    covers:
+      - 1469-09-07-the-thirty-lances
+      - 1469-11-01-the-sea-of-grass
+      - 1469-11-10-death-of-abd-al-jalil
+      - 1469-12-04-the-hunchbacked-cattle
+      - 1470-02-19-a-shining-city
+    text: |
+      From the anchorage to Quivira, the scouts said, the country could feed thirty riders and their horses, and no more. In the last days of Ṣafar 874 [ʿAbd al-Jalīl](person:abd-al-jalil-al-qubbasi) spread the muster rolls on a sea-chest and heard every man's opinion on which side of the list his own name belonged. Then he put every name on the same side. They would take the full train and the herds, he said; al-Andalus would arrive in Quivira as a power, or it would not arrive.
+
+      They went north and west into the grass. The guide he had chosen, the younger of the two, the one who had promised only grass and rivers and the humped cattle, kept his word: there was nothing else. But he read the plains as a pilot reads water, which rivers bend north, where the herds cross, which stars stand over which country, and every night he scratched the column's place in the ashes for the chronicler, and every day the scratches proved right. There was no gold in his country, he said, but there were worse things for a country to lack. ʿAbd al-Jalīl, who had steered by stars across the Sea of Darkness, learned from him to steer across the land.
+
+      It was the last thing he learned. On 5 Jumādā al-Ūlā 874, at Chawasha, an ulcer he had carried since the islands burst, and he died in the night, at fifty-three. The last boat for the coast carried the dispatch home. The company did not wait for instructions from a court three months away; the survivors settled it among themselves, and gave the column to [Najīb ʿAlawī](person:najib-alawi), a soldier of thirty-two who had little to say and did not need to. The work, they said, was bigger than any one man.
+
+      Three weeks later a brown fog rose on the horizon, and under it a hill that moved. The herd parted around the column like a river round a rock, and the quartermaster rode through it counting nothing, a man who had walked into a storehouse the size of a province. Najīb halted the march and hunted until the racks were full. In Shaʿbān, among a people who poured wine for strangers, the guides began to talk. Yes, they had heard of the country the Andalusīs were asking after; there was a city beyond the next sierra, two weeks on. One man had seen the sun rise on its walls, and the walls were the colour of gold. Another's uncle had traded there a season and come home rich. A third said it was a tale for children, and the first two would swear to anything for a cup of brandy. The column's Castilians carried brandy for trading, as Castilians do. Najīb bought it for the men with the best stories, and the chronicler wrote them down.
+
+      *Indeed, God alone has knowledge of the Hour and sends down the rain and knows what is in the wombs. And no soul perceives what it will earn tomorrow, and no soul perceives in what land it will die. Indeed, God is Knowing and Acquainted.*
+    behind: |
+      **What Trent's screens show.** *The Thirty Lances* (7 September 1469): the country can feed thirty at best; the muster rolls on a sea-chest; Trent chose "The full train and herds. We arrive as a power, or not." *The Sea of Grass* (1 November 1469): the guide who promised only grass, as good as his word; the rivers, the herds, the stars, the ashes; "there is no gold in his country, he says, but there are worse things for a country to lack"; "Trust the man who has not lied to us", the Navigator trait. *Command Passes On* (10 November 1469): the dispatch by the last returning boat; the company settles the command among themselves; Najīb ʿAlawī (32) takes it; "The work is bigger than any one man." *The Hunchbacked Cattle* (4 December 1469): the brown fog, the moving hill, the river round a rock, the quartermaster in a storehouse the size of a province; Trent chose to halt and hunt. *A Shining City in the Distance* (19 February 1470): the wine and trade goods, the city beyond the sierra, the golden walls, the uncle who came back rich, the third man and the brandy; Trent chose "Brandy for the men with the best stories" (128 gold).
+
+      **What the save shows.** ʿAbd al-Jalīl (born 1 April 1416) dead on 10 November 1469 at Chawasha, of a burst ulcer, with the trait navigator; Najīb ʿAlawī (born 27 April 1437, 42/1/73, navigator).
+
+      **Invented colour.**
+      - Every name put on the same side of the list.
+      - ʿAbd al-Jalīl learning from the guide to steer by land (the screen gives him the Navigator trait for trusting the guide).
+      - The ulcer carried since the islands; dying in the night; the court three months away.
+      - Najīb as a soldier with little to say (his diplomacy is 1).
+      - The Castilians carrying brandy for trade (the screen has the expedition give brandy; whose it was is the chronicle's).
+      - An earlier telling made ʿAbd al-Jalīl "nearly sixty" in 1467 and "past sixty" in 1469; the save's birth date makes him fifty-one and fifty-three, and those lines are corrected.
+  - id: 0874-10-21-of-the-bread-of-the-islands
+    'on': '1470-04-23'
+    title: Of the Bread of the Islands
+    book: book-of-the-call
+    verse: '6:141'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    where:
+      - ishbiliyya
+      - viceroyalty-of-kuba
+      - habana
+    covers:
+      - 1469-09-01-moron-to-kuba
+      - 1469-12-20-the-granaries-run-low
+      - 1470-04-23-food-for-the-islands
+    text: |
+      After the Pestilence, and again after the wars with the Christians, the crown had filled granaries across the south against the day the fields came back and the people with them. The fields had come back and so had the people. In the second winter of the dearth the granaries of Ishbīliya were all but empty: the clerks of the market counted half a year's bread in store, and that in Jumādā al-Ākhira, with the spring still far off. The ṭāʾifa of Arbūna opened its stores to the crown, and in Ramaḍān the Tunisians did the same. On the Guadalquivir the new fields could be seen spreading where the old ones had failed, but a field takes a year to pay.
+
+      The treasury spent what it had on the far side of the sea. On 23 Ṣafar 874 the last of the settlers' holdings at Morón were confirmed, and the eight towns of the province, from Ornofay on the north coast to the Sabana shore, passed by the charter's terms to the Viceroyalty of [Kūba](place:viceroyalty-of-kuba). The viceroy now held thirty towns and seventy-two thousand people, half as many again as two summers before, and they could not feed themselves; the island ate what the crown sent it. So the crown sent ploughs. By Shawwāl it was paying for new maize fields at Cubanacán and Lora, cutters for the forests of Ornofay, a mason at Sagua and tar kilns at [al-Jalīliyya](place:habana), while the viceroy raised a granary and a library at Guantánamo. The islands' harvest had more than doubled in a year, and it was still not enough.
+
+      The treasurers in Ishbīliya pointed out that the realm had thirty dinars in its coffers and its income had fallen by a sixth. The Emperor's answer is recorded: the people at home would eat again when the rains came back, and the people across the sea would eat when they had fields of their own, and he would rather pay for fields than for bread.
+
+      *And He it is who causes gardens to grow, both trellised and untrellised, and palm trees and crops of different kinds of food and olives and pomegranates, similar and dissimilar. Eat of each of its fruit when it yields and give its due on the day of its harvest. And be not excessive. Indeed, He does not like those who commit excess.*
+    behind: |
+      **What the save shows.** The save of 23 April 1470: the province of Morón (eight towns) owned by Kūba from 1 September 1469; Kūba at 30 towns and 72,000 people (22 and 50,600 in July 1469); in the market of Kūba, centred on Guantánamo, food produced 121 a month against 144 eaten (51 a month in July 1469), 748 in store; under construction there, paid by the crown: maize fields at Cubanacán, East Cubanacán and Lora, forestry at Ornofay, a mason at Sagua, a tar kiln at Havana; paid by Kūba: a granary and a library at Guantánamo, a settlement at Barajagua. Food access from Arbūna (8 December 1469) and with Tunis (7 March 1470). The market of Ishbīliya: about 5,700 food in store of 73,000. Treasury 30 (459 in July 1469); income 936 a month (1,143).
+
+      **From Trent's account.** Šbilya's market about six months from running out of food in the depth of winter; the crown had built great food stockpiles and granaries to promote regrowth after the wars with the Christians and the Pestilence, and those old stores are nearly gone; the food-producing lands can be seen growing. "Starting to build food in the market" (of Kūba). The subsidy to Kūba.
+
+      **Invented colour.**
+      - The clerks of the market; the Guadalquivir fields; "a field takes a year to pay".
+      - The charter's terms read as the settlers' holdings being confirmed (the save shows the province passing to Kūba on the day its last town was settled).
+      - The treasurers' complaint and the Emperor's recorded answer.
+questions:
+  - The crown has been building a holy-war claim on Naples since November 1469. Is that a plan, and against whom is it meant (Naples alone, or Bohemia's union with it)?
+  - Does the crown mean to move Kūba's capital to al-Jalīliyya, or keep Guantánamo as both seat and market?

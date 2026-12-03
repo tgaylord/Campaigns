@@ -3,11 +3,14 @@ arabic: عبد الجليل القباصي
 house: al-Qubbāṣī
 tier: key
 born: '1416-04-01'
+died: '1469-11-10'
 roles:
   - explorer (from 1445)
   - leader of the voyage into the Western Ocean, the first landfall in the New World (1457–1458)
+  - leader of the search for the fountain of Bimini (1467–1469) and for Quivira (1469)
 traits:
   - curious_adventurer
+  - navigator
 stats:
   adm: 50
   dip: 8
@@ -30,7 +33,10 @@ note: >-
   the empire's explorers on 30 October 1445; in mid-March 1446 he reached a cape where Africa seemed to come
   to an end (Trent's account; autosave of 1 February 1447). His commission as explorer ended on 1 October
   1447; on 5 October he sailed again for the cape, to find a place to leave an outpost (save and Trent's
-  account of 5 October 1447).
+  account of 5 October 1447). He found the spring of Bimini in June 1469 and led the search for Quivira onto
+  the plains, where the guide who promised only grass made a navigator of him. He died there, at Chawasha, of
+  a burst ulcer on 10 November 1469, at fifty-three; Najīb ʿAlawī took command (save of 23 April 1470;
+  Trent's screens).
 drives:
   - from: '1457-10-29'
     text: Faces down a crew that means to turn back, with a promise of three more days and a share of whatever they find.
