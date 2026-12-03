@@ -22,6 +22,7 @@ save:
     promote_religion: Promoting the faith
     assimilate_area: Assimilating the new lands
     send_people_to_colonial_charter: Sending settlers to the colonies
+    send_people_to_the_colonies: Sending people to the viceroyalties
   words:
     judaism: Jewish
   names:
@@ -45,7 +46,7 @@ save:
     AAA31: Roman Flanders
     AAA08: Sarreguemines
     ABA36: Prilep
-    AAA11: Debar
+    AAA11: the Viceroyalty of Unaydilus  # the tag was Debar's until it fell; reused for Hispaniola from 1 November 1471
     ABA22: Pokuttya
     AAA32: North Oltenia
     ABA12: Braničevo
@@ -69,6 +70,8 @@ save:
     POR: Kingdom of Portugal
     GLC: Taifa of Galicia
     AAA52: Cape Verde
+    AAA56: al-Rajāʾ, the Cape colony
+    AAA61: Upper Macedonia
     ATH: Athens
     NEG: Negroponte
 map:

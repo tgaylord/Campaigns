@@ -4,12 +4,14 @@ house: Naṣrid
 born: '1442-10-09'
 father: yusuf-ibn-ismail-ibn-muhammad
 mother: mumina-bint-muslih-al-din
+roles:
+  - general of Jaysh al-Arak in the war for Naples (1471)
 traits:
   - child_shrewd
 stats:
-  adm: 12
-  dip: 10
-  mil: 8
+  adm: 67
+  dip: 41
+  mil: 59
 note: >-
   First son of Prince Yūsuf, the admiral, by Muʾmina bint Muṣliḥ al-Dīn; born at Gharnāṭa on 9 October 1442,
   third in line after his grandfather the heir and his father. Shrewd as a child. (autosave of 1 February

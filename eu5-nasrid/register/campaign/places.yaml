@@ -936,9 +936,10 @@
   plain: the Cape colony
   arabic: الرجاء
   kind: viceroyalty
+  game: AAA56
   naming:
     status: approved
-    note: Founded 2 May 1471; the game's tag is to be filled in from the next save.
+    note: Founded 1 May 1471 (Trent dates it 2 May); to be renamed in the game.
     how: new
     language: arabic
     gameName: the Cape
@@ -1062,15 +1063,17 @@
   plain: Hispaniola
   arabic: أنيدلس
   kind: viceroyalty
+  game: AAA11
   naming:
     status: approved
-    note: Not yet founded; to be given this name when it is created.
+    inGame: true
     how: new
     language: arabic
     gameName: Hispaniola
     meaning: >-
       The Arabic diminutive of al-Andalus, "little Andalus": the homeland's name on the second island, as the
       Spanish gave Hispaniola its own, "little Spain". A grammarian's name; the court will have to explain it.
+      Founded 1 November 1471 under ʿAbd al-Qādir, with its seat at Baynoa.
     decided: '2026-12-02'
 - id: al-yusufiyya
   name: al-Yūsufiyya

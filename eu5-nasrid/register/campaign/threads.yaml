@@ -131,6 +131,40 @@
     levies, sixty thousand at the start and sixteen thousand by 1465. In the east the Ottomans and Mamlūks
     tore through Hungary (Trent).
   game: 1st Andalusia–Anjou War
+- id: italian-wars
+  kind: story
+  title: The Italian wars
+  state: open
+  from: '1471-11-22'
+  premise: >-
+    After the Emperor's war for Hungary leaves King Róbert's realms broken, Italy becomes the field: al-Andalus
+    goes to war for Naples while the Angevins invade Genoa, both in the winter of 1471 (Trent).
+- id: war-for-naples
+  kind: war
+  title: The War for Naples
+  state: open
+  from: '1471-11-22'
+  premise: >-
+    The first war of al-Andalus on Naples, a holy war on the southernmost of King Róbert's crowns, its claim
+    prepared since November 1469 and ready in August 1471. Declared on 22 November 1471, a day after the alliance
+    with the Ottomans was renewed so that they might fall on Hungary again (Trent). The game calls it the 1st
+    Andalusia–Naples War.
+  sides:
+    attackers:
+      - al-Andalus
+      - the ṭāʾifas (León, Aragon, Galicia, Burgos, Pamplona, Ghashkūniya, Arbūna)
+      - Mamluks and their vassals
+      - Morocco
+      - Tunis
+      - Candarids
+    defenders:
+      - Naples
+      - Croatia
+      - Hungary
+      - Achaea
+      - Naxos
+      - Albania
+      - the Neapolitan and Hungarian vassals in the Balkans
 - id: bohemian-war-for-hungary
   kind: war
   title: The Emperor's War for Hungary

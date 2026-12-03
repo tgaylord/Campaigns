@@ -11,8 +11,7 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 
 | Name | Arabic | Level | Game's name now | Kind | Note |
 |---|---|---|---|---|---|
-| al-Rajāʾ | الرجاء | country | the Cape | viceroyalty | Founded 2 May 1471; the game's tag is to be filled in from the next save. |
-| Unaydilus | أنيدلس | country | Hispaniola | viceroyalty | Not yet founded; to be given this name when it is created. |
+| al-Rajāʾ | الرجاء | country | the Cape | viceroyalty | Founded 1 May 1471 (Trent dates it 2 May); to be renamed in the game. |
 | al-Yūsufiyya | اليوسفية | country | Jamaica | viceroyalty | Not yet founded; to be given this name when it is created. |
 | Illes de Sobrevent | جزائر الريح | country | the Antilles | viceroyalty | Not yet founded; to be given this name when it is created. |
 
@@ -32,7 +31,7 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 |---|---|---|---|---|---|---|---|
 | al-Rajāʾ | الرجاء | arabic | the Cape | viceroyalty | a new name | "Hope", from Raʾs al-Rajāʾ al-Ṣāliḥ, the Arabic name of the Cape of Good Hope: the colony at the Cape, founded on 2 May 1471 around the town of al-Rajāʾ and spreading along the coast, the realm's waystation on the road to India. The name al-Burhāniyya is kept for a later town on this coast, for Burhān al-Dīn al-ʿĀbidīn, who was sent in 1456 to find a faster road to the Cape (Trent). | 2026-12-02 |
 | Kūba | كوبة | arabic | Cuba | viceroyalty | kept from the realm's own usage | Kūba and Ilhas Baixas, the first and largest of the four viceroyalties, established 5 October 1468. It keeps the island's approved name. | 2026-12-02 |
-| Unaydilus | أنيدلس | arabic | Hispaniola | viceroyalty | a new name | The Arabic diminutive of al-Andalus, "little Andalus": the homeland's name on the second island, as the Spanish gave Hispaniola its own, "little Spain". A grammarian's name; the court will have to explain it. | 2026-12-02 |
+| Unaydilus | أنيدلس | arabic | Hispaniola | viceroyalty | a new name | The Arabic diminutive of al-Andalus, "little Andalus": the homeland's name on the second island, as the Spanish gave Hispaniola its own, "little Spain". A grammarian's name; the court will have to explain it. Founded 1 November 1471 under ʿAbd al-Qādir, with its seat at Baynoa. | 2026-12-02 |
 | al-Yūsufiyya | اليوسفية | arabic | Jamaica | viceroyalty | named for a person (Yūsuf ibn Ismāʿīl ibn Muḥammad) | Named for the reigning Emperor Yūsuf II, the admiral-emperor: his island in the middle of the sea he rules. | 2026-12-02 |
 | Illes de Sobrevent | جزائر الريح | catalan | the Antilles | viceroyalty | a new name | Catalan for "the Windward Isles", a captain's name for the chain of islands facing the trade winds, which the court let stand; its clerks write it Jazāʾir al-Rīḥ. It balances the Portuguese of Ilhas Baixas. | 2026-12-02 |
 

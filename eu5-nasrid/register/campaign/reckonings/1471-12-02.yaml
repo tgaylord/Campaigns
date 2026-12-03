@@ -1,0 +1,320 @@
+date: '1471-12-02'
+title: The War for Naples
+summary: >-
+  From the saves of 8 November and 2 December 1471, Trent's screens and his account. In February 1471 the
+  granaries of Ishbīliya ran dry and the crown began to buy the city's bread at fifty-six dinars a month,
+  sowing wheat and planning canals against the next year. Across the sea the viceroyalties fed themselves: Kūba
+  took the province of Bayamo, the Cape colony of al-Rajāʾ was founded in May and Unaydilus on Hispaniola in
+  November, while Najīb ʿAlawī feasted his way toward Quivira. Saʿd ibn Aḥmad of Liyūn fell on the stairs and
+  died. Then, the claim on Naples ready, the Emperor renewed the Ottoman alliance and on 22 November 1471 went
+  to war for the southernmost of King Róbert's crowns, with the Angevins marching on Genoa at the same hour.
+  Five days later the fleet destroyed the Neapolitan galleys off Talamone.
+beats:
+  - id: 1470-05-12-daughters-of-the-house
+    'on': '1470-05-12'
+    kind: birth
+    minor: true
+    what: >-
+      Five daughters are born to the house in a year and a half: Muʾmina and Umm al-Fatḥ to the Emperor's son
+      Abū al-Ḥasan ʿAlī, Umm al-Fatḥ to his son Saʿd, Fāṭima to his son Fārūq, and Fāṭima to Saʿd ibn ʿAlī,
+      king of Banbalūna
+    who:
+      - abu-al-hasan-ali-ibn-yusuf-ibn-ismail
+      - saad-ibn-yusuf-ibn-ismail
+      - faruq-ibn-yusuf-ibn-ismail
+      - saad-ibn-ali-of-banbaluna
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 2 December 1471
+    detail:
+      the births: Muʾmina, 12 May 1470; Umm al-Fatḥ (to Saʿd), 9 June 1470; Fāṭima (to Saʿd ibn ʿAlī), 27 November 1470; Fāṭima (to Fārūq), 13 December 1470; Umm al-Fatḥ (to Abū al-Ḥasan ʿAlī), 15 June 1471
+  - id: 1470-07-30-a-feast-of-welcome
+    'on': '1470-07-30'
+    kind: realm
+    minor: true
+    what: >-
+      A village of the plains turns out to meet Najīb ʿAlawī before his column has pitched camp, with drums,
+      a swept plaza and more food than the men have seen in a month. A welcome this warm is never free, the
+      interpreters murmur; Najīb answers it with open hands and open purses
+    who:
+      - najib-alawi
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screen of 30 July 1470
+    detail:
+      the cost: 131 gold; guides and porters join the column
+  - id: 1470-08-01-bayamo-to-kuba
+    'on': '1470-08-01'
+    kind: land
+    minor: true
+    what: The settlement of Bayamo is complete, and the province passes to the Viceroyalty of Kūba
+    where:
+      - viceroyalty-of-kuba
+    threads:
+      - voyages
+    from:
+      - save
+    cite: save of 2 December 1471
+    detail:
+      the towns: Bayamo, Jiguaní, Lora, Baní, Cayaguayo, Cueiba and others
+      Kūba: 30 towns and 72,000 people in April 1470; 38 towns and 104,000 in November 1471
+  - id: 1470-09-26-more-embargoes
+    'on': '1470-09-26'
+    kind: world
+    minor: true
+    what: Aquitaine and Flanders close their markets to al-Andalus again
+    threads:
+      - europe
+    from:
+      - save
+    cite: save of 2 December 1471
+  - id: 1471-02-03-death-of-saad-of-liyun
+    'on': '1471-02-03'
+    kind: death
+    what: >-
+      Saʿd ibn Aḥmad, ruler of the ṭāʾifa of Liyūn for fifteen years, dies at fifty-nine of a fall on the
+      stairs. His son Muḥammad, the old Emperor Muḥammad's grandson, succeeds him
+    who:
+      - saad-ibn-ahmad-ibn-ismail
+      - muhammad-ibn-saad-ibn-ahmad
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 2 December 1471
+  - id: 1471-02-15-the-granaries-run-dry
+    'on': '1471-02-15'
+    kind: realm
+    what: >-
+      The food runs out in the market of Ishbīliya. The crown buys bread for the city at fifty-six dinars a
+      month, has wheat sown across the south, and draws up plans for new irrigation for when the money can be
+      found
+    where:
+      - ishbiliyya
+    threads:
+      - estates
+      - towns
+    from:
+      - told
+      - save
+    cite: Trent's account (February 1471; the day is approximate); save of 2 December 1471
+    detail:
+      the subsidy: 56 gold a month on food purchases (Trent)
+      the market of Ishbīliya in November 1471: nothing in store, nearly 1,900 food short a month
+      food access: from Arbūna and with Tunis, both ended by November 1471
+  - id: 1471-05-01-the-colony-of-al-raja
+    'on': '1471-05-01'
+    kind: land
+    what: >-
+      The settlement at the Cape is complete, and the colony of al-Rajāʾ is founded under Maḥmūd, an Andalusī
+      born at the Cape's own Paarl, with four towns and some five thousand settlers: the realm's waystation on
+      the road to India, already spreading along the coast
+    where:
+      - colony-of-al-raja
+      - al-raja
+    threads:
+      - voyages
+    from:
+      - save
+      - told
+    cite: save of 2 December 1471; Trent's account (he dates it 2 May)
+  - id: 1471-08-01-the-claim-on-naples-ready
+    'on': '1471-08-01'
+    kind: world
+    minor: true
+    what: The jurists' case for holy war against Naples is complete
+    threads:
+      - war-for-naples
+      - italian-wars
+    from:
+      - save
+    cite: save of 2 December 1471
+  - id: 1471-11-01-the-viceroyalty-of-unaydilus
+    'on': '1471-11-01'
+    kind: land
+    what: >-
+      Western Hispaniola becomes the Viceroyalty of Unaydilus, "little Andalus", under ʿAbd al-Qādir, with its
+      seat at Baynoa: five towns and nearly nineteen thousand people
+    where:
+      - unaydilus
+    threads:
+      - voyages
+    from:
+      - save
+      - told
+    cite: save of 2 December 1471; Trent's account
+  - id: 1471-11-22-the-ottoman-alliance-renewed
+    'on': '1471-11-22'
+    kind: world
+    what: >-
+      The alliance with the Ottomans, lapsed since 1466, is renewed, so that the sultan may fall on Hungary again
+      while al-Andalus falls on Naples
+    threads:
+      - war-for-naples
+      - europe
+    from:
+      - save
+      - told
+    cite: save of 2 December 1471; Trent's account
+  - id: 1471-11-22-war-on-naples
+    'on': '1471-11-22'
+    kind: war
+    what: >-
+      The Emperor Yūsuf II declares holy war on Naples. The ṭāʾifas, the Mamlūks, Morocco and Tunis come in with
+      him; Croatia, Hungary, Albania and the Greek lordships come in for King Róbert. In the same season the
+      Angevins march on Genoa, and all of Italy is at war
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    threads:
+      - war-for-naples
+      - italian-wars
+    from:
+      - save
+      - told
+    cite: save of 2 December 1471; Trent's account
+  - id: 1471-11-22-the-two-armies
+    'on': '1471-11-22'
+    kind: realm
+    what: >-
+      The two professional armies wait in Sicily: Jaysh al-Arak, 9,400 strong, at Balarm under the Emperor's son
+      Abū al-Ḥasan ʿAlī; Jaysh al-Zallāqa, 12,800, at Messina under the Emperor's uncle Yūsuf, the pretender of
+      1462
+    who:
+      - abu-al-hasan-ali-ibn-yusuf-ibn-ismail
+      - yusuf-ibn-muhammad-ibn-ismail
+    threads:
+      - war-for-naples
+      - yusufs-claim
+    from:
+      - seen
+    cite: Trent's screens, November 1471
+    detail:
+      the armies: Jaysh al-Arak 6 foot and 7 horse, Jaysh al-Zallāqa 9 foot and 8 horse
+  - id: 1471-11-27-battle-of-talamone
+    'on': '1471-11-27'
+    kind: battle
+    what: >-
+      Off Talamone on the Tuscan coast, forty-four Andalusī ships catch the Neapolitan galleys, nineteen strong,
+      and sink or take eighteen of them for the loss of one
+    who:
+      - yusuf-ibn-ahmad-ibn-muhammad
+    threads:
+      - war-for-naples
+    from:
+      - seen
+      - save
+    cite: Trent's screen; save of 2 December 1471
+    detail:
+      battle score: +8.05
+tellings:
+  - id: 0875-08-24-of-the-empty-granaries
+    'on': '1471-02-15'
+    title: Of the Empty Granaries
+    book: book-of-the-call
+    verse: '16:112'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+      - saad-ibn-ahmad-ibn-ismail
+      - muhammad-ibn-saad-ibn-ahmad
+    where:
+      - ishbiliyya
+    covers:
+      - 1470-09-26-more-embargoes
+      - 1471-02-03-death-of-saad-of-liyun
+      - 1471-02-15-the-granaries-run-dry
+    text: |
+      The third winter of the dearth emptied the last granary of Ishbīliya in Shaʿbān 875. For two years the clerks of the market had counted the stores down, half a year, then four months, then weeks, and in the end there was nothing left to count. The Arbūnans and the Tunisians, who had opened their own stores to the crown, had none left to open. The Franks of Aquitaine and Flanders, who might have sold grain for silver, had closed their markets again the autumn before.
+
+      So the crown bought bread. Fifty-six dinars went out of the treasury every month to feed the city that had once fed half the peninsula, and the preachers in the great mosque said what preachers say in such years, that a city secure in its provision forgets whose provision it is. The Emperor's answer was the plough. Wheat went into the ground wherever the old fields had failed, and his engineers drew canals off the Guadalquivir on paper, to be dug when the treasury had something in it to dig with.
+
+      Twelve days before the granaries gave out, [Saʿd ibn Aḥmad](person:saad-ibn-ahmad-ibn-ismail), who had ruled the ṭāʾifa of Liyūn for fifteen years, missed his footing on the stairs of his own palace and died of the fall, at fifty-nine. He had married two of the old Emperor Muḥammad's daughters, and his son [Muḥammad](person:muhammad-ibn-saad-ibn-ahmad), that Emperor's grandson and namesake, took his seat without a murmur from the north. In Liyūn, at least, the harvest had been good.
+
+      *And God presents an example: a city which was safe and secure, its provision coming to it in abundance from every location, but it denied the favours of God. So God made it taste the envelopment of hunger and fear for what they had been doing.*
+    behind: |
+      **What the saves show.** Saʿd ibn Aḥmad ibn Ismāʿīl (born 4 June 1411), ruler of León, dead on 3 February 1471, cause "fell down stairs"; Muḥammad ibn Saʿd (born 24 April 1433) ruling León by November 1471. The market of Ishbīliya at 0 food in store in November 1471, about 1,900 short a month. Food access from Arbūna and with Tunis both ended. Embargoes from Aquitaine and Flanders from 26 September 1470.
+
+      **From Trent's account.** In February 1471 food runs out in the Šbilya market; the crown subsidises food purchases at 56 gold a month. Multiple wheat RGOs are being built, and new irrigation projects are being considered once funds can be raised.
+
+      **Invented colour.**
+      - The clerks counting down; the Franks who might have sold grain.
+      - The preachers' sermon (the verse's reading, not on record).
+      - The canals off the Guadalquivir (the irrigation projects are Trent's; where they would run is the chronicle's).
+      - The stairs of his own palace; the good harvest in Liyūn.
+  - id: 0876-05-17-of-the-new-viceroyalties
+    'on': '1471-11-01'
+    title: Of the New Viceroyalties
+    book: book-of-the-encircling-sea
+    verse: '7:10'
+    who:
+      - najib-alawi
+      - mumina-bint-ismail
+    where:
+      - viceroyalty-of-kuba
+      - colony-of-al-raja
+      - al-raja
+      - unaydilus
+    covers:
+      - 1470-07-30-a-feast-of-welcome
+      - 1470-08-01-bayamo-to-kuba
+      - 1471-05-01-the-colony-of-al-raja
+      - 1471-11-01-the-viceroyalty-of-unaydilus
+    text: |
+      While Ishbīliya went hungry, the islands ate. The maize and timber the crown had paid for in Kūba came in, and by the end of 876 the viceroyalty's market was harvesting four times what its people ate. In Ṣafar 875 the province of Bayamo was settled and passed to the viceroy, and Kūba counted thirty-eight towns and a hundred thousand souls. [Mumina bint Ismāʿīl](person:mumina-bint-ismail) of the dīwān, who had taken to designing the settlers' towns herself, was sending shiploads of families across the Sea of Darkness each season, and the ships did not come back empty.
+
+      At the bottom of Africa the settlers of [al-Rajāʾ](place:al-raja) finished their work in Dhū al-Qaʿda 875, and the Cape became a colony of its own under Maḥmūd, a man born on that coast to the first settlers, with four towns and five thousand people. The captains of the India road had a harbour of their own at last, and the colony was already reaching east and north along the shore. Six months later the western half of Hispaniola became the Viceroyalty of [Unaydilus](place:unaydilus), "little Andalus", under ʿAbd al-Qādir, at Baynoa. The court's grammarians spent a week explaining the name, and the settlers took it at once.
+
+      On the plains far to the north, Najīb ʿAlawī's column had found a village that turned out with drums and a swept plaza and more food than the men had seen in a month. The interpreters warned him that a welcome so warm is never free, and that what is pressed on a guest in one breath is counted against him in the next. Najīb answered it with open hands and an open purse, and the headman gave him guides and porters for the road to Quivira.
+
+      *And We have certainly established you upon the earth and made for you therein ways of livelihood. Little are you grateful.*
+    behind: |
+      **What the saves show.** Bayamo province passed to Kūba on 1 August 1470; Kūba 38 towns and 104,000 people in November 1471; in Kūba's market, food produced 837 against 198 eaten. The Cape colony (AAA56) from 1 May 1471, ruled by Maḥmūd (born 30 November 1442, Andalusī, born at Paarl), 4 towns, 5,200 people, seat Goringhaikona. Unaydilus (AAA11) from 1 November 1471, ruled by ʿAbd al-Qādir (born 1439), seat Baynoa, 5 towns, 18,600 people. Mumina bint Ismāʿīl in the dīwān sending people to the viceroyalties from 17 May 1471, with the trait architect.
+
+      **From Trent's screens and account.** *A Feast of Welcome* (30 July 1470): the drums, the plaza, the food, the headman's grave courtesy, the interpreters' warning; Trent chose "Answer their welcome with open hands and open purses" (131 gold; guides and porters). The Cape colony formed 2 May 1471 and expanding along the coast, a significant outpost on the way to India; named al-Rajāʾ. The Hispaniola colony formed into a new viceroyalty, named Unaydilus.
+
+      **Invented colour.**
+      - "Four times what its people ate" (from the market's figures for one month).
+      - Mumina designing the settlers' towns (she gained the architect trait; the link is the chronicle's).
+      - The ships not coming back empty.
+      - The grammarians' week.
+  - id: 0876-06-13-of-the-galleys-off-talamone
+    'on': '1471-11-27'
+    title: Of the Galleys off Talamone
+    book: book-of-the-franks
+    verse: '42:33'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+      - yusuf-ibn-ahmad-ibn-muhammad
+      - abu-al-hasan-ali-ibn-yusuf-ibn-ismail
+      - yusuf-ibn-muhammad-ibn-ismail
+    covers:
+      - 1471-08-01-the-claim-on-naples-ready
+      - 1471-11-22-the-ottoman-alliance-renewed
+      - 1471-11-22-war-on-naples
+      - 1471-11-22-the-two-armies
+      - 1471-11-27-battle-of-talamone
+    text: |
+      The jurists finished their case against Naples in Ṣafar 876, and the Emperor let it lie on his table through the summer. He wanted one more thing first. The Ottomans had let the alliance lapse in the year of the Peace of Arbūna, when they took the mastery of arms and saw no more need of a western friend; now the sultan's heir was betrothed to the Emperor's granddaughter, and Hungary, broken by the Emperor of the Germans, lay open again. On 7 Jumādā al-Ākhira the alliance was renewed. On the eighth the Emperor declared holy war on Naples, and the Turks were free to march on Buda while he sailed on Naples.
+
+      Nobody in Italy was watching the south. The Angevins, who had lost their war with al-Andalus and kept their grudge, had chosen the same season to fall on Genoa, and the peninsula went to war from the Alps to Calabria in a single month. The ṭāʾifas, the Mamlūks, Morocco and Tunis came in for the Emperor; Croatia and the wreck of Hungary, Albania and the Greek lordships of Achaea and Naxos came in for King Róbert.
+
+      The armies were already in Sicily. At Balarm the Emperor's son [Abū al-Ḥasan ʿAlī](person:abu-al-hasan-ali-ibn-yusuf-ibn-ismail), twenty-nine, held Jaysh al-Arak, nine thousand four hundred men. At Messina, looking across the strait at Calabria, stood Jaysh al-Zallāqa, twelve thousand eight hundred, and at its head the Emperor's uncle [Yūsuf](person:yusuf-ibn-muhammad-ibn-ismail), fifty-five, who had once claimed the Emperor's throne. The court said the Emperor had given his rival the largest army in the realm and the longest road from the capital, and that both were the point.
+
+      The fleet went first. Five days into the war the admiral [Yūsuf ibn Aḥmad](person:yusuf-ibn-ahmad-ibn-muhammad), the Emperor's cousin, caught the Neapolitan galleys off Talamone on the Tuscan shore, nineteen of them against his forty-four, on a sea too calm for sails, where only oars could move. When it was over, eighteen of Róbert's galleys were sunk or taken, and the Andalusīs had lost one.
+
+      *If He willed, He could still the wind, and they would remain motionless on its surface. Indeed in that are signs for everyone patient and grateful.*
+    behind: |
+      **What the saves show.** The holy-war claim on Naples, fabricated from 3 November 1469, complete on 1 August 1471. Alliance with the Ottomans from 22 November 1471. War declared on Naples on 22 November 1471 (cb_deus_vult), with the ṭāʾifas, the Mamlūks and their vassals, Morocco, Tunis and the Candarids against Naples, Croatia, Hungary, Achaea, Naxos, Albania, Upper Macedonia and others. One battle by 2 December 1471, on 27 November. Yūsuf ibn Aḥmad gained the trait accomplished sailor.
+
+      **From Trent's screens and account.** War declared on 22 November, "but not before a renewed Ottoman alliance to allow them to sack Hungary again". The Angevins invading Genoa at the same time al-Andalus invades Naples: a greater Italian war. The two armies: Jaysh al-Arak (9,397) at Balarm under Abū al-Ḥasan ʿAlī (29, the ruler's son); Jaysh al-Zallāqa (12,800) at Messina under Yūsuf (55, the ruler's uncle). The Battle of the Gulf of Talamone, 27 November 1471: 44 ships to 19, Naples lost 18 and al-Andalus 1, battle score +8.05; "the first destroying the Neapolitan galleys".
+
+      **Invented colour.**
+      - The Emperor letting the case lie through the summer, and the betrothal and Hungary's weakness as his reasons.
+      - Declaring war the day after the alliance (the save dates both to 22 November; the chronicle spreads them over two days).
+      - The court's saying about the pretender's army and road.
+      - The admiral at Talamone (the save gives him the accomplished-sailor trait; that he commanded there is inferred), and the calm sea for the oars.
+questions:
+  - The Cape colony (al-Rajāʾ) has its tag now. Has it been renamed in the game yet?
