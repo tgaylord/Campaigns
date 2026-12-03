@@ -11,6 +11,7 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 
 | Name | Arabic | Level | Game's name now | Kind | Note |
 |---|---|---|---|---|---|
+| al-Rajāʾ | الرجاء | country | the Cape | viceroyalty | Founded 2 May 1471; the game's tag is to be filled in from the next save. |
 | Unaydilus | أنيدلس | country | Hispaniola | viceroyalty | Not yet founded; to be given this name when it is created. |
 | al-Yūsufiyya | اليوسفية | country | Jamaica | viceroyalty | Not yet founded; to be given this name when it is created. |
 | Illes de Sobrevent | جزائر الريح | country | the Antilles | viceroyalty | Not yet founded; to be given this name when it is created. |
@@ -23,12 +24,13 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 |---|---|---|---|---|---|---|---|
 | al-Jalīliyya | الجليلية | arabic | Habana | location | named for a person (ʿAbd al-Jalīl al-Qubbāṣī) | For ʿAbd al-Jalīl al-Qubbāṣī, the first of the realm to cross the Sea of Darkness (1457–1458): the great harbour of Kūba, to be the viceroyalty's seat, named for the man whose voyage made it. Named while he was away in the Florida swamps after the fountain of youth. | 2026-12-02 |
 | Jazīrat Tilla | جزيرة تلّة | arabic | St Helena | location | named for a person (Tella) | "Tella's Island", for the Emperor Yūsuf II's mother, Tella of Fās, mirroring the island's Christian name, which honours Helena, mother of an emperor. A stepping-stone for ships bound for the Cape. | 2026-12-02 |
-| al-Rajāʾ | الرجاء | arabic | Goringhaiqua | location | a new name | "Hope", from Raʾs al-Rajāʾ al-Ṣāliḥ, the Arabic name of the Cape of Good Hope: the first town of the Cape colony, the realm's waystation on the road to India. Mirrors the Christian name of the cape, as Jazīrat Tilla mirrors St Helena. The colony's own name is to be decided later. | 2026-12-02 |
+| al-Rajāʾ | الرجاء | arabic | Goringhaiqua | location | a new name | "Hope", from Raʾs al-Rajāʾ al-Ṣāliḥ, the Arabic name of the Cape of Good Hope: the first town of the Cape colony, the realm's waystation on the road to India. Mirrors the Christian name of the cape, as Jazīrat Tilla mirrors St Helena. The colony founded around it in May 1471 takes the same name. | 2026-12-02 |
 
 ### Countries (renamed in the game)
 
 | Name | Arabic | Language | Game's name | Kind | How | Meaning and reason | Decided |
 |---|---|---|---|---|---|---|---|
+| al-Rajāʾ | الرجاء | arabic | the Cape | viceroyalty | a new name | "Hope", from Raʾs al-Rajāʾ al-Ṣāliḥ, the Arabic name of the Cape of Good Hope: the colony at the Cape, founded on 2 May 1471 around the town of al-Rajāʾ and spreading along the coast, the realm's waystation on the road to India. The name al-Burhāniyya is kept for a later town on this coast, for Burhān al-Dīn al-ʿĀbidīn, who was sent in 1456 to find a faster road to the Cape (Trent). | 2026-12-02 |
 | Kūba | كوبة | arabic | Cuba | viceroyalty | kept from the realm's own usage | Kūba and Ilhas Baixas, the first and largest of the four viceroyalties, established 5 October 1468. It keeps the island's approved name. | 2026-12-02 |
 | Unaydilus | أنيدلس | arabic | Hispaniola | viceroyalty | a new name | The Arabic diminutive of al-Andalus, "little Andalus": the homeland's name on the second island, as the Spanish gave Hispaniola its own, "little Spain". A grammarian's name; the court will have to explain it. | 2026-12-02 |
 | al-Yūsufiyya | اليوسفية | arabic | Jamaica | viceroyalty | named for a person (Yūsuf ibn Ismāʿīl ibn Muḥammad) | Named for the reigning Emperor Yūsuf II, the admiral-emperor: his island in the middle of the sea he rules. | 2026-12-02 |
@@ -65,6 +67,7 @@ Every person a name honours, and each place named for them.
 
 | Name | Kind | Also the name of | Why |
 |---|---|---|---|
+| al-Rajāʾ | viceroyalty | the first town at the Cape (Goringhaiqua) | The colony takes the name of its first town and seat, as Kūba keeps its island's and Arbūna its city's. |
 | Arbūna | taifa | Narbonne | The ṭāʾifa takes the name of its capital city, as the old ṭāʾifas of Banbalūna and Qūnka did. |
 | Kūba | viceroyalty | Cuba | The viceroyalty keeps the name of its island, the first and largest it governs. |
 

@@ -929,7 +929,25 @@
     meaning: >-
       "Hope", from Raʾs al-Rajāʾ al-Ṣāliḥ, the Arabic name of the Cape of Good Hope: the first town of the Cape
       colony, the realm's waystation on the road to India. Mirrors the Christian name of the cape, as Jazīrat
-      Tilla mirrors St Helena. The colony's own name is to be decided later.
+      Tilla mirrors St Helena. The colony founded around it in May 1471 takes the same name.
+    decided: '2026-12-02'
+- id: colony-of-al-raja
+  name: al-Rajāʾ
+  plain: the Cape colony
+  arabic: الرجاء
+  kind: viceroyalty
+  naming:
+    status: approved
+    note: Founded 2 May 1471; the game's tag is to be filled in from the next save.
+    how: new
+    language: arabic
+    gameName: the Cape
+    repeat: The colony takes the name of its first town and seat, as Kūba keeps its island's and Arbūna its city's.
+    meaning: >-
+      "Hope", from Raʾs al-Rajāʾ al-Ṣāliḥ, the Arabic name of the Cape of Good Hope: the colony at the Cape,
+      founded on 2 May 1471 around the town of al-Rajāʾ and spreading along the coast, the realm's waystation on
+      the road to India. The name al-Burhāniyya is kept for a later town on this coast, for Burhān al-Dīn
+      al-ʿĀbidīn, who was sent in 1456 to find a faster road to the Cape (Trent).
     decided: '2026-12-02'
 - id: bahamas
   name: Ilhas Baixas
