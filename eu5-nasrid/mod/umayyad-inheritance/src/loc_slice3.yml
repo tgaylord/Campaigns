@@ -5,7 +5,7 @@
  umy_pretender_risk_high_tt: "Princes far from Fās are princes no one is watching."
  umy_marinid_realm_tt: "The south of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] becomes a Marīnid vassal realm within the union, its ruler bound to the crown."
  umy_tunis_next_tt: "Tūnis is next."
- umy_union_lost_tt: "The scheme begins again: the bayʿa was sworn once, and the case for one crown stands at #Y 50#!."
+ umy_union_lost_tt: "The scheme begins again; the bayʿa was sworn once, and the case for one crown stands at #Y 50#!."
  umy_bride_stays_tt: "Fās hears that its daughter chose her husband's house."
  umy_offer_the_treaty_tt: "The #Y Union of the Two Shores#! can now be demanded in the peace."
 
