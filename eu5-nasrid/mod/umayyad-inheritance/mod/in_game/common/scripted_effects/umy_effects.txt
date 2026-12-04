@@ -412,7 +412,9 @@ umy_change_pretender_risk = {
 }
 
 # Finds a province of the target, away from its capital, for a Marīnid vassal realm:
-# Marrakesh if the target holds it, otherwise the target's most populous province without the capital.
+# Marrakesh if the target holds it and it is not the capital; otherwise the target's most populous province
+# with neither the capital nor Fās (the Marīnids' own city stays with the crown). Morocco's capital is Marrakesh
+# in the 1473 save, so the second branch is the one that runs.
 # Saved as scope:umy_appanage_province.
 umy_find_appanage_province = {
 	if = {
@@ -433,6 +435,7 @@ umy_find_appanage_province = {
 					is_capital = no
 					province = {
 						NOT = { any_location_in_province = { is_capital = yes } }
+						NOT = { any_location_in_province = { this = location:fez } }
 					}
 				}
 				order_by = population

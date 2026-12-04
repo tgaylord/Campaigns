@@ -62,7 +62,7 @@ When the sultan refuses the bayʿa (`umy.101`), the option tooltip now shows the
 |---|---|---|
 | *The Bride's Choice* (`umy_post.21`) | two weeks after the war for Fās begins, if a Marīnid bride is at our court | |
 | *The Partisan Rises* (`umy_post.22`) | a month after the war begins, if we bought the seventh son | |
-| *The Gates of Fās* (`umy_post.23`) | we occupy the enemy capital during the war | |
+| *The Keys of the City* (`umy_post.23`) | we occupy the enemy capital (Marrakesh in 1473) during the war | |
 | *The Princes of Fās* (`umy_post.2`) | 1–3 months after the union forms | Check that option c or d carves a vassal of Morocco from Marrakesh's province (or another without the capital). |
 | *The Second Capital* (`umy_post.3`) | 12 months after the union | |
 | *The Ḥafṣids Watch* (`umy_post.5`) | 24 months after the union | |

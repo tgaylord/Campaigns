@@ -371,7 +371,7 @@
  umy_post.22.desc: "[SCOPE.sCharacter('umy_partisan').GetName] has kept his word. As our armies crossed the Strait he raised his banner behind the sultan's lines, and the tribes of the south are with him."
  umy_post.22.a: "A prince of his word."
 
- umy_post.23.title: "The Gates of Fās"
+ umy_post.23.title: "The Keys of the City"
  umy_post.23.desc: "Our banners fly over the capital of [SCOPE.sCountry('umy_target').GetName]. The notables who would not swear in the hall of the palace have come to the camp instead, to ask what terms the Emperor will give."
  umy_post.23.a: "One crown. Nothing less."
 
