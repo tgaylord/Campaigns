@@ -1,0 +1,52 @@
+﻿# The Umayyad Inheritance: the Union of the Two Shores.
+# Modelled on claim_throne_of_naples and claim_french_throne; the union effect is the one
+# tested by console on 4 December 2026 (umy_form_union_with).
+
+umy_union_of_the_two_shores = {
+	cost = {
+		add = {
+			desc = "DIPLOREASON_BASE"
+			value = 70
+		}
+	}
+
+	base_antagonism = 50
+	antagonism_type = antagonism_assume_union_senority
+
+	potential = {
+		scope:war = {
+			is_no_cb_war = no
+			casus_belli ?= {
+				this = casus_belli:cb_umy_two_shores
+			}
+		}
+		scope:winner ?= {
+			has_variable = umy_target
+			NOT = { in_union_with = scope:loser }
+		}
+		scope:loser ?= {
+			this = scope:winner.var:umy_target
+		}
+	}
+
+	allow = {
+		scope:loser = {
+			capital ?= { controller = scope:winner }
+		}
+		scope:winner = {
+			is_subject = no
+			is_junior_partner = no
+		}
+	}
+
+	effect = {
+		scope:winner = {
+			umy_form_union_with = { target = scope:loser }
+			trigger_event_non_silently = { id = umy.201 days = 1 }
+		}
+	}
+
+	ai_desire = {
+		value = 9999
+	}
+}

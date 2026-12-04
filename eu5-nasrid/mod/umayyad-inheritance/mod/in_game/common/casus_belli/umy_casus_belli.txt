@@ -1,0 +1,14 @@
+﻿# The Umayyad Inheritance: the war for the crown of Fās (W-1).
+# Granted only by script (umy.101 "The Sultan Refuses"), never fabricated, never used by the AI.
+# Modelled on cb_claim_throne_of_naples (Across the Pillars).
+
+cb_umy_two_shores = {
+	create_visible = { always = no }
+	create_enabled = { always = no }
+
+	ai_will_do = {
+		value = 0
+	}
+
+	war_goal_type = umy_take_the_throne
+}

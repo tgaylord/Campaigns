@@ -1,0 +1,6 @@
+c:ADU = {
+    remove_variable = umy_cd_confederations
+    remove_variable = umy_cd_embassy
+    remove_variable = umy_cd_demand
+    remove_variable = umy_map_cooldown
+}

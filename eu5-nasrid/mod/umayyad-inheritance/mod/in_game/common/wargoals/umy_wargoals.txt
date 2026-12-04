@@ -1,0 +1,21 @@
+﻿# The Umayyad Inheritance: a war for the throne, not for land.
+# Like take_capital_claim_throne, but names no character, so no death can empty the war (DESIGN.md §9, A3).
+
+umy_take_the_throne = {
+	type = take_capital
+
+	attacker = {
+		conquer_cost = 2
+		antagonism = 0.05
+		allowed_subjugation = {
+			always = no
+		}
+	}
+
+	defender = {
+		conquer_cost = 0.25
+		subjugate_cost = 0.25
+	}
+
+	ticking_war_score = 0.5
+}

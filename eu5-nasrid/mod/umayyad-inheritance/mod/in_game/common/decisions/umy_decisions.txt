@@ -1,0 +1,194 @@
+﻿# The Umayyad Inheritance: decisions.
+# None of these are meant for the AI.
+
+# D2: the arc starts with a decision Trent takes.
+umy_take_down_the_map = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		OR = {
+			has_or_had_tag = ADU
+			has_or_had_tag = GRA
+		}
+		OR = {
+			NOT = { has_variable = umy_stage }
+			var:umy_stage = 0
+		}
+	}
+
+	allow = {
+		NOT = { has_variable = umy_map_cooldown }
+		government_type = government_type:monarchy
+		is_subject = no
+		situation:golden_century ?= {
+			situation_is_active = yes
+			var:gc_european_dominance >= 50
+		}
+		has_reform = government_reform:crown_of_al_andalus
+		country_exists = c:MOR
+		c:MOR = {
+			government_type = government_type:monarchy
+			is_subject = no
+			NOT = { in_union_with = ROOT }
+		}
+	}
+
+	ai_will_do = { value = 0 }
+
+	illustration_tags = {
+		10 = regular
+		10 = interior
+	}
+
+	option = {
+		name = umy_take_down_the_map.a
+		effect = {
+			umy_begin_arc = { target = c:MOR }
+			trigger_event_non_silently = umy.1
+		}
+	}
+}
+
+# Faith: the jurists of the Qarawiyyīn (P-3).
+umy_seek_fatwa = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		umy_in_pre_union = yes
+		NOT = { has_variable = umy_fatwa_done }
+	}
+
+	allow = {
+		umy_target_valid = yes
+		has_variable = umy_blood_done
+	}
+
+	ai_will_do = { value = 0 }
+
+	option = {
+		name = umy_seek_fatwa.a
+		effect = {
+			trigger_event_non_silently = umy.3
+		}
+	}
+}
+
+# Tribes: court the confederations of the target (D7: one action on the target's tribes estate).
+umy_court_the_confederations = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		umy_in_pre_union = yes
+	}
+
+	allow = {
+		umy_target_valid = yes
+		var:umy_target = { country_has_estate = estate_type:tribes_estate }
+		custom_tooltip = {
+			text = umy_cooldown_two_years_tt
+			NOT = { has_variable = umy_cd_confederations }
+		}
+		gold >= 200
+	}
+
+	ai_will_do = { value = 0 }
+
+	option = {
+		name = umy_court_the_confederations.a
+		effect = {
+			umy_save_scopes = yes
+			change_gold_effect = { scale = -1 }
+			umy_change_legitimacy = { value = 6 tt = p6 }
+			var:umy_target = {
+				add_estate_satisfaction = {
+					type = estate_type:tribes_estate
+					value = estate_satisfaction_mild_penalty
+				}
+				add_country_modifier = {
+					modifier = umy_confederations_courted
+					years = 2
+					mode = add_and_extend
+				}
+			}
+			set_variable = { name = umy_cd_confederations value = yes days = 730 }
+			random_list = {
+				75 = {
+					desc = umy_court_the_confederations.unseen
+				}
+				25 = {
+					desc = umy_court_the_confederations.seen
+					umy_change_resolve = { value = 5 tt = p5 }
+					umy_change_heat = { value = 5 tt = p5 }
+					var:umy_target = {
+						add_opinion = { modifier = umy_opinion_meddled_with_tribes target = ROOT }
+					}
+					hidden_effect = { trigger_event_non_silently = { id = umy.4 days = 15 } }
+				}
+			}
+		}
+	}
+}
+
+# The buffoon hook (P-9).
+umy_embassy_to_fas = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		umy_in_pre_union = yes
+	}
+
+	allow = {
+		umy_target_valid = yes
+		custom_tooltip = {
+			text = umy_cooldown_three_years_tt
+			NOT = { has_variable = umy_cd_embassy }
+		}
+		NOT = { is_at_war_with = var:umy_target }
+	}
+
+	ai_will_do = { value = 0 }
+
+	option = {
+		name = umy_embassy_to_fas.a
+		effect = {
+			set_variable = { name = umy_cd_embassy value = yes days = 1095 }
+			trigger_event_non_silently = umy.9
+		}
+	}
+}
+
+# D4: Trent can force the question at legitimacy 50 (P-23).
+umy_demand_the_baya = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		has_variable = umy_stage
+		var:umy_stage = 1
+	}
+
+	allow = {
+		umy_target_valid = yes
+		var:umy_legitimacy >= 50
+		custom_tooltip = {
+			text = umy_demand_cooldown_tt
+			NOT = { has_variable = umy_cd_demand }
+		}
+		NOT = { is_at_war_with = var:umy_target }
+	}
+
+	ai_will_do = { value = 0 }
+
+	option = {
+		name = umy_demand_the_baya.a
+		effect = {
+			if = {
+				limit = { var:umy_legitimacy < 75 }
+				custom_tooltip = umy_demand_early_tt
+				umy_change_resolve = { value = 10 tt = p10 }
+			}
+			set_variable = { name = umy_stage value = 2 }
+			trigger_event_non_silently = umy.23
+		}
+	}
+}

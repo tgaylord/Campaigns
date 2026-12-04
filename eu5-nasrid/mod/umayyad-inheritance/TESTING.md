@@ -1,0 +1,47 @@
+# Testing the Umayyad Inheritance
+
+How to test each slice in the game. Every test runs on a **copy** of the campaign save. Never test on the save the chronicle is built from.
+
+## Setup (once)
+
+1. In the launcher, make a playset (for example "Pillars + Umayyad") that adds **The Umayyad Inheritance** on top of your usual mods. Keep the campaign's own playset as it is.
+2. Launch with debug mode (`-debug_mode` in the launch options, or type `debug_mode` in the console after loading).
+3. Load the save of 1 August 1473 and immediately save a copy under a new name, for example `umy_test`.
+4. After loading, Claude reads `Documents\Paradox Interactive\Europa Universalis V\logs\error.log`. Anything mentioning `umy` is ours.
+
+## Slice 1: the spine
+
+Each step names the console command that short-cuts it.
+
+| # | Do | Expect |
+|---|---|---|
+| 1 | Open the decisions panel. | **Take Down the Map** is visible and clickable (Golden Century active, European dominance ≥ 50, Crown of al-Andalus, Morocco a free monarchy). |
+| 2 | Take it. | *The Map on the Wall* fires. The text is the buffoon version (Yūsuf). Pick "Take it down". |
+| 3 | Wait 1–3 months, or `event umy.2`. | *The Genealogists of the Ḥamrāʾ*. Each option's tooltip shows the case for one crown going up (+10 / +15 / +25). |
+| 4 | Decisions panel. | **Seek a Fatwā**, **Court the Confederations**, **An Embassy to Fās** appear. **Demand the Bayʿa** stays greyed out until the case reaches 50. |
+| 5 | Take **An Embassy to Fās**. | The buffoon text. Option b names the best diplomat in the family (likely Ismāʿīl). |
+| 6 | Take **Court the Confederations**. | Gold spent; Morocco gets "The Confederations Courted". One time in four, *The Confederations Talk* fires two weeks later. |
+| 7 | `run umy_test_ready.txt` (or `effect set_variable = { name = umy_legitimacy value = 80 }`) | **Demand the Bayʿa** becomes clickable. |
+| 8 | Take it. | *The Bayʿa of Fās* shows the odds in the option tooltip (with 80 against 30: 95% to swear). |
+| 9a | Let them answer (success). | A week later, *The Bayʿa Sworn*; the union forms as in the console test; a month later, *A Crown for the Maghrib*. |
+| 9b | Reload, `run umy_test_refuse.txt` (legitimacy 50, resolve 100), demand again (5% to swear). | Almost surely *The Sultan Refuses*: the alliance ends, and the casus belli "The Crown of the Two Shores" appears on Morocco. |
+| 10 | Declare the war with it; win; take the capital; offer peace. | The **Union of the Two Shores** treaty is offered. Taking it forms the union and fires *A Crown for the Maghrib* (sword version). |
+| 11 | `kill_character` on the Emperor while the scheme is in Pre-Union. | *The Map Passes* fires within a month for the new ruler. |
+| 12 | `kill_character` on Abū Ḥammū while in Pre-Union. | *A New Sultan in Fās* fires within a month. |
+
+### What to report
+
+- Screens of each event and decision.
+- `error.log` (Claude can read it directly).
+- Anything that fires twice, or never.
+
+## The console cheat sheet
+
+The `effect` command runs script in the player's country. If the console rejects a form, try wrapping it in braces (`effect = { … }`), or put it in a file in the `run` folder and use `run file.txt`, as with the union test. Three ready-made files are in the `run` folder: `umy_test_ready.txt`, `umy_test_refuse.txt` and `umy_test_cooldowns.txt` (their source is `run/` in this folder).
+
+| Command | Use |
+|---|---|
+| `event umy.N` | Fire an event (e.g. `event umy.23`). |
+| `effect set_variable = { name = umy_legitimacy value = 75 }` | Set a track (`umy_legitimacy`, `umy_resolve`, `umy_heat`). |
+| `effect set_variable = { name = umy_stage value = 1 }` | Force a stage (1 Pre-Union, 2 question put, 3 War, 4 Union). |
+| `effect remove_variable = umy_cd_demand` | Clear a cooldown (`umy_cd_confederations`, `umy_cd_embassy`, `umy_cd_demand`, `umy_map_cooldown`). |

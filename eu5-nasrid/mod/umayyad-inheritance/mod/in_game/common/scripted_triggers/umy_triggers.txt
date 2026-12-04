@@ -1,0 +1,44 @@
+﻿# The Umayyad Inheritance: scripted triggers.
+# All state lives on the scheming country (root), never on the target.
+
+# The arc has begun and hasn't been abandoned.
+umy_arc_active = {
+	has_variable = umy_stage
+	var:umy_stage >= 1
+}
+
+# The Pre-Union phase (stage 1 or 2).
+umy_in_pre_union = {
+	has_variable = umy_stage
+	var:umy_stage >= 1
+	var:umy_stage <= 2
+}
+
+# The target is still a crown that can be sought.
+umy_target_valid = {
+	has_variable = umy_target
+	country_exists = var:umy_target
+	government_type = government_type:monarchy
+	var:umy_target = {
+		government_type = government_type:monarchy
+		is_subject = no
+		has_ruler = yes
+	}
+	trigger_if = {
+		limit = { var:umy_target = { exists = union } }
+		var:umy_target = { in_union_with = ROOT }
+	}
+}
+
+# The ruler talks too much.
+umy_ruler_babbles = {
+	ruler ?= { has_trait = babbling_buffoon }
+}
+
+# A Naṣrid fit to carry the Emperor's word: an adult of the ruling dynasty who is not the ruler.
+umy_possible_envoy = {
+	is_alive = yes
+	is_adult = yes
+	is_ruler = no
+	dynasty ?= ROOT.ruler.dynasty
+}

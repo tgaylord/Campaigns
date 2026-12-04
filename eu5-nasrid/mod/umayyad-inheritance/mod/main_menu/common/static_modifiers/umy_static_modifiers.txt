@@ -1,0 +1,34 @@
+﻿# The Umayyad Inheritance: static modifiers.
+
+# On the target, after it notices the scheme (P-11 "Fās Takes Notice"), 10 years.
+umy_fas_on_guard = {
+	game_data = { category = country }
+	global_defensive = 0.10
+	tribes_estate_target_satisfaction = 0.05
+}
+
+# On the target, after we court its tribes, 2 years.
+umy_confederations_courted = {
+	game_data = { category = country decaying = yes }
+	tribes_estate_target_satisfaction = -0.10
+	monthly_tribes_estate_rebel_growth = 0.05
+}
+
+# On us, after the Emperor speaks for himself at Fās and makes a fool of the embassy, 2 years.
+umy_babbling_embassy = {
+	game_data = { category = country decaying = yes }
+	diplomatic_reputation = -1
+}
+
+# On us, after the heir's embassy is well received, 2 years.
+umy_silver_tongued_embassy = {
+	game_data = { category = country decaying = yes }
+	diplomatic_reputation = 1
+}
+
+# On the target, after the sultan refuses the bayʿa (W-1), 10 years.
+umy_fas_defiant = {
+	game_data = { category = country }
+	global_defensive = 0.15
+	land_morale_modifier = 0.05
+}

@@ -1,0 +1,51 @@
+﻿# The Umayyad Inheritance: opinion modifiers.
+
+umy_opinion_meddled_with_tribes = {
+	value = -15
+	yearly_decay = 1
+}
+
+umy_opinion_honoured_embassy = {
+	value = 15
+	yearly_decay = 1
+}
+
+umy_opinion_babbling_embassy = {
+	value = -10
+	yearly_decay = 1
+}
+
+umy_opinion_qarawiyyin_endowed = {
+	value = 10
+	yearly_decay = 1
+}
+
+umy_opinion_jurists_pressed = {
+	value = -15
+	yearly_decay = 1
+}
+
+umy_opinion_refused_baya = {
+	value = -50
+	yearly_decay = 2
+}
+
+umy_opinion_baya_sworn = {
+	value = 30
+	yearly_decay = 1
+}
+
+umy_opinion_one_crown_talk = {
+	value = -15
+	yearly_decay = 1
+}
+
+umy_opinion_reassured_cairo = {
+	value = 15
+	yearly_decay = 1
+}
+
+umy_opinion_caliphal_pretension = {
+	value = -30
+	yearly_decay = 1
+}

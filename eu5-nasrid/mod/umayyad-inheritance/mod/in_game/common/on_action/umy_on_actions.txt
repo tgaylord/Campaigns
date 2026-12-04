@@ -1,0 +1,10 @@
+﻿# The Umayyad Inheritance: the monthly pulse.
+# On-actions merge across files: Across the Pillars adds to monthly_country_pulse the same way
+# (dlc/D009_across_the_pillars/in_game/common/on_action/d009_country_monthly.txt).
+# umy.0's own trigger keeps it to the one country running the arc.
+
+monthly_country_pulse = {
+	events = {
+		umy.0
+	}
+}

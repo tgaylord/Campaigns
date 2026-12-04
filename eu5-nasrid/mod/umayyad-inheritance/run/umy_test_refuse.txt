@@ -1,0 +1,4 @@
+c:ADU = {
+    set_variable = { name = umy_legitimacy value = 50 }
+    set_variable = { name = umy_resolve value = 100 }
+}

@@ -1,0 +1,136 @@
+﻿# The Umayyad Inheritance: scripted effects.
+# Run in the scope of the scheming country unless stated.
+#
+# The three tracks, kept on the scheming country:
+#   umy_legitimacy  0-100  the case for one crown
+#   umy_resolve     0-100  the target's will to refuse
+#   umy_heat        0-100  how openly the court talks of it
+# $tt$ picks a tooltip key, e.g. p10 = +10, m5 = -5 (see umy_l_english.yml).
+
+umy_change_legitimacy = {
+	change_variable = { name = umy_legitimacy add = $value$ }
+	clamp_variable = { name = umy_legitimacy min = 0 max = 100 }
+	set_variable = { name = umy_idle_months value = 0 }
+	custom_tooltip = umy_tt_legitimacy_$tt$
+}
+
+umy_change_resolve = {
+	change_variable = { name = umy_resolve add = $value$ }
+	clamp_variable = { name = umy_resolve min = 0 max = 100 }
+	custom_tooltip = umy_tt_resolve_$tt$
+}
+
+umy_change_heat = {
+	change_variable = { name = umy_heat add = $value$ }
+	clamp_variable = { name = umy_heat min = 0 max = 100 }
+	custom_tooltip = umy_tt_heat_$tt$
+}
+
+# Starts the arc against $target$ (a country).
+umy_begin_arc = {
+	set_variable = { name = umy_stage value = 1 }
+	set_variable = { name = umy_target value = $target$ }
+	set_variable = { name = umy_legitimacy value = 0 }
+	set_variable = { name = umy_resolve value = 30 }
+	set_variable = { name = umy_heat value = 10 }
+	set_variable = { name = umy_idle_months value = 0 }
+	if = {
+		limit = { exists = ruler }
+		set_variable = { name = umy_last_ruler value = ruler }
+	}
+	if = {
+		limit = { $target$ = { exists = ruler } }
+		set_variable = { name = umy_last_sultan value = $target$.ruler }
+	}
+}
+
+# Saves the arc's people as event scopes, for localization:
+#   umy_target, umy_sultan (the target's ruler), umy_emperor (our ruler).
+umy_save_scopes = {
+	if = {
+		limit = { has_variable = umy_target }
+		var:umy_target = {
+			save_scope_as = umy_target
+			if = {
+				limit = { exists = ruler }
+				ruler = { save_scope_as = umy_sultan }
+			}
+		}
+	}
+	if = {
+		limit = { exists = ruler }
+		ruler = { save_scope_as = umy_emperor }
+	}
+}
+
+# Finds the best silver tongue to send to Fās, saved as scope:umy_envoy_candidate.
+# Prefers a chosen envoy who is still alive; otherwise the adult Naṣrid with the best diplomacy.
+umy_find_envoy = {
+	if = {
+		limit = {
+			has_variable = umy_envoy
+			var:umy_envoy = { is_alive = yes is_ruler = no }
+		}
+		var:umy_envoy = { save_scope_as = umy_envoy_candidate }
+	}
+	else = {
+		ordered_character = {
+			order_by = dip
+			limit = { umy_possible_envoy = yes }
+			save_scope_as = umy_envoy_candidate
+		}
+	}
+}
+
+# The tested union effect (console spike of 4 December 2026), with ROOT as senior partner.
+umy_form_union_with = {
+	save_scope_as = umy_senior
+	create_union = $target$
+	set_senior_partner = yes
+	union ?= {
+		add_policy_to_international_organization = policy:union_establish_seniority_policy
+		international_organization_add_special_status = {
+			type = special_status:senior_partner
+			country = scope:umy_senior
+		}
+	}
+	set_variable = { name = umy_stage value = 4 }
+}
+
+# Ends the alliance with $target$ in both directions, if there is one.
+umy_end_alliance_with = {
+	save_scope_as = umy_breaker
+	break_alliance = { target = $target$ }
+	$target$ = { break_alliance = { target = scope:umy_breaker } }
+}
+
+# The chance that the notables of the target swear the bayʿa, saved as var:umy_baya_chance (5-95)
+# and its complement var:umy_baya_refusal.
+umy_compute_baya_chance = {
+	set_variable = { name = umy_baya_chance value = 50 }
+	change_variable = { name = umy_baya_chance add = var:umy_legitimacy }
+	change_variable = { name = umy_baya_chance subtract = var:umy_resolve }
+	if = {
+		limit = { has_variable = umy_marinid_partisan }
+		change_variable = { name = umy_baya_chance add = 10 }
+	}
+	if = {
+		limit = { has_variable = umy_creditor }
+		change_variable = { name = umy_baya_chance add = 5 }
+	}
+	if = {
+		limit = { has_variable = umy_sharifs_won }
+		change_variable = { name = umy_baya_chance add = 10 }
+	}
+	if = {
+		limit = { var:umy_target = { has_regent = yes } }
+		change_variable = { name = umy_baya_chance add = 15 }
+	}
+	if = {
+		limit = { has_variable = umy_heir_sworn_in_fas }
+		change_variable = { name = umy_baya_chance subtract = 15 }
+	}
+	clamp_variable = { name = umy_baya_chance min = 5 max = 95 }
+	set_variable = { name = umy_baya_refusal value = 100 }
+	change_variable = { name = umy_baya_refusal subtract = var:umy_baya_chance }
+}

@@ -1,0 +1,716 @@
+﻿namespace = umy
+
+# The Umayyad Inheritance: events, slice 1.
+# All state lives on the scheming country (root): see scripted_effects/umy_effects.txt.
+# Characters are always found by role, never by id (DESIGN.md §4).
+#
+#   umy.0     the monthly pulse (hidden)
+#   umy.1     P-1   The Map on the Wall
+#   umy.2     P-2   The Genealogists of the Ḥamrāʾ
+#   umy.3     P-3   The Fuqahāʾ of the Qarawiyyīn
+#   umy.4           The Confederations Talk (discovered meddling)
+#   umy.9     P-9   An Embassy to Fās
+#   umy.20    P-20  The Map Passes
+#   umy.21    P-21  A New Sultan in Fās
+#   umy.22    P-22  The Crown Is Gone
+#   umy.23    P-23  The Bayʿa of Fās
+#   umy.24          The Bayʿa Sworn
+#   umy.101   W-1   The Sultan Refuses
+#   umy.109   W-9   The Sword Sheathed
+#   umy.201   U-1   A Crown for the Maghrib
+
+##############################################################################
+# umy.0: the monthly pulse. Fired by monthly_country_pulse (on_action/umy_on_actions.txt).
+##############################################################################
+umy.0 = {
+	type = country_event
+	hidden = yes
+
+	trigger = {
+		umy_arc_active = yes
+	}
+
+	immediate = {
+		# Validity of the target (DESIGN.md §4). The arc pauses rather than breaks.
+		if = {
+			limit = { umy_target_valid = no }
+			if = {
+				limit = { NOT = { has_variable = umy_paused } }
+				set_variable = umy_paused
+				trigger_event_non_silently = umy.22
+			}
+		}
+		else_if = {
+			limit = { has_variable = umy_paused }
+			remove_variable = umy_paused
+		}
+
+		# Our ruler changed (P-20).
+		if = {
+			limit = {
+				exists = ruler
+				has_variable = umy_last_ruler
+				NOT = { ruler = var:umy_last_ruler }
+			}
+			set_variable = { name = umy_last_ruler value = ruler }
+			if = {
+				limit = { umy_in_pre_union = yes }
+				trigger_event_non_silently = umy.20
+			}
+		}
+
+		# The target's ruler changed (P-21).
+		if = {
+			limit = {
+				umy_in_pre_union = yes
+				umy_target_valid = yes
+				has_variable = umy_last_sultan
+				var:umy_target = {
+					exists = ruler
+					NOT = { ruler = ROOT.var:umy_last_sultan }
+				}
+			}
+			set_variable = { name = umy_last_sultan value = var:umy_target.ruler }
+			trigger_event_non_silently = umy.21
+		}
+
+		# A dead envoy is forgotten.
+		if = {
+			limit = {
+				has_variable = umy_envoy
+				var:umy_envoy = { is_alive = no }
+			}
+			remove_variable = umy_envoy
+		}
+
+		# The case goes stale after three years without a new source (DESIGN.md §6.4).
+		if = {
+			limit = { umy_in_pre_union = yes }
+			change_variable = { name = umy_idle_months add = 1 }
+			if = {
+				limit = { var:umy_idle_months >= 36 }
+				change_variable = { name = umy_legitimacy subtract = 0.1 }
+				if = {
+					limit = { has_variable = umy_shelved }
+					change_variable = { name = umy_legitimacy subtract = 0.1 }
+				}
+				clamp_variable = { name = umy_legitimacy min = 0 max = 100 }
+			}
+		}
+
+		# The War phase: note when the war starts, and end the phase if it is over or never came.
+		if = {
+			limit = {
+				var:umy_stage = 3
+				umy_target_valid = yes
+			}
+			if = {
+				limit = { is_at_war_with = var:umy_target }
+				set_variable = umy_war_started
+			}
+			else_if = {
+				limit = {
+					OR = {
+						has_variable = umy_war_started
+						NOT = {
+							has_casus_belli_of_type_on = {
+								type = casus_belli:cb_umy_two_shores
+								target = var:umy_target
+							}
+						}
+					}
+				}
+				trigger_event_non_silently = umy.109
+			}
+		}
+	}
+}
+
+##############################################################################
+# umy.1: P-1 The Map on the Wall
+##############################################################################
+umy.1 = {
+	type = country_event
+	title = umy.1.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { umy_ruler_babbles = yes }
+				desc = umy.1.desc.buffoon
+			}
+			triggered_desc = {
+				desc = umy.1.desc.plain
+			}
+		}
+	}
+	outcome = neutral
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	option = {
+		name = umy.1.a
+		umy_change_heat = { value = 5 tt = p5 }
+		custom_tooltip = umy_arc_begins_tt
+		hidden_effect = {
+			trigger_event_non_silently = { id = umy.2 days = { 30 90 } }
+		}
+	}
+
+	option = {
+		name = umy.1.b
+		set_variable = { name = umy_stage value = 0 }
+		set_variable = { name = umy_map_cooldown value = yes days = 1825 }
+		custom_tooltip = umy_map_stays_tt
+	}
+}
+
+##############################################################################
+# umy.2: P-2 The Genealogists of the Ḥamrāʾ (Blood)
+##############################################################################
+umy.2 = {
+	type = country_event
+	title = umy.2.title
+	desc = umy.2.desc
+	outcome = neutral
+
+	trigger = {
+		umy_in_pre_union = yes
+		NOT = { has_variable = umy_blood_done }
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_blood_done
+	}
+
+	# Córdoba's heirs by right of Córdoba.
+	option = {
+		name = umy.2.a
+		umy_change_legitimacy = { value = 10 tt = p10 }
+	}
+
+	# The blood of Yūsuf I runs in Fās.
+	option = {
+		name = umy.2.b
+		umy_change_legitimacy = { value = 15 tt = p15 }
+		umy_change_resolve = { value = 5 tt = p5 }
+	}
+
+	# Find an Umayyad grandmother.
+	option = {
+		name = umy.2.c
+		umy_change_legitimacy = { value = 25 tt = p25 }
+		set_variable = umy_forged_pedigree
+		custom_tooltip = umy_forgery_risk_tt
+	}
+}
+
+##############################################################################
+# umy.3: P-3 The Fuqahāʾ of the Qarawiyyīn (Faith)
+##############################################################################
+umy.3 = {
+	type = country_event
+	title = umy.3.title
+	desc = umy.3.desc
+	outcome = neutral
+
+	trigger = {
+		umy_in_pre_union = yes
+		NOT = { has_variable = umy_fatwa_done }
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_fatwa_done
+	}
+
+	# Argue it in the mosque.
+	option = {
+		name = umy.3.a
+		umy_change_legitimacy = { value = 10 tt = p10 }
+		if = {
+			limit = { has_reform = government_reform:crown_of_al_andalus }
+			custom_tooltip = umy_crown_helps_tt
+			umy_change_legitimacy = { value = 5 tt = p5 }
+		}
+	}
+
+	# Endow the Qarawiyyīn's library.
+	option = {
+		name = umy.3.b
+		change_gold_effect = { scale = -2 }
+		umy_change_legitimacy = { value = 15 tt = p15 }
+		var:umy_target = {
+			add_opinion = { modifier = umy_opinion_qarawiyyin_endowed target = ROOT }
+		}
+	}
+
+	# Lean on the jurists.
+	option = {
+		name = umy.3.c
+		umy_change_legitimacy = { value = 20 tt = p20 }
+		umy_change_resolve = { value = 10 tt = p10 }
+		umy_change_heat = { value = 10 tt = p10 }
+		var:umy_target = {
+			add_opinion = { modifier = umy_opinion_jurists_pressed target = ROOT }
+		}
+	}
+}
+
+##############################################################################
+# umy.4: The Confederations Talk (meddling discovered)
+##############################################################################
+umy.4 = {
+	type = country_event
+	title = umy.4.title
+	desc = umy.4.desc
+	outcome = negative
+
+	trigger = {
+		umy_arc_active = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	option = {
+		name = umy.4.a
+	}
+}
+
+##############################################################################
+# umy.9: P-9 An Embassy to Fās (the buffoon hook, D6)
+##############################################################################
+umy.9 = {
+	type = country_event
+	title = umy.9.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { umy_ruler_babbles = yes }
+				desc = umy.9.desc.buffoon
+			}
+			triggered_desc = {
+				desc = umy.9.desc.plain
+			}
+		}
+	}
+	outcome = neutral
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		umy_find_envoy = yes
+	}
+
+	# The Emperor will speak himself.
+	option = {
+		name = umy.9.a
+		if = {
+			limit = { umy_ruler_babbles = yes }
+			custom_tooltip = umy_buffoon_speaks_tt
+			umy_change_legitimacy = { value = 3 tt = p3 }
+			umy_change_resolve = { value = 8 tt = p8 }
+			add_country_modifier = { modifier = umy_babbling_embassy years = 2 mode = add_and_extend }
+			var:umy_target = {
+				add_opinion = { modifier = umy_opinion_babbling_embassy target = ROOT }
+			}
+		}
+		else = {
+			umy_change_legitimacy = { value = 5 tt = p5 }
+			umy_change_resolve = { value = -5 tt = m5 }
+		}
+	}
+
+	# Send the best silver tongue of the house.
+	option = {
+		name = umy.9.b
+		trigger = { exists = scope:umy_envoy_candidate }
+		umy_change_legitimacy = { value = 5 tt = p5 }
+		umy_change_resolve = { value = -8 tt = m8 }
+		add_country_modifier = { modifier = umy_silver_tongued_embassy years = 2 mode = add_and_extend }
+		var:umy_target = {
+			add_opinion = { modifier = umy_opinion_honoured_embassy target = ROOT }
+		}
+		set_variable = { name = umy_envoy value = scope:umy_envoy_candidate }
+	}
+}
+
+##############################################################################
+# umy.20: P-20 The Map Passes (our ruler died or changed)
+##############################################################################
+umy.20 = {
+	type = country_event
+	title = umy.20.title
+	desc = umy.20.desc
+	outcome = neutral
+
+	trigger = {
+		umy_in_pre_union = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	# Keep it.
+	option = {
+		name = umy.20.a
+		if = {
+			limit = { has_variable = umy_shelved }
+			remove_variable = umy_shelved
+		}
+	}
+
+	# Shelve it: the case decays twice as fast.
+	option = {
+		name = umy.20.b
+		set_variable = umy_shelved
+		custom_tooltip = umy_shelved_tt
+	}
+
+	# End it.
+	option = {
+		name = umy.20.c
+		set_variable = { name = umy_stage value = 0 }
+		set_variable = { name = umy_map_cooldown value = yes days = 3650 }
+		custom_tooltip = umy_arc_ends_tt
+	}
+}
+
+##############################################################################
+# umy.21: P-21 A New Sultan in Fās (the target's ruler died or changed)
+##############################################################################
+umy.21 = {
+	type = country_event
+	title = umy.21.title
+	desc = umy.21.desc
+	outcome = neutral
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	# Put the question to the new sultan now.
+	option = {
+		name = umy.21.a
+		trigger = {
+			var:umy_stage = 1
+			var:umy_legitimacy >= 50
+		}
+		set_variable = { name = umy_stage value = 2 }
+		hidden_effect = { trigger_event_non_silently = umy.23 }
+		custom_tooltip = umy_question_put_tt
+	}
+
+	# Wait and watch.
+	option = {
+		name = umy.21.b
+		if = {
+			limit = { var:umy_target = { has_regent = yes } }
+			umy_change_resolve = { value = -10 tt = m10 }
+		}
+		else = {
+			umy_change_resolve = { value = 10 tt = p10 }
+		}
+	}
+}
+
+##############################################################################
+# umy.22: P-22 The Crown Is Gone (the target became invalid)
+##############################################################################
+umy.22 = {
+	type = country_event
+	title = umy.22.title
+	desc = umy.22.desc
+	outcome = negative
+
+	trigger = {
+		umy_arc_active = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	# Wait: the arc stays paused until the crown can be sought again.
+	option = {
+		name = umy.22.a
+		custom_tooltip = umy_paused_tt
+	}
+
+	# End it.
+	option = {
+		name = umy.22.b
+		set_variable = { name = umy_stage value = 0 }
+		remove_variable = umy_paused
+		custom_tooltip = umy_arc_ends_tt
+	}
+}
+
+##############################################################################
+# umy.23: P-23 The Bayʿa of Fās (D5: a weighted roll, legitimacy against resolve)
+##############################################################################
+umy.23 = {
+	type = country_event
+	title = umy.23.title
+	desc = umy.23.desc
+	outcome = neutral
+
+	trigger = {
+		var:umy_stage = 2
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		umy_compute_baya_chance = yes
+	}
+
+	# Let the notables of Fās answer.
+	option = {
+		name = umy.23.a
+		random_list = {
+			0 = {
+				modifier = { add = var:umy_baya_chance }
+				desc = umy.23.success
+				hidden_effect = { trigger_event_non_silently = { id = umy.24 days = 7 } }
+			}
+			0 = {
+				modifier = { add = var:umy_baya_refusal }
+				desc = umy.23.failure
+				hidden_effect = { trigger_event_non_silently = { id = umy.101 days = 7 } }
+			}
+		}
+	}
+
+	# Withdraw the demand.
+	option = {
+		name = umy.23.b
+		set_variable = { name = umy_stage value = 1 }
+		umy_change_legitimacy = { value = -10 tt = m10 }
+		set_variable = { name = umy_cd_demand value = yes days = 1825 }
+	}
+}
+
+##############################################################################
+# umy.24: The Bayʿa Sworn: the peaceful union
+##############################################################################
+umy.24 = {
+	type = country_event
+	title = umy.24.title
+	desc = umy.24.desc
+	outcome = positive
+
+	trigger = {
+		var:umy_stage = 2
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	option = {
+		name = umy.24.a
+		umy_form_union_with = { target = scope:umy_target }
+		scope:umy_target = {
+			add_opinion = { modifier = umy_opinion_baya_sworn target = ROOT }
+		}
+		add_prestige = prestige_severe_bonus
+		hidden_effect = { trigger_event_non_silently = { id = umy.201 days = 30 } }
+	}
+}
+
+##############################################################################
+# umy.101: W-1 The Sultan Refuses
+##############################################################################
+umy.101 = {
+	type = country_event
+	title = umy.101.title
+	desc = umy.101.desc
+	outcome = negative
+
+	trigger = {
+		var:umy_stage = 2
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	option = {
+		name = umy.101.a
+		set_variable = { name = umy_stage value = 3 }
+		umy_end_alliance_with = { target = scope:umy_target }
+		add_casus_belli = {
+			target = scope:umy_target
+			type = casus_belli:cb_umy_two_shores
+			years = 10
+		}
+		scope:umy_target = {
+			add_country_modifier = { modifier = umy_fas_defiant years = 10 mode = add_and_extend }
+			add_opinion = { modifier = umy_opinion_refused_baya target = ROOT }
+		}
+		umy_change_heat = { value = 15 tt = p15 }
+	}
+}
+
+##############################################################################
+# umy.109: W-9 The Sword Sheathed (the war ended without the treaty, or never came)
+##############################################################################
+umy.109 = {
+	type = country_event
+	title = umy.109.title
+	desc = umy.109.desc
+	outcome = negative
+
+	trigger = {
+		var:umy_stage = 3
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	option = {
+		name = umy.109.a
+		set_variable = { name = umy_stage value = 1 }
+		change_variable = { name = umy_legitimacy multiply = 0.5 }
+		custom_tooltip = umy_legitimacy_halved_tt
+		set_variable = { name = umy_cd_demand value = yes days = 3650 }
+		if = {
+			limit = { has_variable = umy_war_started }
+			remove_variable = umy_war_started
+			add_prestige = prestige_severe_penalty
+		}
+		if = {
+			limit = {
+				umy_target_valid = yes
+				has_casus_belli_of_type_on = { type = casus_belli:cb_umy_two_shores target = var:umy_target }
+			}
+			remove_casus_belli = { target = var:umy_target type = casus_belli:cb_umy_two_shores }
+		}
+	}
+}
+
+##############################################################################
+# umy.201: U-1 A Crown for the Maghrib
+##############################################################################
+umy.201 = {
+	type = country_event
+	title = umy.201.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { has_variable = umy_war_started }
+				desc = umy.201.desc.sword
+			}
+			triggered_desc = {
+				desc = umy.201.desc.baya
+			}
+		}
+	}
+	outcome = positive
+
+	trigger = {
+		var:umy_stage = 4
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	option = {
+		name = umy.201.a
+		umy_change_heat = { value = 10 tt = p10 }
+		if = {
+			limit = { country_exists = c:MAM }
+			c:MAM = {
+				add_opinion = { modifier = umy_opinion_one_crown_talk target = ROOT }
+			}
+		}
+		if = {
+			limit = { has_variable = umy_war_started }
+			remove_variable = umy_war_started
+		}
+	}
+}
