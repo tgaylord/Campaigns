@@ -395,3 +395,13 @@ D10 put Tūnis after Morocco. What the sequel needs from the code now:
 | **D14** | Tūnis during the Morocco arc | (a) an event where Tūnis takes sides; (b) nothing until the sequel | **(a)**, cheap and it uses the craven sultan. |
 | **D15** | What the panel shows | (a) the tracks and the five sources; (b) also Cairo, Constantinople and Tūnis | **(b)**, it's where the story's pressure comes from. |
 | **D16** | The vassal realm's subject type | (a) `vassal` of Morocco (built); (b) a ṭāʾifa of al-Andalus, as in Iberia | **(a)** for now: a ṭāʾifa needs the land moved to al-Andalus first. |
+
+## 18. From the in-game test (4 December 2026)
+
+**Fixed during the test:** decision texts and tooltips now read the player's variables and saved scopes the game's way (`GetPlayer.MakeScope.GetVariable`, `SCOPE.sCountry`/`sCharacter`); requirement lines read in words; tooltips avoid ": " (the game splits a line there into two columns); the bayʿa's odds fall back to 0 when previewed before they are computed.
+
+**Open: no option should be simply worse** (Trent). *An Embassy to Fās* (`umy.4`) as built makes "The Emperor will speak for himself" strictly worse than sending the envoy. Paradox options trade one thing for another, or gamble, or pay off later. To redesign before the next build:
+- **Make it a gamble.** The Emperor's eleven speeches sometimes work: a chance (higher with a good diplomacy skill, lower with the buffoon trait) that the Marīnid court is charmed, worth more to the case than the envoy's +5. Otherwise the present result.
+- **Give it a later payoff.** The court's talk rises either way (a ruler who goes in person is news), and a flag lets a later event quote one of the speeches back at the bayʿa, for good or ill.
+- **Give the envoy option a cost.** The envoy is away from his post for a season (the admiral from his fleet), or comes home with a reputation of his own: a rival at court, or a candidate for the Marīnid party.
+The same check should run over every two-option event in slices 1–3.
