@@ -18,7 +18,10 @@ umy_in_pre_union = {
 # In our union it is valid whatever the game calls a junior partner; outside it, it must be
 # a free monarchy in no one else's union.
 umy_target_valid = {
-	has_variable = umy_target
+	custom_tooltip = {
+		text = umy_has_target_tt
+		has_variable = umy_target
+	}
 	country_exists = var:umy_target
 	government_type = government_type:monarchy
 	var:umy_target = {

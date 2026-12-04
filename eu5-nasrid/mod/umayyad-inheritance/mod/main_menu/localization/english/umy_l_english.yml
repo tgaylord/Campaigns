@@ -3,6 +3,9 @@
  # The tracks
  # ---------------------------------------------------------------------------
  umy_tracks: "The case for one crown stands at #Y [GetPlayer.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!. The resolve of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] stands at #Y [GetPlayer.MakeScope.GetVariable('umy_resolve').GetValue|0]#!. The court's talk of it stands at #Y [GetPlayer.MakeScope.GetVariable('umy_heat').GetValue|0]#!."
+ umy_has_target_tt: "The court seeks the crown of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName]"
+ umy_blood_done_tt: "The genealogists of the Ḥamrāʾ have made their case"
+ umy_case_fifty_tt: "The case for one crown is at least #Y 50#! (now #Y [GetPlayer.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!)"
  umy_arc_begins_tt: "The Umayyad Inheritance begins: the court will build the case for one crown over [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName]."
  umy_map_stays_tt: "The map stays on the wall. The question can be raised again in #Y 5#! years."
  umy_arc_ends_tt: "The Umayyad Inheritance ends. The map goes back on the wall."
