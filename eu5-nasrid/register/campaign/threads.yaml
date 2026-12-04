@@ -141,9 +141,15 @@
     goes to war for Naples while the Angevins invade Genoa, both in the winter of 1471 (Trent).
 - id: war-for-naples
   kind: war
-  title: The War for Naples
-  state: open
+  title: The War of the Southern Crown
+  state: closed
   from: '1471-11-22'
+  to: '1473-08-01'
+  outcome: >-
+    Naples surrendered without conditions on 5 June 1473 (Trent) and made peace at Melfi on 1 August, ceding the
+    whole south of the kingdom: the two Calabrias, Basilicata, and Apulia from the Capitanata to Otranto, 44 towns,
+    with war reparations. Croatia and Hungary paid reparations from 30 July. King Róbert kept Naples itself, the
+    Campania, the Abruzzi and Rome.
   premise: >-
     The first war of al-Andalus on Naples, a holy war on the southernmost of King Róbert's crowns, its claim
     prepared since November 1469 and ready in August 1471. Declared on 22 November 1471, a day after the alliance

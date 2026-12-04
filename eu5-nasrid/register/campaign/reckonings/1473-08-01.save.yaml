@@ -1,0 +1,102 @@
+# Written by tools/reckon.py from the save of 1473-08-01. Do not edit: run the tool again,
+# or override a value in 1473-08-01.yaml beside this file.
+date: '1473-08-01'
+source:
+  save: SP_ADU_1473_08_01
+  game: 1.4.9
+realm:
+  towns: 374
+  souls: 6551025
+  treasury: 438
+  income: 1052.2
+  expenses: 1085.3
+  stability: 45.6
+  prestige: 95
+  regiments: 55
+  ships: 148
+  manpower: 24048
+court:
+  ruler: yusuf-ibn-ismail-ibn-muhammad
+  heir: ismail-ibn-yusuf-ibn-ismail
+  capital: ishbiliyya
+  council:
+  - who: mumina-bint-muslih-al-din
+    seat: Assimilating the new lands
+  - who: mumina-bint-ismail
+    seat: Sending people to the viceroyalties
+  - who: zaynab-bint-saad
+    seat: Sending settlers to the colonies
+  - who: shams-bint-muhammad
+    seat: Promoting Andalusī culture
+  - who: ahmad-ibn-ismail-ibn-muhammad
+    seat: Developing the provinces
+  - who: umm-al-fath-bint-ismail-ibn-muhammad
+    seat: Sending settlers to the colonies
+standing:
+  allies:
+  - Mamluks
+  - Morocco
+  - Ottomans
+  - Tunis
+  subjects:
+  - Aragon (taifa)
+  - Taifa of León (taifa)
+  - Taifa of Burgos (taifa)
+  - Taifa of Pamplona (taifa)
+  - Taifa of Galicia (taifa)
+  - Cape Verde (colonial nation)
+  - Athens (vassal)
+  - Taifa of Ghashkūniya (taifa)
+  - Taifa of Arbūna (taifa)
+  - the Viceroyalty of Kūba (colonial nation)
+  - al-Rajāʾ, the Cape colony (colonial nation)
+  - the Viceroyalty of Unaydilus (colonial nation)
+  - the Viceroyalty of al-Yūsufiyya (colonial nation)
+  estates:
+  - name: Crown
+  - name: Nobility
+    mood: 40
+  - name: ʿUlamāʾ
+    mood: 50
+  - name: Burghers
+    mood: 63
+  - name: Commoners
+    mood: 54
+  - name: Dhimmī
+    mood: 50
+peoples:
+  cultures:
+    Andalusi: 1627898
+    Portuguese: 1476455
+    Catalan: 855487
+    Neapolitan: 662098
+    Sicilian: 604028
+    Castilian: 595680
+  faiths:
+    Catholic: 3432120
+    Sunni: 2711688
+    Jewish: 235550
+    Orthodox: 57743
+    Bantu_religion: 54974
+map:
+  ours:
+  - GRA
+  subjects:
+  - ARA
+  - ABA42
+  - ABA49
+  - ABA55
+  - GLC
+  - AAA52
+  - ATH
+  - GUY
+  - NRB
+  - AAA47
+  - AAA56
+  - AAA11
+  - AAA95
+  allies:
+  - MAM
+  - MOR
+  - TUR
+  - TUN

@@ -1,0 +1,266 @@
+date: '1473-08-01'
+title: The Peace of Melfi
+summary: >-
+  From a save, Trent's screens and his account. In the spring of 1473 the crown's reach beyond the horizon
+  became complete, and in Kabinda the first natives brought into the empire by treaty were shipped home as
+  labourers. On 5 June Naples surrendered without conditions. In July the heir's eldest son Saʿd married four
+  brides in one season, a Marīnid, an Ottoman and two Naṣrid cousins, and his sister Shams went to Süleyman
+  at the Ottoman court. With the Ottomans deep in Hungary, Croatia and Hungary paid on 30 July, and on 1 August
+  the Peace of Melfi gave al-Andalus the whole south of the kingdom of Naples, forty-four towns from the
+  Capitanata to Reggio. The War of the Southern Crown was over. Within the day the Ottomans had a claim on an
+  Andalusī province of their own.
+beats:
+  - id: 1473-05-01-dominance-beyond-the-horizon
+    'on': '1473-05-01'
+    kind: realm
+    what: >-
+      The crown's dominance of the lands beyond the horizon is complete: no caravan moves and no sail crosses
+      but al-Andalus counts its share first. The court proclaims the Mastery of the Sudan, and the Emperor
+      orders that the natives of the new lands be treated with rather than put to the sword
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screens of 1 May 1473
+    detail:
+      chosen: The horizon is ours
+      Mastery of the Sudan: +15% monthly development growth for the rest of the Golden Century, while dominance holds
+      unlocked: the Integrate Colonial Charter action
+  - id: 1473-05-15-the-horizon-beyond-kabinda
+    'on': '1473-05-15'
+    kind: land
+    what: >-
+      The first charter integrated by treaty is Kabinda, on the coast below the Congo: its peoples guide the
+      crown's men, the province is mapped and six towns are founded with their help. Then the court resettles a
+      part of them as labourers back home, around Ishbīliya
+    where:
+      - kabinda
+    threads:
+      - voyages
+    from:
+      - seen
+      - told
+      - save
+    cite: Trent's screens and account, May 1473; save of 1 August 1473
+    detail:
+      chosen: Resettle them as laborers back home
+      taken: about 13,100 Cabinda and Vili nobles, clerics, peasants and tribesmen made slaves
+      the six towns: Bramas, Buali, Cabinda Kongo, Loango, Malemba and Piri
+      where they are in August: about 5,000 each at Constantina and Sanlúcar la Mayor; the rest still in Kabinda
+  - id: 1473-06-05-naples-surrenders
+    'on': '1473-06-05'
+    kind: war
+    what: >-
+      Naples surrenders without conditions. The war goes on in the Balkans, where the Ottomans march into the
+      interior of Hungary
+    threads:
+      - war-for-naples
+      - italian-wars
+    from:
+      - told
+    cite: Trent's account
+  - id: 1473-07-08-the-four-brides
+    'on': '1473-07-08'
+    kind: marriage
+    what: >-
+      Saʿd, sixteen, eldest son of the heir Ismāʿīl, is married to Tudert, daughter of the Marīnid sultan; to
+      Sabāʾ, sister of Süleyman of the Ottomans; and to two Naṣrid cousins, ʿĀʾisha and Zaynab. The same season
+      his sister Shams, sixteen, marries Süleyman and goes to the Ottoman court
+    who:
+      - saad-ibn-ismail-ibn-yusuf
+      - shams-bint-ismail-ibn-yusuf
+      - ismail-ibn-yusuf-ibn-ismail
+    threads:
+      - house
+    from:
+      - save
+      - told
+    cite: save of 1 August 1473; Trent's account
+    detail:
+      Tudert: born 1452, daughter of the sultan Abū Ḥammū of Morocco, Marīnid
+      Sabāʾ: born 1453, daughter of Muṣṭafā and sister of Süleyman, Ottoman
+      ʿĀʾisha: born 1452, daughter of Ismāʿīl ibn Muḥammad, Naṣrid
+      Zaynab: born 1451, daughter of Saʿd ibn Aḥmad, Naṣrid
+      new royal marriages: with Morocco and with the Ottomans, both from 8 July
+  - id: 1473-07-30-hungary-and-croatia-pay
+    'on': '1473-07-30'
+    kind: peace
+    what: >-
+      With the Ottomans in the heart of Hungary, Hungary and Croatia make peace and pay war reparations
+    threads:
+      - war-for-naples
+    from:
+      - save
+      - told
+    cite: save of 1 August 1473; Trent's account
+  - id: 1473-08-01-the-peace-of-melfi
+    'on': '1473-08-01'
+    kind: peace
+    what: >-
+      The Peace of Melfi. Naples cedes the whole south of the kingdom to al-Andalus, forty-four towns in the two
+      Calabrias, Basilicata, Bari, Otranto and the Capitanata, and pays war reparations. King Róbert keeps
+      Naples, Salerno, Gaeta, the Abruzzi and Rome. The War of the Southern Crown is over
+    threads:
+      - war-for-naples
+      - italian-wars
+    from:
+      - save
+    cite: save of 1 August 1473
+    detail:
+      ceded: Reggio, Catanzaro, Cosenza, Matera, Potenza, Melfi, Bari, Barletta, Taranto, Brindisi, Lecce, Foggia, Lucera, Manfredonia and thirty more
+      kept by Naples: Naples, Rome, Salerno, Gaeta, Sulmona and Lanciano
+      new subjects: about 534,000 free Neapolitans
+      what next: the conquered south is to become a new ṭāʾifa, or two
+  - id: 1473-08-01-the-ottoman-claim
+    'on': '1473-08-01'
+    kind: world
+    what: >-
+      The same day, the Ottomans hold a claim to conquer a province of al-Andalus
+    threads:
+      - europe
+    from:
+      - save
+    cite: save of 1 August 1473
+  - id: 1473-08-01-the-captives
+    'on': '1473-08-01'
+    kind: realm
+    minor: true
+    what: >-
+      The realm holds 271,000 slaves, 128,000 of them Neapolitans. València, with 22,500 Neapolitan captives,
+      is barely still the crown's own; Ishbīliya and Xàtiva are still struck from the list
+    where:
+      - ishbiliyya
+    from:
+      - save
+    cite: save of 1 August 1473
+    detail:
+      by people: Neapolitan 127,700; Greek 24,500; Wallachian 22,300; Castilian 16,700; Serbian 13,800; Cabinda 11,200; Vili 6,400
+      Ishbīliya: exactly half of its people of the crown's own peoples, with 20,100 Neapolitan captives
+      València: 51%
+      Xàtiva: 36%, with 15,100 Greek captives
+  - id: 1473-08-01-plantations
+    'on': '1473-08-01'
+    kind: note
+    minor: true
+    what: >-
+      The crown means to invest in the slave trade, in the New World viceroyalties, once its scholars have
+      worked out how to run plantations there
+    threads:
+      - voyages
+    from:
+      - told
+    cite: Trent's account
+  - id: 1473-08-01-the-new-colonies
+    'on': '1473-08-01'
+    kind: land
+    minor: true
+    what: >-
+      New colonies at Bahama, Ciguayo, Maguana and Yaguana in the Indies and at Gouriqua and Klipgat by the Cape;
+      the crown pays economic support to al-Yūsufiyya, and Umm al-Fatḥ bint Ismāʿīl goes back to sending settlers
+      to the viceroyalties
+    who:
+      - umm-al-fath-bint-ismail-ibn-muhammad
+    threads:
+      - voyages
+    from:
+      - save
+    cite: save of 1 August 1473
+tellings:
+  - id: 0878-03-06-of-the-peace-of-melfi
+    'on': '1473-08-01'
+    title: Of the Peace of Melfi
+    book: book-of-the-franks
+    verse: '4:90'
+    covers:
+      - 1473-06-05-naples-surrenders
+      - 1473-07-30-hungary-and-croatia-pay
+      - 1473-08-01-the-peace-of-melfi
+      - 1473-08-01-the-ottoman-claim
+    text: |
+      King Róbert held out in his mountains until the snow went off the passes, and then there was nothing left to hold out for. His field armies were gone, his fleets had been at the bottom of the sea for a year and a half, the Moroccans were outside Rome and the Andalusīs held every town from Reggio to the Gargano. On 8 Muḥarram 878 his envoys came down to the Andalusī camp and asked for terms, and were told that there would be none: the kingdom would surrender, and learn the price afterwards. They surrendered.
+
+      The price waited on the Balkans. Róbert's other crowns were still at war there, and it was the Ottomans who settled them. Through the early summer the Sultan's armies marched into the heart of Hungary, burning as they went, as the Emperor had renewed their alliance in order that they might, and on 4 Rabīʿ al-Awwal Hungary and Croatia made peace and agreed to pay. Two days later the Neapolitans signed.
+
+      They signed at Melfi, and the choice was not an accident. Four hundred years before, in that same castle, the Pope had made a Norman adventurer called Robert Guiscard duke of Apulia and Calabria and of Sicily too, if he could take it from the Muslims, and from Melfi the Normans had gone on to do exactly that. Now another Róbert gave Apulia and Calabria away. Naples ceded the whole south of the kingdom: the two Calabrias, Basilicata, the Land of Bari, Otranto and the Capitanata, forty-four towns and more than half a million souls, and promised reparations besides. Róbert kept Naples, the Campania, the Abruzzi and Rome, and the title of a king. In Ishbīliya the war, which the dīwān had entered in its registers as the war for Naples, was renamed the War of the Southern Crown, since the crown it had taken was the southernmost Róbert wore.
+
+      Not everyone in the east was pleased. Within the day, the dīwān's agents in Constantinople reported that the Sultan's chancery had drawn up a claim to an Andalusī province. The Ottomans had come to Hungary as allies, and been paid in plunder; it seemed they had also been watching how quickly an empire could grow.
+
+      *Except for those who take refuge with a people between yourselves and whom is a treaty or those who come to you, their hearts strained at fighting you or fighting their own people. And if God had willed, He could have given them power over you, and they would have fought you. So if they remove themselves from you and do not fight you and offer you peace, then God has not made for you a cause against them.*
+    behind: |
+      **What the save shows.** The save of 1 August 1473 against that of 2 April: 50 towns gained, 44 of them Neapolitan (Basilicata, Bari, Capitanata, Otranto, Calabria Citra, Calabria Ultra); Naples keeps Naples, Rome, Salerno, Gaeta, Sulmona and Lanciano. The war is gone from the save. War reparations from Hungary and Croatia from 30 July 1473 and from Naples from 1 August 1473. A new casus belli to conquer a province, held by the Ottomans against al-Andalus, from 1 August 1473 (the save names the province only by number). About 534,000 free Neapolitans in the realm. Souls 5.70 million to 6.55 million.
+
+      **From Trent's account.** "June 5th, 1473: the Neapolitans unconditionally surrender. The war continues in the Balkans however." "Peace arrives in July as the Ottomans reach the interior of Hungary." The renewed Ottoman alliance "to allow them to sack Hungary again" (November 1471). The conquered territory is to be carved into a new ṭāʾifa, or two. The names of the war and the peace are Claude's, at Trent's request.
+
+      **Invented colour.**
+      - The envoys, the camp and "learn the price afterwards".
+      - The signing at Melfi and the echo of the Treaty of Melfi of 1059 (the history is real; the place of this peace is not in the save).
+      - The dīwān renaming the war; the agents' report from Constantinople and the reading of the Ottoman motive.
+  - id: 0878-02-11-of-the-four-brides
+    'on': '1473-07-08'
+    title: Of the Four Brides
+    book: book-of-the-golden-century
+    verse: '4:3'
+    who:
+      - saad-ibn-ismail-ibn-yusuf
+      - shams-bint-ismail-ibn-yusuf
+      - ismail-ibn-yusuf-ibn-ismail
+    covers:
+      - 1473-07-08-the-four-brides
+    text: |
+      In Ṣafar 878 the heir's household gave the court a wedding season it talked of for years. [Saʿd](person:saad-ibn-ismail-ibn-yusuf), eldest son of the heir [Ismāʿīl](person:ismail-ibn-yusuf-ibn-ismail), had turned sixteen in the spring; by the end of the summer he had four wives, every one of them older than he was, and every one chosen with the map open on the table.
+
+      The first was Tudert, daughter of the Marīnid sultan Abū Ḥammū, a Berber name from the Atlas that the ladies of the palace learned to pronounce. Her father's house had twice fought Granada for the Strait and lost; her marriage sealed the peace with Fez that had made the Italian war possible, and Morocco's armies were outside Rome while the wedding was being sung. The second was Sabāʾ, sister of Süleyman of the Ottomans, who came west with a household of her own. The other two were cousins, ʿĀʾisha bint Ismāʿīl and Zaynab bint Saʿd, granddaughters of two of the old princes of the house, so that whatever came of the foreign marriages the next generation of Naṣrids would be Naṣrid on both sides.
+
+      In the same weeks the traffic ran the other way. [Shams](person:shams-bint-ismail-ibn-yusuf), Saʿd's sister, betrothed to Süleyman at twelve, was sixteen now, and she went east to marry him. A sister went to Constantinople and a sister of the Ottoman heir came to Ishbīliya; the clerks of the dīwān, who liked their ledgers to balance, called it the best exchange of the year. The ʿulamāʾ, asked whether a boy of sixteen could keep four wives with justice, gave the answer the Book gives. Saʿd's grandmother is said to have given a shorter one.
+
+      *And if you fear that you will not deal justly with the orphan girls, then marry those that please you of other women, two or three or four. But if you fear that you will not be just, then marry only one or those your right hand possesses. That is more suitable that you may not incline to injustice.*
+    behind: |
+      **What the save shows.** Saʿd (born 3 July 1457), son of the heir Ismāʿīl and Fāṭima, has four wives: Tudert (born 27 August 1452, daughter of the sultan Abū Ḥammū, born 1424, Marīnid), Sheba (born 5 October 1453, daughter of Muṣṭafā, sister of Süleyman, Ottoman), ʿĀʾisha (born 6 September 1452, daughter of Ismāʿīl, born 1425, ibn Muḥammad, born 1399, Naṣrid) and Zenobia (born 30 January 1451, daughter of Saʿd, born 1419, ibn Aḥmad, born 1396, Naṣrid). New royal marriages with Morocco and the Ottomans from 8 July 1473. The betrothal of Shams to Süleyman is gone; she is married to him and in the Ottoman country.
+
+      **From Trent's account.** "There were several marriages, most importantly concerning the eldest son of crown prince Ismāʿīl, Saʿd, to two Naṣrids, a Turk and a Marīnid."
+
+      **Invented colour.**
+      - Sheba rendered Sabāʾ and Zenobia rendered Zaynab, in the court's usage.
+      - The dates of the four weddings, all set in one season (the save dates only the royal marriages).
+      - The peace with Fez as the reason for the Marīnid match; the households; the clerks' joke; the ʿulamāʾ and the grandmother.
+  - id: 0877-12-17-of-the-horizon-and-kabinda
+    'on': '1473-05-15'
+    title: Of the Horizon and Kabinda
+    book: book-of-the-encircling-sea
+    verse: '2:177'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    where:
+      - kabinda
+    covers:
+      - 1473-05-01-dominance-beyond-the-horizon
+      - 1473-05-15-the-horizon-beyond-kabinda
+      - 1473-08-01-the-captives
+      - 1473-08-01-plantations
+      - 1473-08-01-the-new-colonies
+    text: |
+      On 3 Dhū al-Ḥijja 877 the Emperor's secretaries read out in the palace the sum of what the voyages had made. From the far side of the desert to the western sea the distant trade answered to one master; no caravan moved and no sail crossed but al-Andalus counted its share first; the Christian kings held their coasts by the Emperor's leave and knew it. The secretaries recalled that Saladin had once written to the Almohad caliph to beg the loan of his fleet. Now the world beyond the horizon had stopped being a frontier; it was simply the rest of the empire. The Emperor called it the Mastery of the Sudan, and decreed that henceforth the peoples of the new lands would be treated with, not put to the sword: their guides would teach the crown's men the country, and they would be woven into the dominion.
+
+      The first land to be woven in was [Kabinda](place:kabinda), on the coast below the great river of the Congo. Its chiefs made peace, their guides led the surveyors through the country, and within the month the crown had six towns there, Piri and Loango and Bramas and Buali and Malemba and Cabinda Kongo. Then the council divided over what to do with the people who had led them. Some wanted settlers sent out from Cádiz to fill the land; some wanted it left to grow on its own. The council chose neither. A part of the people of Kabinda, chiefs and priests and farmers and herdsmen alike, some thirteen thousand of them, were put aboard the ships as labourers for home, and by the summer five thousand of them were working the estates of Constantina in the hills above Ishbīliya and five thousand more those of Sanlúcar la Mayor below it.
+
+      The realm by then held two hundred and seventy thousand slaves. The treasurers were already talking of the next step: when the scholars had learned how the sugar and cotton estates of the Indies should be run, the crown would put its money into the trade itself, and the ships that took cloth to the Congo would carry men to al-Yūsufiyya. The clerks of the dīwān noted that València, too, was now barely the crown's own. The ʿulamāʾ who had argued over the Neapolitans had no argument to make over Kabinda. Its people had not been taken in war.
+
+      *Righteousness is not that you turn your faces toward the east or the west, but true righteousness is in one who believes in God, the Last Day, the angels, the Book, and the prophets and gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask for help, and for freeing slaves; and who establishes prayer and gives zakah; those who fulfill their promise when they promise; and those who are patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.*
+    behind: |
+      **What Trent's screens show.** *Dominance Beyond the Horizon* (1 May 1473): colonial dominance at 100; the distant trade answers to one master; no caravan moves and no sail crosses but our share is counted first; the Christian kings hold their coasts by our leave; under Yūsuf II the world beyond the horizon is simply the rest of our empire; the Almohad fleet and Saladin's letter of 1189. Chosen: "The horizon is ours." (Mastery of the Sudan; unlocks Integrate Colonial Charter: "Rather than put the natives to the sword, we will treat with them, learn their land through their guidance, and weave them into the fabric of our dominion overseas"). *The Horizon Beyond Kabinda*: peace with the natives, the province mapped and colonies founded with their help; the advisors divided. Options: new migratory waves from Cádiz; let the province develop naturally; chosen "Resettle them as laborers back home": Cabinda and Vili nobles, clerics, peasants and tribesmen made slaves (about 13,100 on the visible list) and resettled around the capital.
+
+      **What the save shows.** Kabinda's six towns are the crown's. About 5,000 Cabinda and Vili slaves each at Constantina and Sanlúcar la Mayor; others still at Piri, Bramas and Cabinda Kongo. 271,000 slaves in the realm (Neapolitan 127,700, Greek 24,500, Wallachian 22,300, Castilian 16,700, Serbian 13,800, Cabinda 11,200, Vili 6,400). València at 51% primary and accepted cultures. New colonies at Bahama, Ciguayo, Maguana, Yaguana, Gouriqua and Klipgat; economic support to al-Yūsufiyya and Umm al-Fatḥ sending settlers, both from 2 June 1473.
+
+      **From Trent's account.** "Our first one is in Kabinda. We're going to 'resettle' these people." "The slave trade is something we're going to be investing in soon, specifically in the New World colonies, once the proper research unlocks plantations as we build them up."
+
+      **Invented colour.**
+      - The date of the Kabinda event (some time in May 1473; set at the 15th).
+      - The secretaries' reading; the council's debate; the ships and the estates of Constantina and Sanlúcar.
+      - Sugar and cotton, and the treasurers' plans in those words.
+      - The ʿulamāʾ's silence.
+questions:
+  - The Ottomans now hold a claim to conquer one of our provinces (the save gives only its number). Do you see which one in the game?
+  - Have al-Yūsufiyya and the Cape colony (al-Rajāʾ) been renamed in the game yet?
+  - When you carve the south into a ṭāʾifa (or two), shall I propose names? Apulia and Calabria have good old Arabic names to draw on.
