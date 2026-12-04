@@ -42,3 +42,66 @@ umy_possible_envoy = {
 	is_ruler = no
 	dynasty ?= ROOT.ruler.dynasty
 }
+
+##############################################################################
+# Slice 2: people found by role (DESIGN.md §4). ROOT is the scheming country.
+##############################################################################
+
+# A newborn of both houses: father of our dynasty, mother of the target ruler's dynasty.
+umy_is_two_houses_child = {
+	is_alive = yes
+	age_in_years < 1
+	father ?= { dynasty ?= ROOT.ruler.dynasty }
+	mother ?= { dynasty ?= ROOT.var:umy_target.ruler.dynasty }
+}
+
+umy_has_two_houses_child = {
+	any_character = { umy_is_two_houses_child = yes }
+}
+
+# A daughter of the target's ruling dynasty married into ours (Tudert, or whoever comes after her).
+umy_is_marinid_bride = {
+	is_alive = yes
+	is_female = yes
+	dynasty ?= ROOT.var:umy_target.ruler.dynasty
+	any_spouse = { dynasty ?= ROOT.ruler.dynasty }
+}
+
+umy_has_marinid_bride = {
+	any_character = { umy_is_marinid_bride = yes }
+}
+
+# A grown son of the target's ruler who is not his heir.
+umy_is_marinid_prince = {
+	is_alive = yes
+	is_adult = yes
+	is_female = no
+	is_ruler = no
+	is_heir = no
+}
+
+umy_has_marinid_prince = {
+	var:umy_target = {
+		ruler ?= { any_child = { umy_is_marinid_prince = yes } }
+	}
+}
+
+# A woman of our dynasty at the Ottoman court (Shams, or whoever comes after her).
+umy_has_sister_in_constantinople = {
+	country_exists = c:TUR
+	c:TUR = {
+		any_character = {
+			is_alive = yes
+			is_female = yes
+			dynasty ?= ROOT.ruler.dynasty
+		}
+	}
+}
+
+# The target's tribes are unhappy below $value$ (0-1).
+umy_target_tribes_below = {
+	var:umy_target = {
+		country_has_estate = estate_type:tribes_estate
+		estate_satisfaction = { estate_type = estate_type:tribes_estate value < $value$ }
+	}
+}

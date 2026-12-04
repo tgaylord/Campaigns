@@ -46,7 +46,8 @@
  # Events
  # ---------------------------------------------------------------------------
  umy.1.title: "The Map on the Wall"
- umy.1.desc: "For twenty-six years the jurists' map of the Umayyad borders has hung in the hall of the dīwān, since [umy_emperor.GetName]'s father called it a sword that does not leave the scabbard. Today the Emperor stood before it for most of an afternoon.\n\nAt the wedding feast he had toasted his Marīnid granddaughter-in-law by reciting her descent from Yūsuf I, and his own, and the Ḥafṣid sultan's, and lost count on his fingers while the hall laughed with him. One grandfather, he said, and three crowns. The Marīnid envoys did not laugh.\n\nNow the court waits to hear whether it was a joke."
+ umy.1.desc.buffoon: "Since 1447 the jurists' map of the Umayyad borders has hung in the hall of the dīwān, a sword, an heir of the house once said, that does not leave the scabbard. Today [umy_emperor.GetName] stood before it for most of an afternoon.\n\nAt the last wedding feast he had toasted a Marīnid bride by reciting her descent from Yūsuf I, and his own, and the Ḥafṣid sultan's, and lost count on his fingers while the hall laughed with him. One grandfather, he said, and three crowns. The Marīnid envoys did not laugh.\n\nNow the court waits to hear whether it was a joke."
+ umy.1.desc.plain: "Since 1447 the jurists' map of the Umayyad borders has hung in the hall of the dīwān, a sword, an heir of the house once said, that does not leave the scabbard. Today [umy_emperor.GetName] stood before it for most of an afternoon.\n\nThe sultans of Fās and Tūnis descend from Yūsuf I as surely as the Naṣrids do. One grandfather, the young umarāʾ say, and three crowns. The court waits to hear what the Emperor will say."
  umy.1.a: "Take it down. Carry it to my rooms."
  umy.1.b: "Leave it on the wall."
 
@@ -116,7 +117,7 @@
  # War
  # ---------------------------------------------------------------------------
  cb_umy_two_shores: "The Crown of the Two Shores"
- cb_umy_two_shores_desc: "The sultan has refused the bayʿa his own notables were ready to swear. The crown of [TARGET_COUNTRY.GetName] belongs to the house of Yūsuf I, and we will take it whole."
+ cb_umy_two_shores_desc: "The sultan has refused the bayʿa his own notables were ready to swear. His crown belongs to the house of Yūsuf I, and we will take it whole."
  war_goal_umy_take_the_throne: "Take the Throne"
  war_goal_umy_take_the_throne_desc: "[war_goal|e] is to take the enemy capital and the crown with it. Conquering land costs far more than usual: this war is for the throne."
  umy_union_of_the_two_shores: "Union of the Two Shores"

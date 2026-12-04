@@ -32,3 +32,17 @@ umy_fas_defiant = {
 	global_defensive = 0.15
 	land_morale_modifier = 0.05
 }
+
+# On the target, after we arm its rebels (P-19), 2 years.
+umy_atlas_aflame = {
+	game_data = { category = country decaying = yes }
+	tribes_estate_target_satisfaction = -0.15
+	monthly_tribes_estate_rebel_growth = 0.1
+}
+
+# On us, after Fās pays our tribes to make trouble (F-3), 5 years.
+umy_gold_in_our_mountains = {
+	game_data = { category = country decaying = yes }
+	tribes_estate_target_satisfaction = -0.10
+	monthly_tribes_estate_rebel_growth = 0.05
+}

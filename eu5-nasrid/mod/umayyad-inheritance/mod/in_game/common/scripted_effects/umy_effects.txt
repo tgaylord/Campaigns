@@ -127,10 +127,271 @@ umy_compute_baya_chance = {
 		change_variable = { name = umy_baya_chance add = 15 }
 	}
 	if = {
+		limit = { has_variable = umy_atlas_bonus }
+		change_variable = { name = umy_baya_chance add = 10 }
+	}
+	if = {
 		limit = { has_variable = umy_heir_sworn_in_fas }
 		change_variable = { name = umy_baya_chance subtract = 15 }
 	}
 	clamp_variable = { name = umy_baya_chance min = 5 max = 95 }
 	set_variable = { name = umy_baya_refusal value = 100 }
 	change_variable = { name = umy_baya_refusal subtract = var:umy_baya_chance }
+}
+
+##############################################################################
+# Slice 2: saving the people the events speak of.
+##############################################################################
+
+umy_save_two_houses_child = {
+	ordered_character = {
+		limit = { umy_is_two_houses_child = yes }
+		order_by = age_in_days
+		save_scope_as = umy_two_houses_child
+	}
+}
+
+umy_save_marinid_bride = {
+	ordered_character = {
+		limit = { umy_is_marinid_bride = yes }
+		order_by = age_in_days
+		save_scope_as = umy_marinid_bride
+	}
+}
+
+umy_save_marinid_prince = {
+	var:umy_target = {
+		ruler ?= {
+			random_child = {
+				limit = { umy_is_marinid_prince = yes }
+				save_scope_as = umy_marinid_prince
+			}
+		}
+	}
+}
+
+umy_save_sister_in_constantinople = {
+	c:TUR = {
+		ordered_character = {
+			limit = {
+				is_alive = yes
+				is_female = yes
+				dynasty ?= ROOT.ruler.dynasty
+			}
+			order_by = age_in_days
+			save_scope_as = umy_sister_in_constantinople
+		}
+	}
+}
+
+##############################################################################
+# Slice 2: the paced event picker (DESIGN.md §3, A6). Called by the pulse when no
+# umy event has fired in the last 6 months. Fires the first event whose moment has come.
+##############################################################################
+umy_pre_pick_event = {
+	if = {
+		limit = {
+			NOT = { has_variable = umy_atlas_cd }
+			umy_target_tribes_below = { value = 0.3 }
+		}
+		trigger_event_non_silently = umy_pre.19
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_fas_noticed }
+			var:umy_resolve >= 40
+		}
+		trigger_event_non_silently = umy_pre.11
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_court_25 }
+			var:umy_legitimacy >= 25
+		}
+		trigger_event_non_silently = umy_pre.5
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_court_50 }
+			var:umy_legitimacy >= 50
+		}
+		trigger_event_non_silently = umy_pre.6
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_court_75 }
+			var:umy_legitimacy >= 75
+		}
+		trigger_event_non_silently = umy_pre.7
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			has_variable = umy_court_25
+			NOT = { has_variable = umy_mamluk_party_spoke }
+			country_exists = c:MAM
+		}
+		trigger_event_non_silently = umy_pre.8
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_letters_done }
+			umy_has_marinid_bride = yes
+		}
+		trigger_event_non_silently = umy_pre.14
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_abbasid_done }
+			country_exists = c:MAM
+			OR = {
+				var:umy_heat >= 60
+				has_variable = umy_caliphal_style
+			}
+		}
+		trigger_event_non_silently = umy_pre.16
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_f6_done }
+			OR = {
+				has_variable = umy_pedigree_exposed
+				has_variable = umy_caliphal_style
+			}
+		}
+		trigger_event_non_silently = umy_fas.6
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_f1_done }
+			var:umy_resolve >= 40
+			umy_has_marinid_bride = yes
+		}
+		trigger_event_non_silently = umy_fas.1
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_f5_done }
+			var:umy_resolve >= 70
+		}
+		trigger_event_non_silently = umy_fas.5
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_f4_done }
+			var:umy_resolve >= 60
+			country_exists = c:TUR
+		}
+		trigger_event_non_silently = umy_fas.4
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_f2_cd }
+			var:umy_resolve >= 50
+		}
+		trigger_event_non_silently = umy_fas.2
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_f3_cd }
+			var:umy_resolve >= 50
+			var:umy_heat >= 30
+		}
+		trigger_event_non_silently = umy_fas.3
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_jazuli_done }
+			OR = {
+				var:umy_resolve >= 50
+				umy_target_tribes_below = { value = 0.4 }
+			}
+		}
+		trigger_event_non_silently = umy_pre.17
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			has_variable = umy_forged_pedigree
+			NOT = { has_variable = umy_pedigree_exposed }
+			var:umy_heat >= 40
+		}
+		random = {
+			chance = 15
+			trigger_event_non_silently = umy_pre.15
+			set_variable = { name = umy_event_cd value = yes days = 180 }
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_seventh_son_done }
+			var:umy_resolve >= 50
+			umy_has_marinid_prince = yes
+		}
+		random = {
+			chance = 10
+			trigger_event_non_silently = umy_pre.18
+			set_variable = { name = umy_event_cd value = yes days = 180 }
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_poets_cd }
+			var:umy_heat >= 20
+		}
+		random = {
+			chance = 20
+			trigger_event_non_silently = umy_pre.13
+			set_variable = { name = umy_event_cd value = yes days = 180 }
+		}
+	}
+}
+
+# D8: when the sultan refuses, Fās calls on the Ottomans. Shown in W-1's option.
+# Likelier if Fās courted them first (F-4) and we did nothing to cool them.
+umy_ottoman_answer = {
+	if = {
+		limit = {
+			country_exists = c:TUR
+			var:umy_target = { NOT = { is_allied_with = { target = c:TUR } } }
+		}
+		random_list = {
+			50 = {
+				desc = umy_ottomans_answer_yes
+				modifier = {
+					add = 25
+					has_variable = umy_ottomans_courted
+					NOT = { has_variable = umy_ottomans_cooled }
+				}
+				modifier = {
+					add = -25
+					has_variable = umy_ottomans_cooled
+				}
+				save_scope_as = umy_abandoned_ally
+				c:TUR = {
+					break_alliance = { target = scope:umy_abandoned_ally }
+					create_alliance = { target = scope:umy_abandoned_ally.var:umy_target }
+				}
+				scope:umy_abandoned_ally = {
+					break_alliance = { target = c:TUR }
+				}
+			}
+			50 = {
+				desc = umy_ottomans_answer_no
+			}
+		}
+	}
 }

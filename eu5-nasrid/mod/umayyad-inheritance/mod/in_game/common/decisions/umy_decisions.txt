@@ -192,3 +192,52 @@ umy_demand_the_baya = {
 		}
 	}
 }
+
+# The sharīfs of Fās (P-4).
+umy_honour_the_sharifs = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		umy_in_pre_union = yes
+		NOT = { has_variable = umy_sharifs_done }
+	}
+
+	allow = {
+		umy_target_valid = yes
+		has_variable = umy_blood_done
+	}
+
+	ai_will_do = { value = 0 }
+
+	option = {
+		name = umy_honour_the_sharifs.a
+		effect = {
+			trigger_event_non_silently = umy_pre.4
+		}
+	}
+}
+
+# The debts of the Marīnid lords (P-12): the target's nobles are losing money.
+umy_lend_to_the_marinid_lords = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		umy_in_pre_union = yes
+		NOT = { has_variable = umy_creditor }
+	}
+
+	allow = {
+		umy_target_valid = yes
+		var:umy_target = { country_has_estate = estate_type:nobles_estate }
+		gold >= 500
+	}
+
+	ai_will_do = { value = 0 }
+
+	option = {
+		name = umy_lend_to_the_marinid_lords.a
+		effect = {
+			trigger_event_non_silently = umy_pre.12
+		}
+	}
+}

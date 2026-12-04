@@ -83,6 +83,32 @@ umy.0 = {
 			remove_variable = umy_envoy
 		}
 
+		# Pre-Union content (slice 2): births first, then at most one paced event every 6 months.
+		if = {
+			limit = {
+				umy_in_pre_union = yes
+				umy_target_valid = yes
+			}
+			if = {
+				limit = {
+					has_variable = umy_resolve_floor
+					var:umy_resolve < 30
+				}
+				set_variable = { name = umy_resolve value = 30 }
+			}
+			if = {
+				limit = {
+					NOT = { has_variable = umy_two_houses_done }
+					umy_has_two_houses_child = yes
+				}
+				trigger_event_non_silently = umy_pre.10
+			}
+			else_if = {
+				limit = { NOT = { has_variable = umy_event_cd } }
+				umy_pre_pick_event = yes
+			}
+		}
+
 		# The case goes stale after three years without a new source (DESIGN.md §6.4).
 		if = {
 			limit = { umy_in_pre_union = yes }
@@ -436,6 +462,10 @@ umy.21 = {
 
 	immediate = {
 		umy_save_scopes = yes
+		if = {
+			limit = { has_variable = umy_heir_sworn_in_fas }
+			remove_variable = umy_heir_sworn_in_fas
+		}
 	}
 
 	# Put the question to the new sultan now.
@@ -505,6 +535,14 @@ umy.22 = {
 ##############################################################################
 umy.23 = {
 	type = country_event
+
+	# If the moment has passed (the target became invalid in the meantime), the question is withdrawn.
+	on_trigger_fail = {
+		if = {
+			limit = { has_variable = umy_stage var:umy_stage = 2 }
+			set_variable = { name = umy_stage value = 1 }
+		}
+	}
 	title = umy.23.title
 	desc = umy.23.desc
 	outcome = neutral
@@ -555,6 +593,14 @@ umy.23 = {
 ##############################################################################
 umy.24 = {
 	type = country_event
+
+	# If the moment has passed (the target became invalid in the meantime), the question is withdrawn.
+	on_trigger_fail = {
+		if = {
+			limit = { has_variable = umy_stage var:umy_stage = 2 }
+			set_variable = { name = umy_stage value = 1 }
+		}
+	}
 	title = umy.24.title
 	desc = umy.24.desc
 	outcome = positive
@@ -589,6 +635,14 @@ umy.24 = {
 ##############################################################################
 umy.101 = {
 	type = country_event
+
+	# If the moment has passed (the target became invalid in the meantime), the question is withdrawn.
+	on_trigger_fail = {
+		if = {
+			limit = { has_variable = umy_stage var:umy_stage = 2 }
+			set_variable = { name = umy_stage value = 1 }
+		}
+	}
 	title = umy.101.title
 	desc = umy.101.desc
 	outcome = negative
@@ -609,6 +663,7 @@ umy.101 = {
 
 	option = {
 		name = umy.101.a
+		umy_ottoman_answer = yes
 		set_variable = { name = umy_stage value = 3 }
 		umy_end_alliance_with = { target = scope:umy_target }
 		add_casus_belli = {

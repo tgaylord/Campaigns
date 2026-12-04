@@ -4,7 +4,7 @@ A private mod for the Across the Pillars campaign, giving the Naṣrid bid for t
 
 The campaign runs in three phases: **Pre-Union** (the case is built), **War** (if Fās refuses) and **Post-Union** (the union is held together). This draft details Pre-Union. War and Post-Union are designed far enough that Pre-Union's state and hooks serve them.
 
-Status: draft 2.1, 4 December 2026, after Trent's decisions on D1–D12, his answers to §12 and the union spike (§10). Game 1.4.9; save of 1 August 1473. The mod stub is at `Documents\Paradox Interactive\Europa Universalis V\mod\ummayyad_inheritance` (the game's spelling of the folder; the mod id is `trent.umayyad_inheritance`).
+Status: draft 2.2, 4 December 2026. Slices 1 and 2 (all of Pre-Union, the war core, Fās striking first) are built and on the PC, untested in game (§14). Game 1.4.9; save of 1 August 1473. The mod stub is at `Documents\Paradox Interactive\Europa Universalis V\mod\ummayyad_inheritance` (the game's spelling of the folder; the mod id is `trent.umayyad_inheritance`).
 
 What changed from draft 1:
 - §1 records the decisions.
@@ -310,3 +310,29 @@ The pacing rule applies to F-events too: at most one in 6 months.
 
 1. Detail War and Post-Union now that the union is tested.
 2. Then build: the war core, then Pre-Union in slices (§11).
+
+## 14. Build status (4 December 2026, overnight)
+
+Built, linted (`src/lint.py`) and copied to the PC's mod folder. **Not yet run in the game.** The test plan is in `TESTING.md`.
+
+| Piece | Files | Status |
+|---|---|---|
+| State, pulse, role lookups | `scripted_triggers/umy_triggers.txt`, `scripted_effects/umy_effects.txt`, `on_action/umy_on_actions.txt`, `umy.0` | built |
+| Slice 1: activation, genealogists, fatwā, confederations, embassy, the bayʿa, deaths and validity | `events/umy_events.txt`, `decisions/umy_decisions.txt` | built |
+| War core: casus belli, war goal, treaty | `casus_belli/`, `wargoals/`, `peace_treaties/` | built |
+| Slice 2: the court parties, the sharīfs, debts, poets, Tudert, the pedigree, the caliph's letter, the Jazūlī lodges, the seventh son, the Atlas | `events/umy_pre_events.txt` | built |
+| Fās strikes first (F-1 to F-6), the Ottoman answer (D8) | `events/umy_fas_events.txt`, `umy_ottoman_answer` | built |
+| Localization | `src/loc_*.yml`, assembled by `src/build_loc.py` | built |
+| War-phase flavour events (W-2 onward) | | not yet |
+| Post-Union (U-2 the princes, the seventh son's vassal, U-3) | | not yet |
+| Tunis sequel; the situation (iii) | | not yet |
+
+### Where the build differs from the design
+
+- **Fās's moves are our events.** F-1 to F-6 fire for us: the text says what Fās did, and the options are our answer. Morocco's AI never has to pick anything, so the story reads the same every time.
+- **The pulse hooks `monthly_country_pulse`.** On-actions merge across files: Across the Pillars adds to the same on-action from its own file.
+- **The sharīf's daughter (P-4b) is narrative only.** No marriage is actually made.
+- **Tudert's letters (P-14) work for any Marīnid bride** of the house, found by role.
+- **P-12 (the debts) and P-4 (the sharīfs) open from decisions**, not from the pulse.
+- **Restarting the arc keeps the one-time flags.** The genealogists and the fatwā don't repeat.
+- **The two-houses child is any newborn** with a Naṣrid father and a mother of the target's ruling dynasty, so Yūsuf II, whose own mother was Marīnid, doesn't count.

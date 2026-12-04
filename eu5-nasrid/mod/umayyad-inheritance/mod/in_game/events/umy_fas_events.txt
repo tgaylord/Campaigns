@@ -1,0 +1,310 @@
+﻿namespace = umy_fas
+
+# The Umayyad Inheritance: Fās strikes first (DESIGN.md §5.5).
+# Each event tells us what Fās has done; the options are our answer.
+# Fired by the pulse through umy_pre_pick_event, at most one umy event every 6 months.
+#
+#   umy_fas.1   F-1  The Sultan Asks for His Daughter
+#   umy_fas.2   F-2  The Strait Closed to Andalusī Ships
+#   umy_fas.3   F-3  Gold for the Mountains
+#   umy_fas.4   F-4  An Embassy to Constantinople
+#   umy_fas.5   F-5  The Bayʿa of the Heir
+#   umy_fas.6   F-6  The Marīnid Counter-Claim
+
+##############################################################################
+# umy_fas.1: F-1 The Sultan Asks for His Daughter
+##############################################################################
+umy_fas.1 = {
+	type = country_event
+	title = umy_fas.1.title
+	desc = umy_fas.1.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+		umy_has_marinid_bride = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		umy_save_marinid_bride = yes
+		set_variable = umy_f1_done
+	}
+
+	# Send her home to visit her mother.
+	option = {
+		name = umy_fas.1.a
+		umy_change_resolve = { value = -10 tt = m10 }
+		umy_change_legitimacy = { value = -5 tt = m5 }
+		var:umy_target = { add_opinion = { modifier = umy_opinion_daughter_sent target = ROOT } }
+	}
+
+	# Refuse: her place is with her husband.
+	option = {
+		name = umy_fas.1.b
+		umy_change_resolve = { value = 5 tt = p5 }
+		umy_change_heat = { value = 5 tt = p5 }
+		var:umy_target = { add_opinion = { modifier = umy_opinion_daughter_kept target = ROOT } }
+	}
+
+	# Send her, with her husband beside her.
+	option = {
+		name = umy_fas.1.c
+		random_list = {
+			70 = {
+				desc = umy_fas.1.c.welcomed
+				umy_change_legitimacy = { value = 5 tt = p5 }
+				umy_change_resolve = { value = -5 tt = m5 }
+			}
+			30 = {
+				desc = umy_fas.1.c.held
+				umy_change_resolve = { value = 10 tt = p10 }
+				umy_change_heat = { value = 10 tt = p10 }
+			}
+		}
+	}
+}
+
+##############################################################################
+# umy_fas.2: F-2 The Strait Closed to Andalusī Ships
+##############################################################################
+umy_fas.2 = {
+	type = country_event
+	title = umy_fas.2.title
+	desc = umy_fas.2.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = { name = umy_f2_cd value = yes days = 3650 }
+	}
+
+	# Pay the duties through the merchants of Tangier.
+	option = {
+		name = umy_fas.2.a
+		change_gold_effect = { scale = -2 }
+	}
+
+	# Close our ports to them in turn.
+	option = {
+		name = umy_fas.2.b
+		umy_change_heat = { value = 10 tt = p10 }
+		umy_change_resolve = { value = -5 tt = m5 }
+		custom_tooltip = umy_burghers_of_fas_suffer_tt
+		var:umy_target = {
+			add_estate_satisfaction = {
+				type = estate_type:burghers_estate
+				value = estate_satisfaction_mild_penalty
+			}
+			add_opinion = { modifier = umy_opinion_ports_closed target = ROOT }
+		}
+	}
+}
+
+##############################################################################
+# umy_fas.3: F-3 Gold for the Mountains
+##############################################################################
+umy_fas.3 = {
+	type = country_event
+	title = umy_fas.3.title
+	desc = umy_fas.3.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = { name = umy_f3_cd value = yes days = 3650 }
+		add_country_modifier = { modifier = umy_gold_in_our_mountains years = 5 mode = add_and_extend }
+	}
+
+	# Hunt the sultan's agents.
+	option = {
+		name = umy_fas.3.a
+		add_stability = stability_mild_penalty
+		umy_change_heat = { value = 5 tt = p5 }
+		remove_country_modifier = umy_gold_in_our_mountains
+	}
+
+	# Pay our own tribes more than he does.
+	option = {
+		name = umy_fas.3.b
+		change_gold_effect = { scale = -1 }
+		if = {
+			limit = { country_has_estate = estate_type:tribes_estate }
+			add_estate_satisfaction = {
+				type = estate_type:tribes_estate
+				value = estate_satisfaction_mild_bonus
+			}
+		}
+	}
+}
+
+##############################################################################
+# umy_fas.4: F-4 An Embassy to Constantinople (D8, early)
+##############################################################################
+umy_fas.4 = {
+	type = country_event
+	title = umy_fas.4.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { umy_has_sister_in_constantinople = yes }
+				desc = umy_fas.4.desc.sister
+			}
+			triggered_desc = {
+				desc = umy_fas.4.desc.plain
+			}
+		}
+	}
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+		country_exists = c:TUR
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_f4_done
+		set_variable = umy_ottomans_courted
+		if = {
+			limit = { umy_has_sister_in_constantinople = yes }
+			umy_save_sister_in_constantinople = yes
+		}
+	}
+
+	# Let her speak for us at the Ottoman court.
+	option = {
+		name = umy_fas.4.a
+		trigger = { exists = scope:umy_sister_in_constantinople }
+		umy_change_resolve = { value = -5 tt = m5 }
+		set_variable = umy_ottomans_cooled
+		custom_tooltip = umy_ottomans_cooler_tt
+	}
+
+	# Send an embassy of our own.
+	option = {
+		name = umy_fas.4.b
+		change_gold_effect = { scale = -1 }
+		set_variable = umy_ottomans_cooled
+		custom_tooltip = umy_ottomans_cooler_tt
+	}
+
+	# Let the Ottomans think what they like.
+	option = {
+		name = umy_fas.4.c
+		custom_tooltip = umy_ottomans_courted_tt
+	}
+}
+
+##############################################################################
+# umy_fas.5: F-5 The Bayʿa of the Heir
+##############################################################################
+umy_fas.5 = {
+	type = country_event
+	title = umy_fas.5.title
+	desc = umy_fas.5.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_f5_done
+		set_variable = umy_heir_sworn_in_fas
+	}
+
+	# Send gifts to the heir.
+	option = {
+		name = umy_fas.5.a
+		change_gold_effect = { scale = -1 }
+		umy_change_resolve = { value = -5 tt = m5 }
+		custom_tooltip = umy_heir_sworn_tt
+	}
+
+	# It changes nothing.
+	option = {
+		name = umy_fas.5.b
+		custom_tooltip = umy_heir_sworn_tt
+	}
+}
+
+##############################################################################
+# umy_fas.6: F-6 The Marīnid Counter-Claim
+##############################################################################
+umy_fas.6 = {
+	type = country_event
+	title = umy_fas.6.title
+	desc = umy_fas.6.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_f6_done
+		set_variable = { name = umy_resolve_floor value = 30 days = 3650 }
+		umy_change_legitimacy = { value = -10 tt = m10 }
+	}
+
+	# Answer them with our own jurists.
+	option = {
+		name = umy_fas.6.a
+		change_gold_effect = { scale = -1 }
+		umy_change_legitimacy = { value = 5 tt = p5 }
+		custom_tooltip = umy_resolve_floor_tt
+	}
+
+	# Let them shout.
+	option = {
+		name = umy_fas.6.b
+		custom_tooltip = umy_resolve_floor_tt
+	}
+}

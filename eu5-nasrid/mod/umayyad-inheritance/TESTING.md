@@ -35,6 +35,27 @@ Each step names the console command that short-cuts it.
 - `error.log` (Claude can read it directly).
 - Anything that fires twice, or never.
 
+## Slice 2: the court, the Maghrib and Fās striking first
+
+Slice 2 events come from the monthly pulse, **at most one every six months** (births excepted), in a fixed order of priority. To see them quickly, fire them directly with `event`, or set the tracks with the `run` files.
+
+| Event | Fires when | Quick test |
+|---|---|---|
+| *Fās Takes Notice* (`umy_pre.11`) | resolve ≥ 40 | `run umy_test_refuse.txt`, wait a month |
+| *The Golden Century Party* (`umy_pre.5`, `.6`, `.7`) | legitimacy 25 / 50 / 75 | `run umy_test_ready.txt`, wait a few months |
+| *The Old Mamlūk Party* (`umy_pre.8`) | after the first Golden Century Party event | |
+| *Letters to Fās* (`umy_pre.14`) | Tudert is alive at our court | `event umy_pre.14` |
+| *A Letter from the ʿAbbāsid Caliph* (`umy_pre.16`) | heat ≥ 60, or the caliph's style used | |
+| *The Seventh Son* (`umy_pre.18`) | resolve ≥ 50, 10% a month | `event umy_pre.18` |
+| *The War of the Poets* (`umy_pre.13`) | heat ≥ 20, 20% a month, every 2–3 years | `event umy_pre.13` |
+| *The Atlas Rises* (`umy_pre.19`) | Morocco's tribes below 30% satisfaction | court the confederations twice |
+| *A Son of Two Houses* (`umy_pre.10`) | a baby of Saʿd and Tudert | (wait, or `give_birth` on Tudert) |
+| Fās strikes first (`umy_fas.1`–`.6`) | resolve 40–70, see `DESIGN.md` §5.5 | `event umy_fas.N` |
+
+Decisions added: **Honour the Sharīfs of Fās** and **Lend to the Marīnid Lords**.
+
+When the sultan refuses the bayʿa (`umy.101`), the option tooltip now shows the chance that the Ottomans break with us and ally with Fās (50%, 75% if Fās courted them first, 25% if we cooled them).
+
 ## The console cheat sheet
 
 The `effect` command runs script in the player's country. If the console rejects a form, try wrapping it in braces (`effect = { … }`), or put it in a file in the `run` folder and use `run file.txt`, as with the union test. Three ready-made files are in the `run` folder: `umy_test_ready.txt`, `umy_test_refuse.txt` and `umy_test_cooldowns.txt` (their source is `run/` in this folder).

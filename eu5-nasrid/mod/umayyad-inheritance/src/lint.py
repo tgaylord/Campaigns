@@ -69,7 +69,7 @@ for p, t in text.items():
 all_text = '\n'.join(text.values())
 effects = defs.get('scripted_effects', set())
 triggers = defs.get('scripted_triggers', set())
-events = {k for k in defs.get('events', set()) if re.match(r'umy\.\d+$', k)}
+events = {k for k in defs.get('events', set()) if re.match(r'umy[a-z_]*\.\d+$', k)}
 decisions = defs.get('decisions', set())
 modifiers = defs.get('static_modifiers', set())
 opinions = defs.get('biases', set())
@@ -92,7 +92,7 @@ def need_loc(key, where):
         errors.append(f'missing loc: {key} ({where})')
 
 # effects / triggers used
-for m in re.finditer(r'\b(umy_[a-z_]+)\s*=\s*(yes|no|\{)', all_text):
+for m in re.finditer(r'(?<!scope:)(?<!var:)\b(umy_[a-z_]+)\s*=\s*(yes|no|\{)', all_text):
     name = m.group(1)
     if name in effects or name in triggers or name in decisions or name in modifiers or name in opinions \
        or name in cbs or name in wargoals or name in treaties:
@@ -103,13 +103,13 @@ for m in re.finditer(r'\b(umy_[a-z_]+)\s*=\s*(yes|no|\{)', all_text):
     warnings.append(f'unknown umy_ block used: {name}')
 
 # events referenced
-for m in re.finditer(r'\b(umy\.\d+)\b', all_text):
+for m in re.finditer(r'\b(umy[a-z_]*\.\d+)\b', all_text):
     if m.group(1) not in events:
         errors.append(f'event referenced but not defined: {m.group(1)}')
 
 # event loc
 ev_text = '\n'.join(t for p, t in text.items() if p.parent.name == 'events')
-for m in re.finditer(r'\n(umy\.\d+)\s*=\s*\{', '\n' + ev_text):
+for m in re.finditer(r'\n(umy[a-z_]*\.\d+)\s*=\s*\{', '\n' + ev_text):
     eid = m.group(1)
     start = m.end(); depth = 1; j = start
     while depth:
