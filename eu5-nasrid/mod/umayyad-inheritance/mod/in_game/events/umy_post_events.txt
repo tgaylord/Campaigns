@@ -1,0 +1,378 @@
+﻿namespace = umy_post
+
+# The Umayyad Inheritance: the War phase's flavour and the Post-Union phase (DESIGN.md §6-7).
+#
+#   umy_post.2   U-2  The Princes of Fās (the deposed Marīnids; the seventh son's vassal)
+#   umy_post.3   U-3  The Second Capital
+#   umy_post.4        A Marīnid Pretender (recurring while the princes are restless)
+#   umy_post.5        The Ḥafṣids Watch (the Tunis sequel's seed, D8/D10)
+#   umy_post.9        The Two Shores Parted (the union broke)
+#   umy_post.21  W-2  The Bride's Choice (a Marīnid bride at our court when war comes)
+#   umy_post.22  W-3  The Partisan Rises (the seventh son, if we bought him)
+#   umy_post.23  W-4  The Gates of Fās
+
+##############################################################################
+# umy_post.2: U-2 The Princes of Fās
+##############################################################################
+umy_post.2 = {
+	type = country_event
+	title = umy_post.2.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { exists = scope:umy_deposed_sultan }
+				desc = umy_post.2.desc
+			}
+			triggered_desc = {
+				desc = umy_post.2.desc.no_sultan
+			}
+		}
+	}
+	outcome = neutral
+
+	trigger = {
+		var:umy_stage = 4
+		umy_target_valid = yes
+		NOT = { has_variable = umy_princes_settled }
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_princes_settled
+		if = {
+			limit = {
+				has_variable = umy_last_sultan
+				var:umy_last_sultan = { is_alive = yes is_ruler = no }
+			}
+			var:umy_last_sultan = { save_scope_as = umy_deposed_sultan }
+		}
+		if = {
+			limit = {
+				has_variable = umy_marinid_partisan
+				var:umy_marinid_partisan = { is_alive = yes is_ruler = no }
+			}
+			var:umy_marinid_partisan = { save_scope_as = umy_partisan }
+		}
+		umy_find_appanage_province = yes
+	}
+
+	# Pension them in their palaces.
+	option = {
+		name = umy_post.2.a
+		change_gold_effect = { scale = -2 }
+		set_variable = { name = umy_pretender_risk value = 10 }
+		custom_tooltip = umy_pretender_risk_low_tt
+	}
+
+	# Send them away, to Tilimsān and the coast.
+	option = {
+		name = umy_post.2.b
+		add_stability = stability_weak_bonus
+		set_variable = { name = umy_pretender_risk value = 30 }
+		custom_tooltip = umy_pretender_risk_high_tt
+	}
+
+	# Give the prince who swore to us a realm of his own.
+	option = {
+		name = umy_post.2.c
+		trigger = {
+			exists = scope:umy_partisan
+			exists = scope:umy_appanage_province
+		}
+		umy_carve_marinid_realm = { ruler = scope:umy_partisan }
+		set_variable = { name = umy_pretender_risk value = 15 }
+		custom_tooltip = umy_marinid_realm_tt
+	}
+
+	# Give the old sultan the south to rule as our man.
+	option = {
+		name = umy_post.2.d
+		trigger = {
+			NOT = { exists = scope:umy_partisan }
+			exists = scope:umy_deposed_sultan
+			exists = scope:umy_appanage_province
+		}
+		umy_carve_marinid_realm = { ruler = scope:umy_deposed_sultan }
+		set_variable = { name = umy_pretender_risk value = 20 }
+		custom_tooltip = umy_marinid_realm_tt
+	}
+}
+
+##############################################################################
+# umy_post.3: U-3 The Second Capital
+##############################################################################
+umy_post.3 = {
+	type = country_event
+	title = umy_post.3.title
+	desc = umy_post.3.desc
+	outcome = neutral
+
+	trigger = {
+		var:umy_stage = 4
+		umy_target_valid = yes
+		NOT = { has_variable = umy_second_capital_settled }
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_second_capital_settled
+	}
+
+	# The court will winter in Fās.
+	option = {
+		name = umy_post.3.a
+		var:umy_target = {
+			add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_mild_bonus }
+		}
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_mild_penalty }
+		umy_change_pretender_risk = { value = -5 tt = m5 }
+	}
+
+	# Ishbīliya is the only seat of the crown.
+	option = {
+		name = umy_post.3.b
+		var:umy_target = {
+			add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_mild_penalty }
+		}
+		umy_change_pretender_risk = { value = 5 tt = p5 }
+	}
+}
+
+##############################################################################
+# umy_post.4: A Marīnid Pretender
+##############################################################################
+umy_post.4 = {
+	type = country_event
+	title = umy_post.4.title
+	desc = umy_post.4.desc
+	outcome = negative
+
+	trigger = {
+		var:umy_stage = 4
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = { name = umy_pretender_cd value = yes days = 1825 }
+		var:umy_target = {
+			add_country_modifier = { modifier = umy_marinid_pretender years = 5 mode = add_and_extend }
+		}
+	}
+
+	# Buy him off.
+	option = {
+		name = umy_post.4.a
+		change_gold_effect = { scale = -2 }
+		umy_change_pretender_risk = { value = -10 tt = m10 }
+		var:umy_target = { remove_country_modifier = umy_marinid_pretender }
+	}
+
+	# Hunt him down.
+	option = {
+		name = umy_post.4.b
+		umy_change_pretender_risk = { value = -5 tt = m5 }
+		umy_change_heat = { value = 5 tt = p5 }
+	}
+
+	# Let the tribes sort him out.
+	option = {
+		name = umy_post.4.c
+	}
+}
+
+##############################################################################
+# umy_post.5: The Ḥafṣids Watch
+##############################################################################
+umy_post.5 = {
+	type = country_event
+	title = umy_post.5.title
+	desc = umy_post.5.desc
+	outcome = neutral
+
+	trigger = {
+		var:umy_stage = 4
+		country_exists = c:TUN
+		NOT = { has_variable = umy_hafsids_watched }
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_hafsids_watched
+		c:TUN = {
+			save_scope_as = umy_tunis
+			ruler ?= { save_scope_as = umy_hafsid_sultan }
+		}
+	}
+
+	# Reassure him: his crown is his own.
+	option = {
+		name = umy_post.5.a
+		c:TUN = { add_opinion = { modifier = umy_opinion_reassured_tunis target = ROOT } }
+		umy_change_heat = { value = -5 tt = m5 }
+	}
+
+	# Remind him that he too descends from Yūsuf I.
+	option = {
+		name = umy_post.5.b
+		set_variable = umy_tunis_next
+		custom_tooltip = umy_tunis_next_tt
+		umy_change_heat = { value = 10 tt = p10 }
+		c:TUN = { add_opinion = { modifier = umy_opinion_one_crown_talk target = ROOT } }
+	}
+}
+
+##############################################################################
+# umy_post.9: The Two Shores Parted
+##############################################################################
+umy_post.9 = {
+	type = country_event
+	title = umy_post.9.title
+	desc = umy_post.9.desc
+	outcome = negative
+
+	trigger = {
+		var:umy_stage = 4
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+	}
+
+	option = {
+		name = umy_post.9.a
+		set_variable = { name = umy_stage value = 1 }
+		set_variable = { name = umy_legitimacy value = 50 }
+		set_variable = { name = umy_resolve value = 50 }
+		custom_tooltip = umy_union_lost_tt
+	}
+}
+
+##############################################################################
+# umy_post.21: W-2 The Bride's Choice
+##############################################################################
+umy_post.21 = {
+	type = country_event
+	title = umy_post.21.title
+	desc = umy_post.21.desc
+	outcome = neutral
+
+	trigger = {
+		var:umy_stage = 3
+		umy_has_marinid_bride = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		umy_save_marinid_bride = yes
+	}
+
+	# She stays.
+	option = {
+		name = umy_post.21.a
+		add_prestige = prestige_weak_bonus
+		custom_tooltip = umy_bride_stays_tt
+	}
+
+	# Let her go home to her father.
+	option = {
+		name = umy_post.21.b
+		add_prestige = prestige_weak_penalty
+		var:umy_target = { add_opinion = { modifier = umy_opinion_daughter_sent target = ROOT } }
+	}
+}
+
+##############################################################################
+# umy_post.22: W-3 The Partisan Rises
+##############################################################################
+umy_post.22 = {
+	type = country_event
+	title = umy_post.22.title
+	desc = umy_post.22.desc
+	outcome = positive
+
+	trigger = {
+		var:umy_stage = 3
+		has_variable = umy_marinid_partisan
+		var:umy_marinid_partisan = { is_alive = yes }
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		var:umy_marinid_partisan = { save_scope_as = umy_partisan }
+		var:umy_target = {
+			add_country_modifier = { modifier = umy_partisan_revolt years = 2 mode = add_and_extend }
+		}
+	}
+
+	option = {
+		name = umy_post.22.a
+	}
+}
+
+##############################################################################
+# umy_post.23: W-4 The Gates of Fās
+##############################################################################
+umy_post.23 = {
+	type = country_event
+	title = umy_post.23.title
+	desc = umy_post.23.desc
+	outcome = positive
+
+	trigger = {
+		var:umy_stage = 3
+		umy_target_valid = yes
+		is_at_war_with = var:umy_target
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_gates_done
+	}
+
+	option = {
+		name = umy_post.23.a
+		add_prestige = prestige_mild_bonus
+		custom_tooltip = umy_offer_the_treaty_tt
+	}
+}

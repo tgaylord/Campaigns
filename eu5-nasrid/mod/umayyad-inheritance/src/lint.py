@@ -151,12 +151,12 @@ for k in re.findall(r'\bdesc\s*=\s*(umy[A-Za-z0-9_.]+)', all_text):
     need_loc(k, 'desc')
 
 # track tooltip calls
-for m in re.finditer(r'umy_change_(legitimacy|resolve|heat)\s*=\s*\{\s*value\s*=\s*(-?\d+)\s+tt\s*=\s*([pm]\d+)\s*\}', all_text):
+for m in re.finditer(r'umy_change_(legitimacy|resolve|heat|pretender_risk)\s*=\s*\{\s*value\s*=\s*(-?\d+)\s+tt\s*=\s*([pm]\d+)\s*\}', all_text):
     track, val, tt = m.groups()
     want = ('p' if int(val) > 0 else 'm') + str(abs(int(val)))
     if tt != want:
         errors.append(f'tooltip mismatch: umy_change_{track} value={val} tt={tt} (want {want})')
-    need_loc(f'umy_tt_{track}_{tt}', 'track tooltip')
+    need_loc(f'umy_tt_{track.replace("_risk","")}_{tt}', 'track tooltip')
 
 # modifiers and opinions used
 for k in re.findall(r'modifier\s*=\s*(umy_[a-z_]+)', all_text):

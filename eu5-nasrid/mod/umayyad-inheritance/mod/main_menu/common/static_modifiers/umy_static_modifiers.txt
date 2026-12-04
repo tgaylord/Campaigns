@@ -46,3 +46,17 @@ umy_gold_in_our_mountains = {
 	tribes_estate_target_satisfaction = -0.10
 	monthly_tribes_estate_rebel_growth = 0.05
 }
+
+# On the target in the union, while a Marīnid pretender is abroad, 5 years.
+umy_marinid_pretender = {
+	game_data = { category = country decaying = yes }
+	monthly_pretender_rebel_growth = 0.1
+	tribes_estate_target_satisfaction = -0.05
+}
+
+# On the target during the war, when the seventh son rises for us (W-3), 2 years.
+umy_partisan_revolt = {
+	game_data = { category = country decaying = yes }
+	monthly_pretender_rebel_growth = 0.15
+	land_morale_modifier = -0.05
+}

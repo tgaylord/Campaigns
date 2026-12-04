@@ -395,3 +395,64 @@ umy_ottoman_answer = {
 		}
 	}
 }
+
+##############################################################################
+# Post-Union (DESIGN.md §7)
+##############################################################################
+
+# The deposed princes' restlessness, 0-100: drives "A Marīnid Pretender".
+umy_change_pretender_risk = {
+	if = {
+		limit = { NOT = { has_variable = umy_pretender_risk } }
+		set_variable = { name = umy_pretender_risk value = 0 }
+	}
+	change_variable = { name = umy_pretender_risk add = $value$ }
+	clamp_variable = { name = umy_pretender_risk min = 0 max = 100 }
+	custom_tooltip = umy_tt_pretender_$tt$
+}
+
+# Finds a province of the target, away from its capital, for a Marīnid vassal realm:
+# Marrakesh if the target holds it, otherwise the target's most populous province without the capital.
+# Saved as scope:umy_appanage_province.
+umy_find_appanage_province = {
+	if = {
+		limit = {
+			location:marrakesh ?= {
+				owner = ROOT.var:umy_target
+				province = {
+					NOT = { any_location_in_province = { is_capital = yes } }
+				}
+			}
+		}
+		location:marrakesh = { province = { save_scope_as = umy_appanage_province } }
+	}
+	else = {
+		var:umy_target = {
+			ordered_owned_location = {
+				limit = {
+					is_capital = no
+					province = {
+						NOT = { any_location_in_province = { is_capital = yes } }
+					}
+				}
+				order_by = population
+				province = { save_scope_as = umy_appanage_province }
+			}
+		}
+	}
+}
+
+# Carves scope:umy_appanage_province into a vassal of the target, ruled by $ruler$.
+umy_carve_marinid_realm = {
+	scope:umy_appanage_province = {
+		create_location_country_from_province = {
+			ruler = $ruler$
+			subject_type = subject_type:vassal
+			save_scope_as = umy_marinid_realm
+		}
+	}
+	if = {
+		limit = { exists = scope:umy_marinid_realm }
+		set_variable = { name = umy_marinid_realm value = scope:umy_marinid_realm }
+	}
+}

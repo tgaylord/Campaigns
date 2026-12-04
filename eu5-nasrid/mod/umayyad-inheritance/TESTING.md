@@ -56,6 +56,19 @@ Decisions added: **Honour the Sharīfs of Fās** and **Lend to the Marīnid Lord
 
 When the sultan refuses the bayʿa (`umy.101`), the option tooltip now shows the chance that the Ottomans break with us and ally with Fās (50%, 75% if Fās courted them first, 25% if we cooled them).
 
+## Slice 3: the war and Post-Union
+
+| Event | Fires when | Quick test |
+|---|---|---|
+| *The Bride's Choice* (`umy_post.21`) | two weeks after the war for Fās begins, if a Marīnid bride is at our court | |
+| *The Partisan Rises* (`umy_post.22`) | a month after the war begins, if we bought the seventh son | |
+| *The Gates of Fās* (`umy_post.23`) | we occupy the enemy capital during the war | |
+| *The Princes of Fās* (`umy_post.2`) | 1–3 months after the union forms | Check that option c or d carves a vassal of Morocco from Marrakesh's province (or another without the capital). |
+| *The Second Capital* (`umy_post.3`) | 12 months after the union | |
+| *The Ḥafṣids Watch* (`umy_post.5`) | 24 months after the union | |
+| *A Marīnid Pretender* (`umy_post.4`) | random, more often if the princes were sent away | `event umy_post.4` |
+| *The Two Shores Parted* (`umy_post.9`) | the union breaks | |
+
 ## The console cheat sheet
 
 The `effect` command runs script in the player's country. If the console rejects a form, try wrapping it in braces (`effect = { … }`), or put it in a file in the `run` folder and use `run file.txt`, as with the union test. Three ready-made files are in the `run` folder: `umy_test_ready.txt`, `umy_test_refuse.txt` and `umy_test_cooldowns.txt` (their source is `run/` in this folder).

@@ -9,8 +9,9 @@ gen = [' # ---------------------------------------------------------------------
        ' # ---------------------------------------------------------------------------']
 names = {'legitimacy': 'The case for one crown',
          'resolve': 'The resolve of [umy_target.GetName]',
-         'heat': "The court's talk of one crown"}
-good = {'legitimacy': True, 'resolve': False, 'heat': False}
+         'heat': "The court's talk of one crown",
+         'pretender': "The restlessness of the Marīnid princes"}
+good = {'legitimacy': True, 'resolve': False, 'heat': False, 'pretender': False}
 for k, label in names.items():
     for n in range(1, 31):
         for sign in 'pm':

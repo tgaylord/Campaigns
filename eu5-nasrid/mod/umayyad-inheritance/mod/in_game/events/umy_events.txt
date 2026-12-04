@@ -109,6 +109,54 @@ umy.0 = {
 			}
 		}
 
+		# Post-Union: the union holds, the princes stir, Tunis watches.
+		if = {
+			limit = { var:umy_stage = 4 }
+			if = {
+				limit = {
+					OR = {
+						NOT = { country_exists = var:umy_target }
+						NOT = { in_union_with = var:umy_target }
+					}
+				}
+				trigger_event_non_silently = umy_post.9
+			}
+			else = {
+				change_variable = { name = umy_union_months add = 1 }
+				if = {
+					limit = {
+						var:umy_union_months >= 12
+						NOT = { has_variable = umy_second_capital_settled }
+					}
+					trigger_event_non_silently = umy_post.3
+				}
+				else_if = {
+					limit = {
+						var:umy_union_months >= 24
+						NOT = { has_variable = umy_hafsids_watched }
+						country_exists = c:TUN
+					}
+					trigger_event_non_silently = umy_post.5
+				}
+				else_if = {
+					limit = {
+						has_variable = umy_pretender_risk
+						var:umy_pretender_risk >= 30
+						NOT = { has_variable = umy_pretender_cd }
+					}
+					random = { chance = 3 trigger_event_non_silently = umy_post.4 }
+				}
+				else_if = {
+					limit = {
+						has_variable = umy_pretender_risk
+						var:umy_pretender_risk >= 10
+						NOT = { has_variable = umy_pretender_cd }
+					}
+					random = { chance = 1 trigger_event_non_silently = umy_post.4 }
+				}
+			}
+		}
+
 		# The case goes stale after three years without a new source (DESIGN.md §6.4).
 		if = {
 			limit = { umy_in_pre_union = yes }
@@ -132,7 +180,28 @@ umy.0 = {
 			}
 			if = {
 				limit = { is_at_war_with = var:umy_target }
-				set_variable = umy_war_started
+				if = {
+					limit = { NOT = { has_variable = umy_war_started } }
+					set_variable = umy_war_started
+					if = {
+						limit = { umy_has_marinid_bride = yes }
+						trigger_event_non_silently = { id = umy_post.21 days = 14 }
+					}
+					if = {
+						limit = {
+							has_variable = umy_marinid_partisan
+							var:umy_marinid_partisan = { is_alive = yes }
+						}
+						trigger_event_non_silently = { id = umy_post.22 days = 30 }
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_variable = umy_gates_done }
+						var:umy_target = { capital ?= { controller = ROOT } }
+					}
+					trigger_event_non_silently = umy_post.23
+				}
 			}
 			else_if = {
 				limit = {
@@ -767,5 +836,7 @@ umy.201 = {
 			limit = { has_variable = umy_war_started }
 			remove_variable = umy_war_started
 		}
+		set_variable = { name = umy_union_months value = 0 }
+		hidden_effect = { trigger_event_non_silently = { id = umy_post.2 days = { 30 90 } } }
 	}
 }

@@ -4,7 +4,7 @@ A private mod for the Across the Pillars campaign, giving the Naṣrid bid for t
 
 The campaign runs in three phases: **Pre-Union** (the case is built), **War** (if Fās refuses) and **Post-Union** (the union is held together). This draft details Pre-Union. War and Post-Union are designed far enough that Pre-Union's state and hooks serve them.
 
-Status: draft 2.2, 4 December 2026. Slices 1 and 2 (all of Pre-Union, the war core, Fās striking first) are built and on the PC, untested in game (§14). Game 1.4.9; save of 1 August 1473. The mod stub is at `Documents\Paradox Interactive\Europa Universalis V\mod\ummayyad_inheritance` (the game's spelling of the folder; the mod id is `trent.umayyad_inheritance`).
+Status: draft 2.3, 4 December 2026. Slices 1 to 3 (Pre-Union, the war, Fās striking first, Post-Union) are built and on the PC, untested in game (§14). Game 1.4.9; save of 1 August 1473. The mod stub is at `Documents\Paradox Interactive\Europa Universalis V\mod\ummayyad_inheritance` (the game's spelling of the folder; the mod id is `trent.umayyad_inheritance`).
 
 What changed from draft 1:
 - §1 records the decisions.
@@ -323,9 +323,9 @@ Built, linted (`src/lint.py`) and copied to the PC's mod folder. **Not yet run i
 | Slice 2: the court parties, the sharīfs, debts, poets, Tudert, the pedigree, the caliph's letter, the Jazūlī lodges, the seventh son, the Atlas | `events/umy_pre_events.txt` | built |
 | Fās strikes first (F-1 to F-6), the Ottoman answer (D8) | `events/umy_fas_events.txt`, `umy_ottoman_answer` | built |
 | Localization | `src/loc_*.yml`, assembled by `src/build_loc.py` | built |
-| War-phase flavour events (W-2 onward) | | not yet |
-| Post-Union (U-2 the princes, the seventh son's vassal, U-3) | | not yet |
-| Tunis sequel; the situation (iii) | | not yet |
+| Slice 3: the war's flavour (the bride's choice, the partisan rises, the gates of Fās) | `events/umy_post_events.txt` | built |
+| Slice 3: Post-Union (the princes and the Marīnid vassal realm, the second capital, pretenders, the Ḥafṣids watch, the union lost) | `events/umy_post_events.txt` | built |
+| Tunis sequel; the situation (iii) | | designed in §15 and §16, not built |
 
 ### Where the build differs from the design
 
@@ -335,4 +335,7 @@ Built, linted (`src/lint.py`) and copied to the PC's mod folder. **Not yet run i
 - **Tudert's letters (P-14) work for any Marīnid bride** of the house, found by role.
 - **P-12 (the debts) and P-4 (the sharīfs) open from decisions**, not from the pulse.
 - **Restarting the arc keeps the one-time flags.** The genealogists and the fatwā don't repeat.
+- **The Marīnid vassal realm (U-2)** is carved from Marrakesh's province if Morocco holds it and it doesn't contain the capital, otherwise from Morocco's most populous province without the capital. It is a `vassal` of Morocco, so it sits inside the union. It goes to the seventh son if we bought him, otherwise it can go to the deposed sultan himself.
+- **Pretenders** are driven by a fourth track, `umy_pretender_risk`, set by how the princes were treated in U-2.
+- **The union lost** (it breaks, or Morocco leaves it) restarts Pre-Union with the case at 50 and resolve at 50.
 - **The two-houses child is any newborn** with a Naṣrid father and a mother of the target's ruling dynasty, so Yūsuf II, whose own mother was Marīnid, doesn't count.
