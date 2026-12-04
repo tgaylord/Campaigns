@@ -126,7 +126,7 @@
  war_goal_umy_take_the_throne_desc: "[war_goal|e] is to take the enemy capital and the crown with it. Conquering land costs far more than usual: this war is for the throne."
  umy_union_of_the_two_shores: "Union of the Two Shores"
  umy_union_of_the_two_shores_desc: "The crown of the defeated sultan passes to our ruler, and the two shores of the Strait are joined in one union under us."
- umy_union_of_the_two_shores_entry: "Join the Crown of [TARGET_COUNTRY.GetNameWithNoTooltip]"
+ umy_union_of_the_two_shores_entry: "The Union of the Two Shores with [TARGET_COUNTRY.GetNameWithNoTooltip]"
  umy_union_of_the_two_shores_entry_short: "$umy_union_of_the_two_shores_entry$"
 
  # ---------------------------------------------------------------------------
