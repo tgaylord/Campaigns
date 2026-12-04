@@ -14,6 +14,27 @@ stats:
   adm: 58
   dip: 97
   mil: 81
+drives:
+  - from: '1471-11-27'
+    text: >-
+      Fights where only oars can move: catches Róbert's galleys off Talamone on a sea too calm for sails, forty-
+      four against nineteen.
+    by: chronicle
+    source: Of the Galleys off Talamone
+  - from: '1471-12-29'
+    text: >-
+      Takes his galleys in under the carracks' guns at Spartivento; when the Emperor sends him a robe of honour,
+      he writes back that it belongs to the oarsmen.
+    by: chronicle
+    source: Of the Sea Without Sails
+ties:
+  - with: yusuf-ibn-ismail-ibn-muhammad
+    kind: patron
+    from: '1471-11-27'
+    text: >-
+      His cousin the Emperor, once the realm's admiral himself, who sends him robes of honour and pensions for his
+      victories.
+    by: chronicle
 note: >-
   Son of Prince Aḥmad by Dīma, born at Ishbīliya on 14 August 1433. One of the nine grandchildren born to the
   Emperor Muḥammad in the first years of his reign. A prodigy as a child. (save of 11 June 1442)

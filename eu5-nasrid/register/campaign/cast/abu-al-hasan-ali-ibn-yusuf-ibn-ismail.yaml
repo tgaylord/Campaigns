@@ -12,6 +12,31 @@ stats:
   adm: 67
   dip: 41
   mil: 59
+drives:
+  - from: '1471-11-22'
+    text: >-
+      Holds Jaysh al-Arak at Balarm at twenty-nine: the Emperor's son, set beside the pretender for the war on
+      Naples.
+    by: chronicle
+    source: Of the Galleys off Talamone
+  - from: '1472-09-30'
+    text: Races his great-uncle Yūsuf for every hill town in Calabria, and never once asks him for help.
+    by: chronicle
+    source: Of Calabria
+  - from: '1472-12-15'
+    text: >-
+      Will not ruin the horse in the mountains for eight thousand starving men; if they wish to starve at Sulmona
+      all winter, so be it.
+    by: chronicle
+    source: Of the Mountains of Sulmona
+ties:
+  - with: yusuf-ibn-muhammad-ibn-ismail
+    kind: rival
+    from: '1471-11-22'
+    text: >-
+      His great-uncle the pretender, at the head of the other army: they race each other for every town in
+      Calabria and for Melfi, and neither asks the other for help.
+    by: chronicle
 note: >-
   First son of Prince Yūsuf, the admiral, by Muʾmina bint Muṣliḥ al-Dīn; born at Gharnāṭa on 9 October 1442,
   third in line after his grandfather the heir and his father. Shrewd as a child. (autosave of 1 February

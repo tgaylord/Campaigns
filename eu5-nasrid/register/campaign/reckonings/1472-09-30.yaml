@@ -139,6 +139,7 @@ beats:
       - yusuf-ibn-muhammad-ibn-ismail
     threads:
       - house
+      - yusufs-claim
     from:
       - save
     cite: save of 30 September 1472
@@ -165,6 +166,7 @@ beats:
       - yusuf-ibn-muhammad-ibn-ismail
     threads:
       - war-for-naples
+      - yusufs-claim
     from:
       - save
     cite: save of 30 September 1472

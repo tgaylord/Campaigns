@@ -35,6 +35,7 @@ beats:
       - abu-al-hasan-ali-ibn-yusuf-ibn-ismail
     threads:
       - war-for-naples
+      - yusufs-claim
     from:
       - seen
       - told

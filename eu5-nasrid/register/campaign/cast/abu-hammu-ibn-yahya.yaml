@@ -8,6 +8,19 @@ roles:
 traits:
   - tax_optimizer
   - well_connected
+drives:
+  - from: '1473-07-08'
+    text: Has seven sons and a well-kept treasury, and will not give up the throne of Fās for a toast.
+    by: chronicle
+    source: Of the Map on the Wall
+ties:
+  - with: yusuf-ibn-ismail-ibn-muhammad
+    kind: kin
+    from: '1473-07-08'
+    text: >-
+      First cousin of the Emperor, the son of his mother's brother, and father-in-law of his grandson Saʿd: the
+      man whose crown the Emperor means to have whole.
+    by: chronicle
 note: >-
   Sultan of the Marīnids of Fās from 9 July 1469, son of the sultan Yaḥyā and so a first cousin of the Emperor
   Yūsuf II, whose mother Tella was Yaḥyā's sister; through his great-grandmother Jadīla bint Yūsuf he descends

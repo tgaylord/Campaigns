@@ -10,6 +10,17 @@ stats:
   adm: 79
   dip: 76
   mil: 47
+drives:
+  - from: '1466-08-01'
+    text: Named heir at twenty-seven, by every account the ablest of the family.
+    by: chronicle
+    source: Of the Death of Ismāʿīl
+  - from: '1473-07-08'
+    text: >-
+      Has his grandfather's silver tongue and spends it after his father's: he passes the night of the toast to
+      three crowns assuring the Marīnid envoys it was a joke.
+    by: chronicle
+    source: Of the Map on the Wall
 note: >-
   Eldest son of the Emperor Yūsuf II by Muʾmina bint Muṣliḥ al-Dīn; heir from his father's accession on
   1 August 1466, at twenty-seven (save of 31 August 1466).

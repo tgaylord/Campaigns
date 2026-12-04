@@ -6,6 +6,19 @@ born: '1457-07-03'
 father: ismail-ibn-yusuf-ibn-ismail
 roles:
   - eldest son of the heir Ismāʿīl
+drives:
+  - from: '1473-07-08'
+    text: >-
+      Married four times at sixteen, every bride older than he and every one chosen with the map open on the
+      table.
+    by: chronicle
+    source: Of the Four Brides
+ties:
+  - with: abu-hammu-ibn-yahya
+    kind: kin
+    from: '1473-07-08'
+    text: His father-in-law, the Marīnid sultan, by Tudert.
+    by: chronicle
 note: >-
   Eldest son of the heir Ismāʿīl by his wife Fāṭima, and grandson of the Emperor Yūsuf II. On 8 July 1473, just
   sixteen, he was married four times in one season: to Tudert, daughter of the Marīnid sultan Abū Ḥammū of

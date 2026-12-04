@@ -9,6 +9,29 @@ stats:
   adm: 42
   dip: 1
   mil: 73
+drives:
+  - from: '1469-11-10'
+    text: >-
+      A soldier of thirty-two with little to say, given the Quivira column by its survivors: the work is bigger
+      than any one man.
+    by: chronicle
+    source: Of the Plains
+  - from: '1470-02-19'
+    text: >-
+      Follows the tale of a golden city by halting to hunt and buying brandy for the men with the best stories: he
+      feeds his men and listens.
+    by: chronicle
+    source: Of the Plains
+  - from: '1472-12-31'
+    text: When the country will not feed the column, he buys supplies at any price rather than halt.
+    by: trent
+    source: Trent's choice on the screen of 31 December 1472
+ties:
+  - with: abd-al-jalil-al-qubbasi
+    kind: bond
+    from: '1469-11-10'
+    text: 'Inherits the old explorer''s column on the plains after he dies at Chawasha, and keeps the guide he chose.'
+    by: chronicle
 note: >-
   An Andalusī Sunni explorer, a soldier with no gift for words. Second in the search for Quivira; when ʿAbd
   al-Jalīl al-Qubbāṣī died at Chawasha on 10 November 1469 the survivors gave him the command without waiting

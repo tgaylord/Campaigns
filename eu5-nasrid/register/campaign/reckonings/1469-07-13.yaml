@@ -105,6 +105,52 @@ beats:
     detail:
       the viceroyalty: 22 towns, 50,600 people
       the subsidy: 10 gold a month, to grow with the colony's need (Trent)
+  - id: 1466-10-16-children-of-the-house
+    'on': '1466-10-16'
+    kind: birth
+    minor: true
+    what: >-
+      Ten children are born to the house in two and a half years: grandchildren of the Emperor by his sons
+      Fārūq, Abū al-Ḥasan ʿAlī and Saʿd and his daughter ʿĀʾisha; children of his brother Aḥmad and his sister
+      Lubnā; a daughter to the admiral Yūsuf ibn Aḥmad and the Emperor's sister Umm al-Fatḥ; and children to the
+      lords of Liyūn and Banbalūna
+    who:
+      - faruq-ibn-yusuf-ibn-ismail
+      - abu-al-hasan-ali-ibn-yusuf-ibn-ismail
+      - saad-ibn-yusuf-ibn-ismail
+      - aisha-bint-yusuf-ibn-ismail-ibn-muhammad
+      - ahmad-ibn-ismail-ibn-muhammad
+      - lubna-bint-ismail-ibn-muhammad
+      - yusuf-ibn-ahmad-ibn-muhammad
+      - umm-al-fath-bint-ismail-ibn-muhammad
+      - saad-ibn-ahmad-ibn-ismail
+      - saad-ibn-ali-of-banbaluna
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 13 July 1469
+    detail:
+      the births: >-
+        Yūsuf (to Saʿd of Liyūn), 16 October 1466; Ismāʿīl (to Aḥmad), 29 March 1467; Ismāʿīl (to ʿĀʾisha),
+        5 July 1467; Abū al-Ḥasan ʿAlī (to Saʿd of Banbalūna), 19 August 1467; Maryam (to Fārūq), 16 March 1468;
+        Zenobia (to Saʿd of Liyūn), 15 June 1468; Shams (to Lubnā), 2 July 1468; Muḥammad (to Abū al-Ḥasan
+        ʿAlī), 15 August 1468; Shams (to Saʿd), 13 November 1468; Jadīla (to the admiral and Umm al-Fatḥ),
+        5 February 1469
+  - id: 1467-12-01-a-son-for-the-heir
+    'on': '1467-12-01'
+    kind: birth
+    minor: true
+    what: >-
+      A fifth son, Aḥmad, is born to the heir Ismāʿīl by his wife Fāṭima, the mother of his eldest, Saʿd
+    who:
+      - ismail-ibn-yusuf-ibn-ismail
+      - saad-ibn-ismail-ibn-yusuf
+    threads:
+      - house
+    from:
+      - save
+    cite: save of 13 July 1469
   - id: 1468-05-13-the-embargoes-return
     'on': '1468-05-13'
     kind: world
@@ -172,6 +218,8 @@ beats:
       gathered beneath a single throne, faithful and dhimmī alike answering to the house of Naṣr
     who:
       - yusuf-ibn-ismail-ibn-muhammad
+    threads:
+      - umayyad-claim
     where:
       - ishbiliyya
     from:
@@ -207,6 +255,7 @@ beats:
       guide who promised only grass
     who:
       - abd-al-jalil-al-qubbasi
+      - abd-al-aziz-shayban
     threads:
       - voyages
     from:
