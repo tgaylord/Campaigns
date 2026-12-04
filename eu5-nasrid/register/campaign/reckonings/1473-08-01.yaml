@@ -66,7 +66,7 @@ beats:
     kind: marriage
     what: >-
       Saʿd, sixteen, eldest son of the heir Ismāʿīl, is married to Tudert, daughter of the Marīnid sultan; to
-      Sabāʾ, sister of Süleyman of the Ottomans; and to two Naṣrid cousins, ʿĀʾisha and Zaynab. The same season
+      Sheba, sister of Süleyman of the Ottomans; and to two Naṣrid cousins, ʿĀʾisha and Zenobia. The same season
       his sister Shams, sixteen, marries Süleyman and goes to the Ottoman court
     who:
       - saad-ibn-ismail-ibn-yusuf
@@ -80,9 +80,9 @@ beats:
     cite: save of 1 August 1473; Trent's account
     detail:
       Tudert: born 1452, daughter of the sultan Abū Ḥammū of Morocco, Marīnid
-      Sabāʾ: born 1453, daughter of Muṣṭafā and sister of Süleyman, Ottoman
+      Sheba: born 1453, daughter of Muṣṭafā and sister of Süleyman, Ottoman
       ʿĀʾisha: born 1452, daughter of Ismāʿīl ibn Muḥammad, Naṣrid
-      Zaynab: born 1451, daughter of Saʿd ibn Aḥmad, Naṣrid
+      Zenobia: born 1451, daughter of Saʿd ibn Aḥmad, Naṣrid
       new royal marriages: with Morocco and with the Ottomans, both from 8 July
   - id: 1473-07-30-hungary-and-croatia-pay
     'on': '1473-07-30'
@@ -211,7 +211,7 @@ tellings:
     text: |
       In Ṣafar 878 the heir's household gave the court a wedding season it talked of for years. [Saʿd](person:saad-ibn-ismail-ibn-yusuf), eldest son of the heir [Ismāʿīl](person:ismail-ibn-yusuf-ibn-ismail), had turned sixteen in the spring; by the end of the summer he had four wives, every one of them older than he was, and every one chosen with the map open on the table.
 
-      The first was Tudert, daughter of the Marīnid sultan Abū Ḥammū, a Berber name from the Atlas that the ladies of the palace learned to pronounce. Her father's house had twice fought Granada for the Strait and lost; her marriage sealed the peace with Fez that had made the Italian war possible, and Morocco's armies were outside Rome while the wedding was being sung. The second was Sabāʾ, sister of Süleyman of the Ottomans, who came west with a household of her own. The other two were cousins, ʿĀʾisha bint Ismāʿīl and Zaynab bint Saʿd, granddaughters of two of the old princes of the house, so that whatever came of the foreign marriages the next generation of Naṣrids would be Naṣrid on both sides.
+      The first was Tudert, daughter of the Marīnid sultan Abū Ḥammū, a Berber name from the Atlas that the ladies of the palace learned to pronounce. Her father's house had twice fought Granada for the Strait and lost; her marriage sealed the peace with Fez that had made the Italian war possible, and Morocco's armies were outside Rome while the wedding was being sung. The second was Sheba, sister of Süleyman of the Ottomans, who came west with a household of her own. The other two were cousins, ʿĀʾisha bint Ismāʿīl and Zenobia bint Saʿd, granddaughters of two of the old princes of the house, so that whatever came of the foreign marriages the next generation of Naṣrids would be Naṣrid on both sides.
 
       In the same weeks the traffic ran the other way. [Shams](person:shams-bint-ismail-ibn-yusuf), Saʿd's sister, betrothed to Süleyman at twelve, was sixteen now, and she went east to marry him. A sister went to Constantinople and a sister of the Ottoman heir came to Ishbīliya; the clerks of the dīwān, who liked their ledgers to balance, called it the best exchange of the year. The ʿulamāʾ, asked whether a boy of sixteen could keep four wives with justice, gave the answer the Book gives. Saʿd's grandmother is said to have given a shorter one.
 
@@ -222,7 +222,6 @@ tellings:
       **From Trent's account.** "There were several marriages, most importantly concerning the eldest son of crown prince Ismāʿīl, Saʿd, to two Naṣrids, a Turk and a Marīnid."
 
       **Invented colour.**
-      - Sheba rendered Sabāʾ and Zenobia rendered Zaynab, in the court's usage.
       - The dates of the four weddings, all set in one season (the save dates only the royal marriages).
       - The peace with Fez as the reason for the Marīnid match; the households; the clerks' joke; the ʿulamāʾ and the grandmother.
   - id: 0877-12-17-of-the-horizon-and-kabinda

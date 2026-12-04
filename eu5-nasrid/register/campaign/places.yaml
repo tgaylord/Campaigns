@@ -939,7 +939,8 @@
   game: AAA56
   naming:
     status: approved
-    note: Founded 1 May 1471 (Trent dates it 2 May); to be renamed in the game.
+    inGame: true
+    note: Founded 1 May 1471 (Trent dates it 2 May).
     how: new
     language: arabic
     gameName: the Cape
@@ -1083,7 +1084,8 @@
   game: AAA95
   naming:
     status: approved
-    note: Founded 1 April 1473; to be renamed in the game.
+    inGame: true
+    note: Founded 1 April 1473.
     how: honour
     after: yusuf-ibn-ismail-ibn-muhammad
     language: arabic
