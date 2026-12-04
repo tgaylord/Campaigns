@@ -15,6 +15,7 @@ export type Data = {
   warmaps: Record<string, { before: WarSide; after: WarSide; open: boolean }>; shapes: string[]; land: string;
   neighbours: Record<string, [string, number, number, number][]>; mosaic: { towns: number[][]; frames: Record<string, number[]> };
   map: { view: number[]; labels: Record<string, string>; realms: { t: string; d: string; c: number[]; role: string }[] } | null;
+  inset: { title: string; say: string; view: number[]; coast: string; outlines: Record<string, { o: number; s: number; n: [string, number, number, number][] } | null> } | null;
 };
 export const D = raw as unknown as Data;
 export const { campaign, cast, threads, reckonings, beats, tellings } = D;

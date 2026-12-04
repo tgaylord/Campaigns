@@ -141,6 +141,34 @@ const warOf = (b: Beat) => (b.threads ?? []).map((t) => threadById.get(t)).find(
 const liveWar = (b: Beat, d: string) => { const w = warOf(b); return !!w && (!w.to || w.to >= d); };
 const fade = (b: Beat, d: string) => { const w = warOf(b), since = frac(d) - frac(w?.to ?? b.on); return Math.max(0.14, 0.7 - since * 0.05); };
 
+/* the crown's lands across the Sea of Darkness: too far west for the chart, so drawn beside it once there are any */
+const insetAt = (date: string) => { const I = D.inset; if (!I) return null; const k = Object.keys(I.outlines).filter((d) => d <= date).at(-1); return k ? I.outlines[k] : null; };
+function Inset({ date, lens }: { date: string; lens: "hold" | "grew" }) {
+  const I = D.inset, x = insetAt(date);
+  if (!I || !x) return null;
+  const S = D.shapes, v = I.view, u = v[2] / 100;
+  const seen = new Set<number>();
+  const rings = lens === "grew" ? Object.entries(I.outlines).filter(([d, o]) => d <= date && o && o.o && !seen.has(o.o) && seen.add(o.o)) : [];
+  return (
+    <figure className="inset">
+      <svg className="land" viewBox={v.join(" ")} role="img" aria-label={`${I.title}, ${date.slice(0, 4)}`} preserveAspectRatio="xMidYMid slice">
+        <path className="l-land" d={I.coast} />
+        {lens === "hold" && (
+          <>
+            <path className="l-subject" d={S[x.s]} /><path className="l-ours" d={S[x.o]} />
+            {x.n.map(([n, cx, cy, sub]) => <text key={n} className={`nb${sub ? " ally" : ""}`} x={cx} y={cy} textAnchor="middle" style={{ fontSize: u * 4.2, strokeWidth: u * 0.9 }}>{n}</text>)}
+          </>
+        )}
+        {lens === "grew" && [...rings].reverse().map(([d, o]) => {
+          const t = (frac(d) - Y0) / (Y1 + 1 - Y0);
+          return <path key={d} className="ring" d={S[o!.o]} style={{ fill: `color-mix(in srgb, var(--cobalt) ${Math.round(22 + 78 * (1 - t))}%, var(--surface))` }} />;
+        })}
+      </svg>
+      <figcaption><b>{I.title}</b> {I.say}</figcaption>
+    </figure>
+  );
+}
+
 export function Atlas() {
   const { r, controls } = useScrub();
   const [lens, setLens] = useState<(typeof LENSES)[number]["id"]>("hold");
@@ -207,6 +235,7 @@ export function Atlas() {
             {lens === "hold" && <p className="map-key"><span><i className="sw l-ours" />The crown</span><span><i className="sw l-subject" />Ṭāʾifas and vassals</span><span><i className="sw l-ally" />Allies</span>{RIVALS.map((v, n) => o.r[n] && inView(o.r[n], view) ? <span key={v.name}><i className="sw" style={{ background: rivalFill(n) }} />{o.rn[n] || v.name}</span> : null)}<span>Paler land of the same colour is that power's own vassals.</span></p>}
             {lens === "grew" && <p className="map-key"><span><i className="sw ring-old" />Held since {Y0}</span><span><i className="sw ring-new" />Newly won</span></p>}
             {towns && <p className="map-key"><span><i className={`sw tile-${lens}`} />{lens === "faith" ? "All Muslim" : "All Andalusī"}</span><span><i className="sw tile-base" />None</span><span>Iberia and the near shores only</span></p>}
+            {(lens === "hold" || lens === "grew") && <Inset date={r.date} lens={lens} />}
             {lens === "blood" && <p className="map-key"><span><i className="bd won" />Won</span><span><i className="bd lost" />Lost</span><span><i className="bd even" />Unrecorded</span></p>}
           </div>
           <div className="ctl">{controls}</div>

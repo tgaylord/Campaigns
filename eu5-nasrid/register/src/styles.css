@@ -553,3 +553,9 @@ main.wrap:has(.chapter) { gap: 1.6rem; }
 }
 
 .es-mood { color: var(--ink-3); font-size: 0.9em; }
+/* the inset: the western isles, beside the main chart */
+.inset { margin: 0.4rem 0 0; display: flex; flex-direction: column; gap: 0.35rem; max-width: 24rem; }
+.inset .land { aspect-ratio: 1.39; border: 1px solid var(--rule); }
+.inset figcaption { font: 400 0.92rem/1.4 var(--sans); color: var(--ink-2); }
+.inset figcaption b { color: var(--ink); font-weight: 600; }
+.atlas-map.big .inset { grid-column: 2; }

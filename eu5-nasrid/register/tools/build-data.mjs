@@ -246,6 +246,30 @@ if (campaign.map?.names) {
       .sort((a, b) => b[1].px - a[1].px).slice(0, 16).map(([t, v]) => [campaign.map.labels?.[t] ?? tagNames[t].name, Math.round(v.c[0]), Math.round(v.c[1]), (r.map?.allies ?? []).includes(t) ? 1 : 0]);
   }
 }
+/* the inset: lands of the crown too far off for the main chart (across the Sea of Darkness), on a chart of their own.
+   Its outlines are in that chart's own frame; a reckoning gets an inset only once the crown holds something there. */
+let inset = null;
+if (campaign.map?.inset) {
+  const I = campaign.map.inset;
+  const chart = JSON.parse(fs.readFileSync(path.join(ROOT, I.chart), "utf8"));
+  const tagNames = campaign.map.names ? JSON.parse(fs.readFileSync(path.join(ROOT, campaign.map.names), "utf8")) : {};
+  const labels = { ...(campaign.map.labels ?? {}), ...(I.labels ?? {}) };
+  const outs = {};
+  for (const r of reckonings) {
+    const file = path.join(ROOT, I.realms.replace("{date}", r.date));
+    if (!fs.existsSync(file)) continue;
+    const all = JSON.parse(fs.readFileSync(file, "utf8"));
+    const ours = (r.map?.ours ?? []).filter((t) => all[t]), subs = (r.map?.subjects ?? []).filter((t) => all[t]);
+    if (!ours.length && !subs.length) { outs[r.date] = null; continue; }
+    const mine = new Set([...ours, ...subs]);
+    const join = (tags) => tags.map((t) => all[t]?.d ?? "").join("");
+    outs[r.date] = { o: shape(join(ours)), s: shape(join(subs)),
+      n: Object.entries(all).filter(([t, v]) => !ours.includes(t) && v.px >= 400 && (labels[t] || tagNames[t]?.name))
+        .map(([t, v]) => [labels[t] ?? tagNames[t].name, Math.round(v.c[0]), Math.round(v.c[1]), subs.includes(t) ? 1 : 0]) };
+  }
+  if (Object.values(outs).some(Boolean)) inset = { title: I.title, say: I.say ?? "", view: I.view, coast: chart.coast, outlines: outs };
+}
+
 /* where the realm stands among the powers, when the campaign keeps a ladder */
 if (campaign.map?.world) {
   const tagNames = JSON.parse(fs.readFileSync(path.join(ROOT, campaign.map.names), "utf8"));
@@ -276,5 +300,5 @@ if (campaign.map?.layers) {
 
 if (notes.length) console.log(notes.slice(0, 8).map((n) => "note: " + n).join("\n") + (notes.length > 8 ? `\n… and ${notes.length - 8} more notes` : ""));
 if (errors.length) { console.error(errors.map((e) => "error: " + e).join("\n")); process.exit(1); }
-fs.writeFileSync(path.join(ROOT, "src", "data.json"), JSON.stringify({ campaign, threads, cast, places, reckonings, beats, tellings, map, outlines, shapes, land, neighbours, mosaic, warmaps }));
+fs.writeFileSync(path.join(ROOT, "src", "data.json"), JSON.stringify({ campaign, threads, cast, places, reckonings, beats, tellings, map, outlines, shapes, land, neighbours, mosaic, warmaps, inset }));
 console.log(`register: ${reckonings.length} reckonings, ${beats.length} beats, ${tellings.length} tellings, ${Object.keys(cast).length} cast, ${threads.length} threads${map ? `, map of ${last.date} (${map.realms.length} realms)` : ""}`);

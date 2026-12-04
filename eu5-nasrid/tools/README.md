@@ -37,6 +37,9 @@ python3 tools/realm_names.py GAME
 python3 tools/build_map.py GAME/in_game/map_data /tmp/world.json --frame 5900,1100,10500,5000 --eps 2.5 \
   --realm-eps 4 --lite --owners data/extracted/1340-10-30.json --realms-dir data/map/world
 #    (the World chart itself is data/map/world.json, built the same way; only rebuild it if the map changes)
+#    and the western isles, drawn as the Atlas's inset "Across the Sea of Darkness" (data/map/west.json and data/map/west/)
+python3 tools/build_map.py GAME/in_game/map_data data/map/west.json --frame 3560,3100,4960,4150 --eps 1.5 \
+  --realm-eps 2 --lite --owners data/extracted/1340-10-30.json --realms-dir data/map/west
 # 6. after the events are written: place the battles
 python3 tools/battle_places.py GAME
 # 7. write data/snapshots/<date>.json, people, gazetteer, wars and events by hand from the extracted file

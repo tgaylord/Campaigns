@@ -151,6 +151,21 @@ map:
       color:
         - '#b3261e'
         - '#e0655c'
+  inset:
+    title: Across the Sea of Darkness
+    say: The viceroyalties of the western isles, on a chart of their own.
+    chart: ../data/map/west.json
+    realms: ../data/map/west/realms-{date}.json
+    view:
+      - 230
+      - 170
+      - 860
+      - 620
+    labels:
+      AAA47: Kūba
+      AAA11: Unaydilus
+      AAA95: al-Yūsufiyya
+      MAY: Maya
   layers: ../data/map/layers/{date}.json
   centroids: ../data/map/centroids.json
   labels:
