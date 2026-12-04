@@ -1080,9 +1080,10 @@
   plain: Jamaica
   arabic: اليوسفية
   kind: viceroyalty
+  game: AAA95
   naming:
     status: approved
-    note: Not yet founded; to be given this name when it is created.
+    note: Founded 1 April 1473; to be renamed in the game.
     how: honour
     after: yusuf-ibn-ismail-ibn-muhammad
     language: arabic

@@ -1,0 +1,228 @@
+date: '1473-04-02'
+title: The Captives of Naples
+summary: >-
+  From a save, Trent's screens and his account. The winter of the war for Naples. The two professional armies
+  closed on Melfi to catch King Róbert's last field army, and it slipped away into the mountains at Sulmona,
+  where the Andalusī horse would not follow. By spring al-Andalus and its allies held fifty-eight of the
+  kingdom's seventy-six towns, the Moroccans were besieging Rome, and the ṭāʾifa of Ghashkūniya and the
+  Barqans beat Róbert's general on the Adriatic. The captives taken in the south, 113,000 Neapolitans,
+  filled the ports of al-Andalus so fast that Ishbīliya itself, and Castellón, Faro and Xàtiva, ceased to be
+  counted the crown's own. Jamaica became the Viceroyalty of al-Yūsufiyya, the Emperor bought a unicorn's horn,
+  and on the plains Najīb ʿAlawī bought bread at any price.
+beats:
+  - id: 1472-11-24-the-strait-of-otranto
+    'on': '1472-11-24'
+    kind: battle
+    minor: true
+    what: >-
+      A Barqan squadron catches the last Neapolitan ships in the Strait of Otranto, while in the Balkans the
+      Mamlūks and Ottomans break Róbert's vassals at Medveda, Florina and Prilep
+    threads:
+      - war-for-naples
+    from:
+      - save
+    cite: save of 2 April 1473
+  - id: 1472-12-15-the-race-to-melfi
+    'on': '1472-12-15'
+    kind: realm
+    what: >-
+      Jaysh al-Zallāqa and Jaysh al-Arak, twenty thousand men between them, march on Melfi from two sides to
+      catch Róbert's second army, eight thousand strong and starving. It escapes north into the high mountains
+      at Sulmona, and the Andalusī cavalry will not follow: if they wish to sit up there and starve all winter,
+      so be it
+    who:
+      - yusuf-ibn-muhammad-ibn-ismail
+      - abu-al-hasan-ali-ibn-yusuf-ibn-ismail
+    threads:
+      - war-for-naples
+    from:
+      - seen
+      - told
+    cite: Trent's screens and account, December 1472
+    detail:
+      the two armies: Jaysh al-Zallāqa with 10,876 men, due at Melfi on 10 December, and Jaysh al-Arak with 9,500, due on 13 December
+      Naples' 2nd army: about 8,300 (14 regulars, the rest levies), due 15 December, out of supply
+  - id: 1472-12-31-the-country-will-not-feed-us
+    'on': '1472-12-31'
+    kind: realm
+    minor: true
+    what: >-
+      On the plains the country is drier and emptier than anyone said; the villages have hidden or burned their
+      stores, and Najīb ʿAlawī's men have been on half rations for ten days. He buys supplies at any price
+    who:
+      - najib-alawi
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screen of 31 December 1472
+    detail:
+      the cost: 267 gold
+  - id: 1473-01-01-the-captives
+    'on': '1473-01-01'
+    kind: realm
+    what: >-
+      The armies and their allies ransack the Neapolitan countryside, and the captives are shipped to al-Andalus
+      and sold in its ports. By spring 113,000 Neapolitans live in the realm as slaves, nearly one soul in fifty,
+      and Ishbīliya, Castellón, Faro and Xàtiva, their people no longer mostly the crown's own, cease to be counted
+      its heartland
+    where:
+      - ishbiliyya
+    threads:
+      - war-for-naples
+      - towns
+    from:
+      - told
+      - save
+    cite: Trent's account (December 1472 to April 1473; the day is a placeholder for the winter); save of 2 April 1473
+    detail:
+      the Neapolitans: 113,100, every one a slave; 38,500 at Castellón de la Plana, 24,800 at Faro, 20,900 at Barcelona, 17,400 at Ishbīliya, 11,400 at València
+      all the realm's slaves: about 220,000, among them 17,000 Wallachians, 16,500 Castilians, 13,900 Greeks and 12,800 Serbians
+      cores lost (between 30 September 1472 and 2 April 1473): Ishbīliya (Andalusī and accepted cultures 50%, with 51,600 Castilians), Castellón (28%), Faro (31%), Xàtiva (45%, to Greek and Balkan captives)
+      at risk: Barcelona (57%), València (64%)
+  - id: 1473-02-13-cephalonia
+    'on': '1473-02-13'
+    kind: battle
+    minor: true
+    what: The Moroccans land on Cephalonia and destroy the Achaean garrison
+    threads:
+      - war-for-naples
+    from:
+      - save
+    cite: save of 2 April 1473
+  - id: 1473-02-24-the-cabinet-of-curiosities
+    'on': '1473-02-24'
+    kind: realm
+    minor: true
+    what: >-
+      The Emperor commissions a cabinet of curiosities for the palace: strange beasts' trophies, idols of unknown
+      peoples, rare stones and shells from the far shores, and a unicorn's horn that the naturalists will one day
+      prove to be the tusk of a narwhal
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+    threads:
+      - voyages
+    from:
+      - seen
+    cite: Trent's screen of 24 February 1473
+    detail:
+      the cost: 533 gold, for 5 research progress
+  - id: 1473-03-04-charles-beaten-on-the-adriatic
+    'on': '1473-03-04'
+    kind: battle
+    what: >-
+      Róbert's general Charles, who has beaten every army sent against Naples, is beaten twice on the Adriatic
+      in a fortnight: by the Barqans at Ascoli Piceno, and by the ṭāʾifa of Ghashkūniya at Fermo. The Moroccans
+      sit down before Rome, which Róbert holds
+    threads:
+      - war-for-naples
+    from:
+      - save
+      - told
+    cite: save of 2 April 1473; Trent's account
+    detail:
+      Ascoli Piceno, 4 March: Barqa 11,900 against Charles's 8,400, Naples losing 1,700
+      Fermo, 18 March: Ghashkūniya 11,600 against 6,700, Naples losing 1,400
+      the occupation in April 1473: 58 of Naples' 76 towns held by al-Andalus and its allies
+  - id: 1473-04-01-the-viceroyalty-of-al-yusufiyya
+    'on': '1473-04-01'
+    kind: land
+    what: >-
+      Jamaica becomes the Viceroyalty of al-Yūsufiyya, named for the Emperor, with the five towns of Xaymaca
+    where:
+      - al-yusufiyya
+    threads:
+      - voyages
+    from:
+      - save
+      - told
+    cite: save of 2 April 1473; Trent's account
+tellings:
+  - id: 0877-07-14-of-the-mountains-of-sulmona
+    'on': '1472-12-15'
+    title: Of the Mountains of Sulmona
+    book: book-of-the-franks
+    verse: '57:25'
+    who:
+      - yusuf-ibn-muhammad-ibn-ismail
+      - abu-al-hasan-ali-ibn-yusuf-ibn-ismail
+    covers:
+      - 1472-11-24-the-strait-of-otranto
+      - 1472-12-15-the-race-to-melfi
+      - 1473-02-13-cephalonia
+      - 1473-03-04-charles-beaten-on-the-adriatic
+    text: |
+      In Rajab 877 the scouts brought word that King Róbert had sent his second army south to save Basilicata: eight thousand men, most of them levies with pikes and bills, a handful of men-at-arms, a battery of the new Bohemian guns, and handgunners so thinned by the march that seven companies made up one. It was making for Melfi, and it had no bread. Both Andalusī armies turned on it at once. The pretender [Yūsuf](person:yusuf-ibn-muhammad-ibn-ismail) came at Melfi from the south with Jaysh al-Zallāqa, the Emperor's son [Abū al-Ḥasan ʿAlī](person:abu-al-hasan-ali-ibn-yusuf-ibn-ismail) from the east with Jaysh al-Arak, and for a week the whole court in Ishbīliya talked of nothing but which of them would get there first.
+
+      Neither did. The Neapolitans heard them coming, turned north, and climbed into the high country at Sulmona, where the snow lay on the passes and the villages had nothing left to take. The captains asked for orders to follow. The answer came back from both camps in nearly the same words: the horse would not be ruined in the mountains for eight thousand starving men. If they wished to sit up there and starve all winter, so be it.
+
+      The war went on without them. A Barqan squadron cleared the Strait of Otranto of the last Neapolitan sail; the Mamlūks and Ottomans broke Róbert's Balkan vassals at Medveda, Florina and Prilep; in Ramaḍān the Moroccans landed on Cephalonia and destroyed its garrison. Róbert's general Charles, who had beaten every army sent at Naples for a year, was finally beaten twice in a fortnight in Shawwāl, by the Barqans at Ascoli Piceno and by the Gascons of Ghashkūniya at Fermo, the ṭāʾifa's first battle under its own banner. By the end of the winter the allies held fifty-eight of the kingdom's seventy-six towns, and the Moroccans had sat down before the walls of Rome, which had been Róbert's, and was now his only in name.
+
+      *We have already sent Our messengers with clear evidences and sent down with them the Scripture and the balance that the people may maintain their affairs in justice. And We sent down iron, wherein is great military might and benefits for the people, and so that God may make evident those who support Him and His messengers unseen. Indeed, God is Powerful and Exalted in Might.*
+    behind: |
+      **What Trent's screens and account show.** Late December 1472: Jaysh al-Zallāqa (10,876; 9 heavy infantry, 8 light cavalry, 6 auxiliary) due at Mèrfe (Melfi) on 10 December; Jaysh al-Arak (9,500) due on 13 December; Naples' 2º Esercito (about 8,300: 6 levy light infantry; regulars 2 men-at-arms, 7 handgonners at 14% strength, 1 cavalrymen, 2 houfnice, 2 supply carts) due on 15 December and unable to get food. "We're chasing down the Neapolitans while our vassals and allies ransack the countryside." "The Italians have retreated to Sulmone, a high mountain province. Our cavalry will not follow them: if they wish to sit up there and starve all winter, so be it. The Moroccans are besieging Rome itself." War banner +87% (31 December 1472), +97% (24 February 1473).
+
+      **What the save shows.** No Andalusī field battle in the winter. Strait of Otranto (24 November 1472): Barqa 8 ships against Naples 1. Medveda (24 November): the Mamlūks against a Wallachian vassal. Florina (16 December) and Prilep (6 January 1473): the Ottomans. Cephalonia (13 February 1473): Morocco 8,066 against Achaea 876. Ascoli Piceno (4 March): Barqa 11,885 beat Naples 8,404 under Charles. Fermo (18 March): Ghashkūniya 11,592 beat Naples 6,695 under Charles. Rome is owned by Naples. 58 of 76 Neapolitan towns occupied by al-Andalus.
+
+      **Invented colour.**
+      - The army's make-up read as pikes and bills, and the Bohemian guns (the screen names houfnice).
+      - The court's talk of the race; the scouts' report.
+      - The snow on the passes; the two commanders' answers "in nearly the same words" (the decision is Trent's).
+      - Fermo as Ghashkūniya's first battle under its own banner (the save records no earlier one).
+  - id: 0877-11-04-of-the-captives
+    'on': '1473-04-02'
+    title: Of the Captives
+    book: book-of-the-call
+    verse: '47:4'
+    where:
+      - ishbiliyya
+    covers:
+      - 1473-01-01-the-captives
+    text: |
+      The armies took the towns of the south, and the allies and the levies took the countryside. Behind every column that winter came the slavers' carts, and from Reggio and Bari and Taranto the ships went west full. They landed their cargoes where the buyers were, at Castellón and València and Barcelona, at Faro on the Portuguese coast and at the quays of Ishbīliya, and by the spring of 877 there were a hundred and thirteen thousand Neapolitans in the realm, every one of them in bondage: nearly one soul in every fifty. With them came Wallachians and Serbs and Greeks from the Ottoman and Mamlūk wars, until the realm held two hundred and twenty thousand slaves.
+
+      They did not spread out. In Castellón de la Plana the Neapolitans outnumbered the free people two to one; in Faro they were nearly two in three. Xàtiva filled with Greeks and Vlachs. And in Ishbīliya, where the Castilians the old wars had left behind already numbered nearly as many as the Andalusīs, seventeen thousand captives were enough to tip the scale. The clerks of the dīwān, who count a town as the crown's own only while most of its people are of the crown's own peoples, struck Ishbīliya from the list. The capital of al-Andalus was no longer, by the dīwān's own reckoning, the heart of al-Andalus.
+
+      The jurists were divided. Some said the law was plain: captives taken in a holy war were lawful property, and the crown had taken them justly. Others read the same verse and pointed to its last commands, favour or ransom, and asked when the war would lay down its burdens. The Emperor's treasurers said only that the realm had never had so many hands to work its fields after a famine, and that the clerks' list would put itself right in a generation.
+
+      *So when you meet those who disbelieve in battle, strike their necks until, when you have inflicted slaughter upon them, then secure their bonds, and either confer favour afterwards or ransom them until the war lays down its burdens. That is the command. And if God had willed, He could have taken vengeance upon them Himself, but He ordered armed struggle to test some of you by means of others. And those who are killed in the cause of God, never will He waste their deeds.*
+    behind: |
+      **What the save shows.** The save of 2 April 1473: 113,100 Neapolitans in al-Andalus, all of pop type slaves, 1.98% of 5.70 million; 38,500 at Castellón de la Plana (of 58,200), 24,800 at Faro (of 39,400), 20,900 at Barcelona (of 80,400), 17,400 at Ishbīliya (of 146,900; with 58,300 Andalusīs, 51,600 Castilians, 14,700 Sephardim), 11,400 at València (of 44,400). About 220,100 slaves in all. Cores lost since the save of 30 September 1472: Sevilla, Castellón de la Plana, Faro, Xàtiva (whose slaves are Greek, Griko, Languedocien and Wallachian). In 1.4 a location is a core only while most of its pops are of the primary or an accepted culture.
+
+      **From Trent's account.** "Nearly 80,000 Neapolitans currently reside in al-Andalus, taken as slaves" (December 1472); "we're up to 113k, nearly 2% of the population"; "so many Neapolitan slaves are filling our cities that we're actually (temporarily I hope) losing cores due to the shifting demographics".
+
+      **Invented colour.**
+      - The slavers' carts, the ports of embarkation and the sales at the quays (the save shows only where the captives are).
+      - The dīwān's list as the court's way of saying "core".
+      - The jurists' dispute, the reading of the verse and the treasurers' answer.
+  - id: 0877-09-26-of-the-unicorns-horn
+    'on': '1473-02-24'
+    title: Of the Unicorn's Horn
+    book: book-of-the-encircling-sea
+    verse: '34:13'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+      - najib-alawi
+    covers:
+      - 1472-12-31-the-country-will-not-feed-us
+      - 1473-02-24-the-cabinet-of-curiosities
+      - 1473-04-01-the-viceroyalty-of-al-yusufiyya
+    text: |
+      The ships that sailed to the edges of the world came home with more than gold. By 877 every great house in Ishbīliya had its room of wonders: the skulls of beasts no one could name, idols in wood and stone from peoples no one had heard of, shells as bright as enamel, stones that glowed in the dark, and a sea-serpent's skin that the Basque sailors swore was real. In Ramaḍān the Emperor, who had been touched by the gold caravan's riches and had developed a taste for marvels, commissioned a cabinet of curiosities for the palace, at a cost of five hundred dinars. Its centrepiece was a unicorn's horn, long, spiralled and white, bought from a Flemish dealer. The court's naturalists were delighted. A later generation of them would prove it to be the tooth of a whale from the northern ice, but nobody told the Emperor.
+
+      At the other end of the empire's reach, Najīb ʿAlawī would have traded every curiosity in the palace for a granary. The country between the plains and the city of golden walls was drier and emptier than any guide had said. The pack animals were failing, the villages had hidden their stores or burned them, and there was water in only two valleys of six. At the end of Rajab he gathered his officers in the lee of a thorn-tree, asked how far they could go without bread, did not like the answer, and bought what food there was at whatever price the villagers named.
+
+      In the same season the crown's fourth viceroyalty was proclaimed on the island of Jamaica. It took the name the court had chosen for it, [al-Yūsufiyya](place:al-yusufiyya), for the Emperor himself: his island, in the middle of the sea he ruled.
+
+      *They made for him what he willed of elevated chambers, statues, bowls like reservoirs, and stationary kettles. Work, O family of David, in gratitude. And few of My servants are grateful.*
+    behind: |
+      **What Trent's screens show.** *Cabinet of Curiosities* (24 February 1473): exploration and trade have brought curious objects; collections of trophies of strange or mythical animals, artifacts from unknown cultures, rare minerals and brightly coloured shells, visited by aristocrats and naturalists; "sometimes it turns out that the Emperor's prized unicorn horn is simply the tusk of a narwhal"; Trent chose "How very novel. Commission one immediately." (+5 research, −533 gold). *The Country Will Not Feed Us* (31 December 1472): drier and emptier than the briefings; pack animals failing; half rations for ten days; villages have hidden or burned their stores; fresh water in two valleys of six; Najīb gathers the officers in the lee of a thorn-tree; Trent chose "Buy supplies at any price." (−267 gold).
+
+      **What the save shows.** The Viceroyalty of al-Yūsufiyya (AAA95) founded on 1 April 1473 with the five towns of Xaymaca (Aguacadiba, Anaya, Guaygata, Maynoa, Yaguabo).
+
+      **Invented colour.**
+      - The rooms of wonders in the great houses; the glowing stones, the sea-serpent's skin and the Basque sailors.
+      - The Flemish dealer; the naturalists' delight; nobody telling the Emperor.
+      - Najīb not liking the answer.
+questions:
+  - Is the +100% on the war banner (May 1473) the war score? If so, what peace do you mean to take from Naples?

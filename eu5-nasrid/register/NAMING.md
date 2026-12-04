@@ -12,7 +12,7 @@ Approved names Trent has not yet typed in. Set `naming.inGame: true` on an entry
 | Name | Arabic | Level | Game's name now | Kind | Note |
 |---|---|---|---|---|---|
 | al-Rajāʾ | الرجاء | country | the Cape | viceroyalty | Founded 1 May 1471 (Trent dates it 2 May); to be renamed in the game. |
-| al-Yūsufiyya | اليوسفية | country | Jamaica | viceroyalty | Not yet founded; to be given this name when it is created. |
+| al-Yūsufiyya | اليوسفية | country | Jamaica | viceroyalty | Founded 1 April 1473; to be renamed in the game. |
 | Illes de Sobrevent | جزائر الريح | country | the Antilles | viceroyalty | Not yet founded; to be given this name when it is created. |
 
 ## Named
