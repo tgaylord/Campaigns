@@ -640,12 +640,22 @@ umy.23 = {
 		name = umy.23.a
 		random_list = {
 			0 = {
-				modifier = { add = var:umy_baya_chance }
+				modifier = {
+					add = {
+						value = 0
+						if = { limit = { has_variable = umy_baya_chance } add = var:umy_baya_chance }
+					}
+				}
 				desc = umy.23.success
 				hidden_effect = { trigger_event_non_silently = { id = umy.24 days = 7 } }
 			}
 			0 = {
-				modifier = { add = var:umy_baya_refusal }
+				modifier = {
+					add = {
+						value = 0
+						if = { limit = { has_variable = umy_baya_refusal } add = var:umy_baya_refusal }
+					}
+				}
 				desc = umy.23.failure
 				hidden_effect = { trigger_event_non_silently = { id = umy.101 days = 7 } }
 			}
