@@ -328,7 +328,8 @@
  # ---------------------------------------------------------------------------
  umy_pretender_risk_low_tt: "Princes with pensions have less reason to rebel."
  umy_pretender_risk_high_tt: "Princes far from Fās are princes no one is watching."
- umy_marinid_realm_tt: "The south of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] becomes a Marīnid vassal realm within the union, its ruler bound to the crown."
+ umy_marinid_realm_tt: "A province of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] away from its capital and from Fās becomes a Marīnid vassal realm within the union, its ruler bound to the crown."
+ umy_post_4_c_tt: "The tribes will deal with him in their own time; until they do, [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] keeps #Y A Marīnid Pretender#!"
  umy_tunis_next_tt: "Tūnis is next."
  umy_union_lost_tt: "The scheme begins again; the bayʿa was sworn once, and the case for one crown stands at #Y 50#!."
  umy_bride_stays_tt: "Fās hears that its daughter chose her husband's house."
@@ -339,8 +340,8 @@
  umy_post.2.desc.no_sultan: "The Marīnid princes are alive and idle in their palaces, with nothing to do but remember that their father was a sultan. They receive visitors every day. Some of them are tribal chiefs."
  umy_post.2.a: "Pension them, and keep them close."
  umy_post.2.b: "Send them away, to Tilimsān and the coast."
- umy_post.2.c: "Give [SCOPE.sCharacter('umy_partisan').GetName] the south, as he was promised."
- umy_post.2.d: "Give [SCOPE.sCharacter('umy_deposed_sultan').GetName] the south, to rule as our man."
+ umy_post.2.c: "Give [SCOPE.sCharacter('umy_partisan').GetName] the east, the old country of the Banū Marīn, as he was promised."
+ umy_post.2.d: "Give [SCOPE.sCharacter('umy_deposed_sultan').GetName] the east, the old country of the Banū Marīn, to rule as our man."
 
  umy_post.3.title: "The Second Capital"
  umy_post.3.desc: "The umarāʾ of [SCOPE.sCountry('umy_target').GetName] ask whether the Emperor means to rule them from Ishbīliya, across the water, or whether the court will ever see the walls of Fās. The umarāʾ of al-Andalus ask the opposite question."

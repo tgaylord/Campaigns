@@ -193,6 +193,7 @@ umy_post.4 = {
 	# Let the tribes sort him out.
 	option = {
 		name = umy_post.4.c
+		custom_tooltip = umy_post_4_c_tt
 	}
 }
 
