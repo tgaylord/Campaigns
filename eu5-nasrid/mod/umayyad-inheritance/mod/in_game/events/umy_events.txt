@@ -118,7 +118,9 @@ umy.0 = {
 						NOT = { country_exists = var:umy_target }
 						NOT = { in_union_with = var:umy_target }
 					}
+					NOT = { has_variable = umy_pending }
 				}
+				set_variable = { name = umy_pending value = yes days = 60 }
 				trigger_event_non_silently = umy_post.9
 			}
 			else = {
@@ -214,7 +216,9 @@ umy.0 = {
 							}
 						}
 					}
+					NOT = { has_variable = umy_pending }
 				}
+				set_variable = { name = umy_pending value = yes days = 60 }
 				trigger_event_non_silently = umy.109
 			}
 		}
