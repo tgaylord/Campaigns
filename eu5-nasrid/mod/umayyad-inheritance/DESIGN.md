@@ -4,7 +4,7 @@ A private mod for the Across the Pillars campaign, giving the Naṣrid bid for t
 
 The campaign runs in three phases: **Pre-Union** (the case is built), **War** (if Fās refuses) and **Post-Union** (the union is held together). This draft details Pre-Union. War and Post-Union are designed far enough that Pre-Union's state and hooks serve them.
 
-Status: draft 2, 4 December 2026, after Trent's decisions on D1–D12. Game 1.4.9; save of 1 August 1473. The mod stub is at `Documents\Paradox Interactive\Europa Universalis V\mod\ummayyad_inheritance` (the game's spelling of the folder; the mod id is `trent.umayyad_inheritance`).
+Status: draft 2.1, 4 December 2026, after Trent's decisions on D1–D12, his answers to §12 and the union spike (§10). Game 1.4.9; save of 1 August 1473. The mod stub is at `Documents\Paradox Interactive\Europa Universalis V\mod\ummayyad_inheritance` (the game's spelling of the folder; the mod id is `trent.umayyad_inheritance`).
 
 What changed from draft 1:
 - §1 records the decisions.
@@ -248,9 +248,30 @@ Each finding states the risk and what was changed. A finding marked *open* still
 
 ---
 
+### 10.1 The union spike: results (4 December 2026)
+
+Run by Trent on a copy of the save of 1 August 1473, with `run umy_spike.txt` (the Hundred Years' War effect, aimed at al-Andalus and Morocco), then `kill_character` on Yūsuf II. Read from his screens and both saves.
+
+| Question | Answer |
+|---|---|
+| Does `create_union` work between two Muslim monarchies? | **Yes.** The "Andalusi Union" forms at once, al-Andalus senior, with the seat at Šbilya. |
+| Who rules Morocco? | **Yūsuf II himself.** Morocco becomes the "Nasrid Sultanate of Morocco", and its line of succession becomes the Naṣrid line (Ismāʿīl, then Saʿd). |
+| Does Morocco's succession law need changing? | **No.** Both use cognatic primogeniture already. |
+| What happens to Abū Ḥammū and his sons? | **Nothing.** All seven stay alive in Morocco as nobles, deposed but at court. |
+| Does the union survive the senior ruler's death? | **Yes.** Ismāʿīl IV takes both crowns; Saʿd becomes heir of both. |
+| Does anything react? | **No.** Morocco's estates don't move; its opinion of us rises (+147 to +200, then +178 after Yūsuf's death). |
+| Morocco's subjects | Algiers is Morocco's fiefdom and shares its ruler, so it **passes under the Naṣrid ruler too**. After Yūsuf's death the Marīnid heir Muḥammad moved to the court of Algiers. |
+| Unexplained | Morocco's army figure (81,595 to 68,078) and ships (142 to 133) dropped between the two screens. To check. |
+
+**What it changes in the design:**
+- The War and Post-Union phases rest on a tested effect. `umy_form_maghrib_union` is the spike's effect, without the succession-law line.
+- The deposed Marīnids are a gift. The game leaves seven princes alive in Fās with nothing to do, and the Marīnid heir drifts to Algiers. Post-Union gets pretenders, a refuge and the seventh son's vassal for free (§7).
+- The game supplies no cost. Every reaction (estates, opinion, the princes) has to come from the mod.
+- Two lessons for the code: al-Andalus's tag is **ADU**, not GRA, so the mod uses saved scopes and never tags in logic. And never copy a law from a scope that hasn't been checked to exist: the first run broke Morocco's succession law that way.
+
 ## 11. Build order
 
-1. **The union spike** (§10, item 1). Nothing else starts until it passes.
+1. ~~**The union spike** (§10, item 1).~~ Passed on 4 December (§10.1).
 2. **The war core:** `umy_form_maghrib_union`, the casus belli, the war goal and the treaty, tested by console.
 3. **Pre-Union, slice 1:** state, activation, P-1, P-2, P-3, the interaction, P-9 and the demand with P-23.
 4. **Pre-Union, slice 2:** the court (P-5 to P-8), the sharīfs, Tudert, the poets, the seventh son.
@@ -260,10 +281,32 @@ Each finding states the risk and what was changed. A finding marked *open* still
 
 ---
 
-## 12. Questions for Trent
+## 12. Trent's answers to draft 2
 
-1. **The forged pedigree (P-2c).** Is a forgery in character for this court? The alternative is to keep the Umayyad claim purely "by right of Córdoba".
-2. **"Caliph" (P-7).** Should the Golden Century party ever get to use the word aloud? It's the strongest flavour in the arc, and the biggest Mamlūk risk.
-3. **The seventh son (P-18).** Does a bought Marīnid prince fit "one crown", or does it muddy it?
-4. **Fās's own crisis (A14).** Should Fās be able to strike first? For example, Abū Ḥammū demanding Tudert back, or closing the Strait trade.
-5. **Build order (§11).** The union spike first, then the war core, then Pre-Union in three slices. Or would you rather see Pre-Union's events in-game before the war core exists?
+| # | Question | Answer | What follows |
+|---|---|---|---|
+| 1 | The forged pedigree (P-2c) | **Yes**, it's in character. | Kept. P-15 can expose it. |
+| 2 | "Caliph" aloud (P-7) | **Yes.** | Kept: `umy_caliphal_style`, with P-16 as the price. |
+| 3 | The seventh son (P-18) | **Yes, if it leads to a smaller vassal.** | It can be scripted: vanilla's `create_province_subject` uses `create_location_country_from_province = { ruler = … subject_type = … }`. After the union, the partisan prince gets a province or two as a vassal **of Morocco**, inside the one crown. Detailed in Post-Union (U-2). |
+| 4 | Can Fās strike first? | **Yes.** | New §5.5 below. |
+| 5 | Spike first? | **Done** (§10.1). | |
+
+### 5.5 Fās strikes first (added after Trent's answer)
+
+Events for **Morocco** (the AI picks an option by weights; the player sees the result), each gated on resolve and heat:
+
+| Id | When | What |
+|---|---|---|
+| **F-1** *The Sultan Asks for His Daughter* | resolve ≥ 40, Tudert alive in our court | Abū Ḥammū demands Tudert come home "to visit her mother". We choose: send her (−resolve, but she may not come back, and the claimant line suffers), refuse (+resolve, +heat), or send her with Saʿd (risky: a hostage). |
+| **F-2** *The Strait Closed to Andalusī Ships* | resolve ≥ 50 | Fās bans our merchants from its ports for 5 years: a trade hit for us, and a cost to Fās's burghers that lowers resolve over time. |
+| **F-3** *Gold for the Mountains* | resolve ≥ 50, heat ≥ 30 | Fās pays the tribes of our own Maghrib lands (or our Berber subjects) to make trouble: unrest in our African towns. |
+| **F-4** *An Embassy to Constantinople* | resolve ≥ 60 | The early form of D8: Fās seeks the Ottomans before any demand. Raises the odds the Ottomans answer in W-1. Shams, at Süleyman's court, can warn us (an event for us if she's alive). |
+| **F-5** *The Bayʿa of the Heir* | resolve ≥ 70 | Abū Ḥammū has the notables swear to his heir in his lifetime, as Marīnid sultans did. −15 to the peaceful bayʿa's odds. Counter: P-18 or P-12. |
+| **F-6** *The Marīnid Counter-Claim* | the forged pedigree exposed (P-15), or the caliphal style used | Fās's jurists answer with the Marīnids' own case: the Zanāta who saved al-Andalus at the Strait. Legitimacy −10, and resolve gains a floor of 30 for 10 years. |
+
+The pacing rule applies to F-events too: at most one in 6 months.
+
+## 13. Next
+
+1. Detail War and Post-Union now that the union is tested.
+2. Then build: the war core, then Pre-Union in slices (§11).
