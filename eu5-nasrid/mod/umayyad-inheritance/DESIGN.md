@@ -339,3 +339,59 @@ Built, linted (`src/lint.py`) and copied to the PC's mod folder. **Not yet run i
 - **Pretenders** are driven by a fourth track, `umy_pretender_risk`, set by how the princes were treated in U-2.
 - **The union lost** (it breaks, or Morocco leaves it) restarts Pre-Union with the case at 50 and resolve at 50.
 - **The two-houses child is any newborn** with a Naṣrid father and a mother of the target's ruling dynasty, so Yūsuf II, whose own mother was Marīnid, doesn't count.
+
+## 15. Design (iii): the situation, architecture
+
+The situation is a frame over the built mod, not a rewrite. Read from the game's situation readme, the Golden Century, Battle for the Strait and Rise of Timur situations and their panels (`gui/panels/situation/`).
+
+### What a situation gives us that decisions don't
+
+| Feature | Use |
+|---|---|
+| **Variables with display formats and monthly-change breakdowns** (`variables = { x = { format change_format monthly_change … } }`) | The three tracks shown in the panel, each with a tooltip saying why it moved this month. |
+| **Named outcomes** with triggers (Golden Century has three) | "One Crown" (the union holds ten years), "The Two Shores Parted", "The Map Back on the Wall". |
+| **A map mode** (`map_color`, `secondary_map_color`, `tooltip` per location) | Marīnid lands striped where the tribes are courted or risen; the vassal realm after U-2. |
+| **Situation actions** (generic actions of type `situation`, with `exclusive_group` and cooldowns shown natively) | The five Pre-Union decisions move into the panel. |
+| **`visible`** | Al-Andalus, Morocco, Tunis, the Mamlūks and the Ottomans all see it: Fās can watch its own resolve. |
+| **A hint** (`hint_tag`) and **event category** `situation_event` (events take the situation's icon) | The events get one recognisable look. |
+
+### The architecture
+
+- **Key:** `umy_umayyad_inheritance`. `can_start = { always = no }`, started by **Take Down the Map** with `activate_situation`, the same way the Golden Century is started by its decision.
+- **State stays on al-Andalus.** The situation mirrors the tracks each month (`on_monthly` copies them into its own variables for display). Nothing in slices 1–3 changes, and if the situation ever breaks, the mod still works without it. (**D13** asks whether to move the state into the situation instead.)
+- **A global pointer** `global_var:umy_schemer` lets the situation find al-Andalus without a tag.
+- **The panel** (`gui/panels/situation/umy_umayyad_inheritance.gui`, a `situation_panel` with block overrides, modelled on the small Rise of Timur panel):
+  - *header left:* the case for one crown, with our flag;
+  - *header right:* the resolve of Fās, with the target's flag;
+  - *image:* a vanilla illustration reused at first (the Golden Century's, already in the DLC), so no art is needed;
+  - *main content:* the five sources as a checklist (blood, faith, tribes, sharīfs, court), heat as a bar, and three rows for Cairo, Constantinople and Tūnis showing their mood (opinion of us, and the Ottoman "courted / cooled" flags).
+- **Actions:** Court the Confederations, An Embassy to Fās, Honour the Sharīfs, Lend to the Lords and Demand the Bayʿa become situation actions. The decisions stay as a fallback, hidden while the situation is active.
+
+### Effort and risk
+
+- Situation file and variables: small.
+- Actions: medium (the generic-action format is long; the decisions' logic carries over).
+- **The panel is the risk.** Panels changed in the 1.4 patches, and a broken `.gui` shows nothing rather than an error. Build it last, after the events are tested.
+
+## 16. The Tunis sequel, architecture
+
+D10 put Tūnis after Morocco. What the sequel needs from the code now:
+
+1. **Separate the union's target from the scheme's target.** Post-Union logic (pretenders, the second capital, the union lost) reads `var:umy_target`. Before the sequel, copy it at union time into `var:umy_union_target` and point Post-Union at that, so the scheme can move on to Tūnis while Morocco is still watched.
+2. **Start the second arc** with a decision, *The Ḥafṣid Inheritance*, unlocked by `umy_tunis_next` (The Ḥafṣids Watch, option b) or five years of union. It runs `umy_begin_arc = { target = c:TUN }` and clears the one-time flags that should repeat (the genealogists, the fatwā, the poets).
+3. **Ḥafṣid content** worth writing, all grounded in the save or the vanilla files:
+   - **The craven sultan.** Abū Yaḥyā is `craven`: a "submit without a war" option at the bayʿa, with better odds while he rules.
+   - **The child heir.** ʿUthmān is eight. If Abū Yaḥyā dies, a regency in Tūnis gives +15 at the bayʿa (already in the odds), and `propose_ruler` becomes possible.
+   - **The Ḥafṣid caliphate.** Vanilla gives Tūnis its own `hafsid_caliphate_decision`. If they have taken it, our caliphal style and theirs collide: a fine event.
+   - **The Zaytūna.** The fatwā's Tunisian twin is the jurists of the Zaytūna mosque.
+   - **Umm al-Fatḥ.** The Ḥafṣid sultan's grandmother was a daughter of Yūsuf I.
+4. **Tunis during the Morocco arc** (Trent: "the Tunisians would obviously have opinions"). An event at heat ≥ 40, *Tūnis Takes Sides*: Abū Yaḥyā backs Fās (−resolve for us to overcome) or courts us (a promise to stay out). Not built yet. (**D14**.)
+
+## 17. Decisions for Trent (round 3)
+
+| # | Question | Options | Claude's recommendation |
+|---|---|---|---|
+| **D13** | Where the state lives in (iii) | (a) on al-Andalus, mirrored into the situation for display; (b) moved into the situation | **(a).** Nothing built has to change, and the mod still works if the panel breaks. |
+| **D14** | Tūnis during the Morocco arc | (a) an event where Tūnis takes sides; (b) nothing until the sequel | **(a)**, cheap and it uses the craven sultan. |
+| **D15** | What the panel shows | (a) the tracks and the five sources; (b) also Cairo, Constantinople and Tūnis | **(b)**, it's where the story's pressure comes from. |
+| **D16** | The vassal realm's subject type | (a) `vassal` of Morocco (built); (b) a ṭāʾifa of al-Andalus, as in Iberia | **(a)** for now: a ṭāʾifa needs the land moved to al-Andalus first. |
