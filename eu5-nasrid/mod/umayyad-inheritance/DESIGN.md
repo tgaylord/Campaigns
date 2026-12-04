@@ -405,3 +405,7 @@ D10 put Tūnis after Morocco. What the sequel needs from the code now:
 - **Give it a later payoff.** The court's talk rises either way (a ruler who goes in person is news), and a flag lets a later event quote one of the speeches back at the bayʿa, for good or ill.
 - **Give the envoy option a cost.** The envoy is away from his post for a season (the admiral from his fleet), or comes home with a reputation of his own: a rival at court, or a candidate for the Marīnid party.
 The same check should run over every two-option event in slices 1–3.
+
+**Open: a name for the union** (Trent). Possible: a union's name comes from the custom localization `union_name` (`in_game/common/customizable_localization/international_organizations.txt`), a list of texts with triggers, first match wins; vanilla uses it for the Kalmar Union, the Iberian Union and the others, before falling back to "<Adjective> Union". The mod can ship that file with one more text at the top (trigger: the union holds our target and its senior partner has `umy_stage`), keyed to a name of our own. It overrides the vanilla file, so it must be re-checked after each game patch. Candidate names: *the Union of the Two Shores* (matching the treaty and the casus belli), or the Andalusī term *al-ʿUdwatān*, "the two shores", in a form such as *Mamlakat al-ʿUdwatayn*.
+
+**Seen in the test:** the bayʿa at 80 against 30 showed 95% / 5%; the union formed on 31 August 1473 as "Andalusi Union", seat at Šbilya.
