@@ -1,18 +1,18 @@
  # ---------------------------------------------------------------------------
  # The tracks
  # ---------------------------------------------------------------------------
- umy_tracks: "The case for one crown stands at #Y [ROOT.GetCountry.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!. The resolve of [umy_target.GetName] stands at #Y [ROOT.GetCountry.MakeScope.GetVariable('umy_resolve').GetValue|0]#!. The court's talk of it stands at #Y [ROOT.GetCountry.MakeScope.GetVariable('umy_heat').GetValue|0]#!."
- umy_arc_begins_tt: "The Umayyad Inheritance begins: the court will build the case for one crown over [umy_target.GetName]."
+ umy_tracks: "The case for one crown stands at #Y [GetPlayer.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!. The resolve of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] stands at #Y [GetPlayer.MakeScope.GetVariable('umy_resolve').GetValue|0]#!. The court's talk of it stands at #Y [GetPlayer.MakeScope.GetVariable('umy_heat').GetValue|0]#!."
+ umy_arc_begins_tt: "The Umayyad Inheritance begins: the court will build the case for one crown over [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName]."
  umy_map_stays_tt: "The map stays on the wall. The question can be raised again in #Y 5#! years."
  umy_arc_ends_tt: "The Umayyad Inheritance ends. The map goes back on the wall."
  umy_shelved_tt: "The case for one crown goes stale twice as fast while the scheme is shelved."
- umy_paused_tt: "The scheme waits until [umy_target.GetName] can be sought again."
- umy_question_put_tt: "The question of the bayʿa is put to [umy_target.GetName] at once."
+ umy_paused_tt: "The scheme waits until [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] can be sought again."
+ umy_question_put_tt: "The question of the bayʿa is put to [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] at once."
  umy_forgery_risk_tt: "A forged pedigree can be exposed."
  umy_crown_helps_tt: "The Crown of al-Andalus lends the argument weight."
- umy_buffoon_speaks_tt: "[umy_emperor.GetName] is a #Y Babbling Buffoon#!: the embassy will not go as planned."
+ umy_buffoon_speaks_tt: "[GetPlayer.GetGovernment.GetRuler.GetName] is a #Y Babbling Buffoon#!: the embassy will not go as planned."
  umy_legitimacy_halved_tt: "The case for one crown is #R halved#!."
- umy_demand_early_tt: "Demanding the bayʿa before the case is strong is an insult to [umy_target.GetName]."
+ umy_demand_early_tt: "Demanding the bayʿa before the case is strong is an insult to [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName]."
  umy_cooldown_two_years_tt: "The confederations have not been courted in the last two years"
  umy_cooldown_three_years_tt: "No embassy has gone to Fās in the last three years"
  umy_demand_cooldown_tt: "The bayʿa has not been demanded too recently"
@@ -25,11 +25,11 @@
  umy_take_down_the_map.a: "One grandfather, three crowns."
 
  umy_seek_fatwa.title: "Seek a Fatwā of the Qarawiyyīn"
- umy_seek_fatwa.desc: "The Mālikī jurists of Fās are the conscience of the Maghrib. If they will say that one crown may lawfully unite the West, the notables of [umy_target.GetName] will listen.\n\n$umy_tracks$"
+ umy_seek_fatwa.desc: "The Mālikī jurists of Fās are the conscience of the Maghrib. If they will say that one crown may lawfully unite the West, the notables of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] will listen.\n\n$umy_tracks$"
  umy_seek_fatwa.a: "Send to the jurists."
 
  umy_court_the_confederations.title: "Court the Confederations"
- umy_court_the_confederations.desc: "The sultan of [umy_target.GetName] rules his mountains and plains through the tribes: the Ṣanhāja of the Rif, the Maṣmūda of the High Atlas, the Zanāta of the plains who are his own kin, and the Arab Maʿqil of the south. Gold, gifts and promises can teach them to look north.\n\n$umy_tracks$"
+ umy_court_the_confederations.desc: "The sultan of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] rules his mountains and plains through the tribes: the Ṣanhāja of the Rif, the Maṣmūda of the High Atlas, the Zanāta of the plains who are his own kin, and the Arab Maʿqil of the south. Gold, gifts and promises can teach them to look north.\n\n$umy_tracks$"
  umy_court_the_confederations.a: "Send gold into the mountains."
  umy_court_the_confederations.unseen: "The sultan's men see nothing"
  umy_court_the_confederations.seen: "The sultan's men find out"
@@ -39,15 +39,15 @@
  umy_embassy_to_fas.a: "Prepare the embassy."
 
  umy_demand_the_baya.title: "Demand the Bayʿa of Fās"
- umy_demand_the_baya.desc: "Enough letters. The notables of [umy_target.GetName] will be asked to swear allegiance to the Naṣrid crown, and the sultan will be asked to step aside. Whether they swear depends on how strong our case is, and how stubborn they are.\n\n$umy_tracks$"
+ umy_demand_the_baya.desc: "Enough letters. The notables of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] will be asked to swear allegiance to the Naṣrid crown, and the sultan will be asked to step aside. Whether they swear depends on how strong our case is, and how stubborn they are.\n\n$umy_tracks$"
  umy_demand_the_baya.a: "Put the question."
 
  # ---------------------------------------------------------------------------
  # Events
  # ---------------------------------------------------------------------------
  umy.1.title: "The Map on the Wall"
- umy.1.desc.buffoon: "Since 1447 the jurists' map of the Umayyad borders has hung in the hall of the dīwān, a sword, an heir of the house once said, that does not leave the scabbard. Today [umy_emperor.GetName] stood before it for most of an afternoon.\n\nAt the last wedding feast he had toasted a Marīnid bride by reciting her descent from Yūsuf I, and his own, and the Ḥafṣid sultan's, and lost count on his fingers while the hall laughed with him. One grandfather, he said, and three crowns. The Marīnid envoys did not laugh.\n\nNow the court waits to hear whether it was a joke."
- umy.1.desc.plain: "Since 1447 the jurists' map of the Umayyad borders has hung in the hall of the dīwān, a sword, an heir of the house once said, that does not leave the scabbard. Today [umy_emperor.GetName] stood before it for most of an afternoon.\n\nThe sultans of Fās and Tūnis descend from Yūsuf I as surely as the Naṣrids do. One grandfather, the young umarāʾ say, and three crowns. The court waits to hear what the Emperor will say."
+ umy.1.desc.buffoon: "Since 1447 the jurists' map of the Umayyad borders has hung in the hall of the dīwān, a sword, an heir of the house once said, that does not leave the scabbard. Today [SCOPE.sCharacter('umy_emperor').GetName] stood before it for most of an afternoon.\n\nAt the last wedding feast he had toasted a Marīnid bride by reciting her descent from Yūsuf I, and his own, and the Ḥafṣid sultan's, and lost count on his fingers while the hall laughed with him. One grandfather, he said, and three crowns. The Marīnid envoys did not laugh.\n\nNow the court waits to hear whether it was a joke."
+ umy.1.desc.plain: "Since 1447 the jurists' map of the Umayyad borders has hung in the hall of the dīwān, a sword, an heir of the house once said, that does not leave the scabbard. Today [SCOPE.sCharacter('umy_emperor').GetName] stood before it for most of an afternoon.\n\nThe sultans of Fās and Tūnis descend from Yūsuf I as surely as the Naṣrids do. One grandfather, the young umarāʾ say, and three crowns. The court waits to hear what the Emperor will say."
  umy.1.a: "Take it down. Carry it to my rooms."
  umy.1.b: "Leave it on the wall."
 
@@ -64,48 +64,48 @@
  umy.3.c: "Remind them who protects the Strait."
 
  umy.4.title: "The Confederations Talk"
- umy.4.desc: "The sultan's agents in the mountains have learned where our gold came from. [umy_sultan.GetName] has written to [umy_emperor.GetName] in the warmest terms, asking after his health and the health of his grandchildren, and has doubled the guard on every pass between Fās and the sea."
+ umy.4.desc: "The sultan's agents in the mountains have learned where our gold came from. [SCOPE.sCharacter('umy_sultan').GetName] has written to [SCOPE.sCharacter('umy_emperor').GetName] in the warmest terms, asking after his health and the health of his grandchildren, and has doubled the guard on every pass between Fās and the sea."
  umy.4.a: "A misunderstanding, surely."
 
  umy.9.title: "An Embassy to Fās"
- umy.9.desc.buffoon: "The embassy is ready, and [umy_emperor.GetName] wishes to lead it himself. He has prepared a speech. He has prepared, by the secretaries' count, eleven speeches, and intends to give all of them.\n\nThe dīwān suggests, carefully, that [umy_envoy_candidate.GetName] might carry the Emperor's word instead."
- umy.9.desc.plain: "The embassy to [umy_target.GetName] is ready. [umy_emperor.GetName] may speak for himself, or send the best silver tongue of the house, [umy_envoy_candidate.GetName]."
+ umy.9.desc.buffoon: "The embassy is ready, and [SCOPE.sCharacter('umy_emperor').GetName] wishes to lead it himself. He has prepared a speech. He has prepared, by the secretaries' count, eleven speeches, and intends to give all of them.\n\nThe dīwān suggests, carefully, that [SCOPE.sCharacter('umy_envoy_candidate').GetName] might carry the Emperor's word instead."
+ umy.9.desc.plain: "The embassy to [SCOPE.sCountry('umy_target').GetName] is ready. [SCOPE.sCharacter('umy_emperor').GetName] may speak for himself, or send the best silver tongue of the house, [SCOPE.sCharacter('umy_envoy_candidate').GetName]."
  umy.9.a: "The Emperor will speak for himself."
- umy.9.b: "Send [umy_envoy_candidate.GetName]."
+ umy.9.b: "Send [SCOPE.sCharacter('umy_envoy_candidate').GetName]."
 
  umy.20.title: "The Map Passes"
- umy.20.desc: "The dīwān has a new master, and the map of the Umayyad borders now hangs in [umy_emperor.GetName]'s rooms. The scheme for one crown was his predecessor's. It can be his, or it can wait, or it can end."
+ umy.20.desc: "The dīwān has a new master, and the map of the Umayyad borders now hangs in [SCOPE.sCharacter('umy_emperor').GetName]'s rooms. The scheme for one crown was his predecessor's. It can be his, or it can wait, or it can end."
  umy.20.a: "It was my father's purpose. It is mine."
  umy.20.b: "Not now. Roll up the map."
  umy.20.c: "Put it back on the wall, where it belongs."
 
  umy.21.title: "A New Sultan in Fās"
- umy.21.desc: "[umy_target.GetName] has a new ruler, [umy_sultan.GetName]. A young sultan has something to prove, and will not bow easily. A regent has nothing to prove, and may be persuaded."
+ umy.21.desc: "[SCOPE.sCountry('umy_target').GetName] has a new ruler, [SCOPE.sCharacter('umy_sultan').GetName]. A young sultan has something to prove, and will not bow easily. A regent has nothing to prove, and may be persuaded."
  umy.21.a: "Put the question to the new sultan now."
  umy.21.b: "Watch and wait."
 
  umy.22.title: "The Crown Is Gone"
- umy.22.desc: "The crown the court has schemed for is no longer one that can be sought: [umy_target.GetName] has fallen under another's rule, or changed beyond recognition. The map hangs useless in the Emperor's rooms."
+ umy.22.desc: "The crown the court has schemed for is no longer one that can be sought: [SCOPE.sCountry('umy_target').GetName] has fallen under another's rule, or changed beyond recognition. The map hangs useless in the Emperor's rooms."
  umy.22.a: "Keep the map. Crowns come back."
  umy.22.b: "Put it away."
 
  umy.23.title: "The Bayʿa of Fās"
- umy.23.desc: "Our envoys stand before the notables of [umy_target.GetName], the umarāʾ, the shurafāʾ, the jurists and the chiefs of the confederations, and ask them to swear allegiance to the Naṣrid crown. [umy_sultan.GetName] is in the hall. Nobody looks at him.\n\nThe notables will swear, or the sultan will refuse. The odds rest on the case we have built, against the resolve of [umy_target.GetName].\n\n$umy_tracks$"
+ umy.23.desc: "Our envoys stand before the notables of [SCOPE.sCountry('umy_target').GetName], the umarāʾ, the shurafāʾ, the jurists and the chiefs of the confederations, and ask them to swear allegiance to the Naṣrid crown. [SCOPE.sCharacter('umy_sultan').GetName] is in the hall. Nobody looks at him.\n\nThe notables will swear, or the sultan will refuse. The odds rest on the case we have built, against the resolve of [SCOPE.sCountry('umy_target').GetName].\n\n$umy_tracks$"
  umy.23.a: "Let the notables answer."
  umy.23.b: "Withdraw the demand."
  umy.23.success: "The notables swear the bayʿa"
  umy.23.failure: "The sultan refuses"
 
  umy.24.title: "The Bayʿa Sworn"
- umy.24.desc: "One by one the notables of [umy_target.GetName] have put their hands in the hand of the Emperor's envoy and sworn. [umy_sultan.GetName] swore last, and kept his eyes on the floor. There is one crown on both shores of the Strait, and it is ours."
+ umy.24.desc: "One by one the notables of [SCOPE.sCountry('umy_target').GetName] have put their hands in the hand of the Emperor's envoy and sworn. [SCOPE.sCharacter('umy_sultan').GetName] swore last, and kept his eyes on the floor. There is one crown on both shores of the Strait, and it is ours."
  umy.24.a: "One grandfather, one crown."
 
  umy.101.title: "The Sultan Refuses"
- umy.101.desc: "[umy_sultan.GetName] has heard the demand and answered it in front of the whole court of [umy_target.GetName]: the Banū Marīn crossed the Strait to save Gharnāṭa when the Naṣrids were a family of frontier captains, and they will not now kneel to them. Our envoys have been sent home. The alliance is over."
+ umy.101.desc: "[SCOPE.sCharacter('umy_sultan').GetName] has heard the demand and answered it in front of the whole court of [SCOPE.sCountry('umy_target').GetName]: the Banū Marīn crossed the Strait to save Gharnāṭa when the Naṣrids were a family of frontier captains, and they will not now kneel to them. Our envoys have been sent home. The alliance is over."
  umy.101.a: "Then it will be decided by the sword."
 
  umy.109.title: "The Sword Sheathed"
- umy.109.desc: "The war for the crown of [umy_target.GetName] is over, or never came, and the crown is still on another head. The court that talked so loudly of one crown is quiet now. The map goes back into its case."
+ umy.109.desc: "The war for the crown of [SCOPE.sCountry('umy_target').GetName] is over, or never came, and the crown is still on another head. The court that talked so loudly of one crown is quiet now. The map goes back into its case."
  umy.109.a: "Another day."
 
  umy.201.title: "A Crown for the Maghrib"

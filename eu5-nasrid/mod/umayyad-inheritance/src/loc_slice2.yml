@@ -2,7 +2,7 @@
  # Slice 2: tooltips
  # ---------------------------------------------------------------------------
  umy_sharifs_won_tt: "The sharīfs of Fās favour the Naṣrid case: better odds at the bayʿa."
- umy_caliphal_style_tt: "The court begins to call [umy_emperor.GetName] by a caliph's style. Cairo will hear of it."
+ umy_caliphal_style_tt: "The court begins to call [GetPlayer.GetGovernment.GetRuler.GetName] by a caliph's style. Cairo will hear of it."
  umy_mamluk_party_silenced_tt: "The old Mamlūk party goes quiet in the dīwān. It has not gone away."
  umy_claimant_tt: "A child of both houses: a claimant the Maghrib can love."
  umy_creditor_tt: "The umarāʾ of Fās owe us money: better odds at the bayʿa."
@@ -15,7 +15,7 @@
  umy_ottomans_cooler_tt: "The Ottomans will be slower to answer a call from Fās."
  umy_ottomans_courted_tt: "If the sultan ever refuses us, he will call on the Ottomans."
  umy_heir_sworn_tt: "The notables of Fās have sworn to the sultan's heir: worse odds at the bayʿa while this sultan lives."
- umy_resolve_floor_tt: "For ten years the resolve of [umy_target.GetName] cannot fall below #Y 30#!."
+ umy_resolve_floor_tt: "For ten years the resolve of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] cannot fall below #Y 30#!."
  umy_ottomans_answer_yes: "The Ottomans break with us and take the side of Fās"
  umy_ottomans_answer_no: "The Ottomans keep their own counsel"
 
@@ -27,7 +27,7 @@
  umy_honour_the_sharifs.a: "Send to the shurafāʾ."
 
  umy_lend_to_the_marinid_lords.title: "Lend to the Marīnid Lords"
- umy_lend_to_the_marinid_lords.desc: "The umarāʾ of [umy_target.GetName] spend more than their lands bring in, and the bankers of Ishbīliya have money to lend. A lord who owes you money listens when you speak.\n\n$umy_tracks$"
+ umy_lend_to_the_marinid_lords.desc: "The umarāʾ of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] spend more than their lands bring in, and the bankers of Ishbīliya have money to lend. A lord who owes you money listens when you speak.\n\n$umy_tracks$"
  umy_lend_to_the_marinid_lords.a: "Open the strongboxes."
 
  # ---------------------------------------------------------------------------
@@ -61,27 +61,27 @@
  umy_pre.8.c: "Dismiss him from the dīwān."
 
  umy_pre.10.title: "A Son of Two Houses"
- umy_pre.10.desc: "[umy_two_houses_child.GetName] has been born in Ishbīliya, of a Naṣrid father and a Marīnid mother. The court calls the boy the son of two houses, and in Fās, it is said, the old women already know his name."
+ umy_pre.10.desc: "[SCOPE.sCharacter('umy_two_houses_child').GetName] has been born in Ishbīliya, of a Naṣrid father and a Marīnid mother. The court calls the boy the son of two houses, and in Fās, it is said, the old women already know his name."
  umy_pre.10.a: "Let the Maghrib hear of it."
 
  umy_pre.11.title: "Fās Takes Notice"
- umy_pre.11.desc: "[umy_sultan.GetName] is no fool. The embassies, the gold in the mountains and the talk in Ishbīliya have told him what the Emperor wants. He has doubled his guard, sent gifts to his own tribes, and written letters to the East."
+ umy_pre.11.desc: "[SCOPE.sCharacter('umy_sultan').GetName] is no fool. The embassies, the gold in the mountains and the talk in Ishbīliya have told him what the Emperor wants. He has doubled his guard, sent gifts to his own tribes, and written letters to the East."
  umy_pre.11.a: "He sees it. Good: now he knows."
 
  umy_pre.12.title: "The Debts of the Marīnid Lords"
- umy_pre.12.desc: "The bankers of Ishbīliya report that the umarāʾ of [umy_target.GetName] will borrow at almost any rate. A generous loan buys gratitude. A ruinous one buys something better."
+ umy_pre.12.desc: "The bankers of Ishbīliya report that the umarāʾ of [SCOPE.sCountry('umy_target').GetName] will borrow at almost any rate. A generous loan buys gratitude. A ruinous one buys something better."
  umy_pre.12.a: "Lend generously, and let them owe us."
  umy_pre.12.b: "Lend at a fair rate."
 
  umy_pre.13.title: "The War of the Poets"
- umy_pre.13.desc.buffoon: "A court poet in Ishbīliya has written a qaṣīda on the one crown of the West, and it is very fine. Fās has answered with a satire on an emperor who cannot stop talking, and it is very funny. It is being recited in every market from Tangier to Tlemcen, and [umy_emperor.GetName] has asked to hear it."
+ umy_pre.13.desc.buffoon: "A court poet in Ishbīliya has written a qaṣīda on the one crown of the West, and it is very fine. Fās has answered with a satire on an emperor who cannot stop talking, and it is very funny. It is being recited in every market from Tangier to Tlemcen, and [SCOPE.sCharacter('umy_emperor').GetName] has asked to hear it."
  umy_pre.13.desc.plain: "A court poet in Ishbīliya has written a qaṣīda on the one crown of the West, and Fās has answered it with a satire on Naṣrid pride. The two are being recited side by side in every market from Tangier to Tlemcen."
  umy_pre.13.a: "Commission a better poem."
  umy_pre.13.b: "Ban the satire in our lands."
  umy_pre.13.c: "Laugh. It is a good joke."
 
  umy_pre.14.title: "Letters to Fās"
- umy_pre.14.desc: "[umy_marinid_bride.GetName] writes to her father's court every month, as a daughter should. The dīwān's secretaries could read the letters before they leave. They could also simply ask her to write what the Emperor would like Fās to hear."
+ umy_pre.14.desc: "[SCOPE.sCharacter('umy_marinid_bride').GetName] writes to her father's court every month, as a daughter should. The dīwān's secretaries could read the letters before they leave. They could also simply ask her to write what the Emperor would like Fās to hear."
  umy_pre.14.a: "Read her letters."
  umy_pre.14.b: "Let her write freely."
  umy_pre.14.c: "Ask her to carry the Emperor's word."
@@ -107,12 +107,12 @@
  umy_pre.17.b.nothing: "The lodges keep to their prayers"
 
  umy_pre.18.title: "The Seventh Son"
- umy_pre.18.desc: "[umy_marinid_prince.GetName], a son of [umy_sultan.GetName] with no hope of his father's throne, has sent a man to Ishbīliya in secret. If the Emperor wears the crown of Fās one day, the prince would swear to him now, in exchange for a land of his own to govern."
+ umy_pre.18.desc: "[SCOPE.sCharacter('umy_marinid_prince').GetName], a son of [SCOPE.sCharacter('umy_sultan').GetName] with no hope of his father's throne, has sent a man to Ishbīliya in secret. If the Emperor wears the crown of Fās one day, the prince would swear to him now, in exchange for a land of his own to govern."
  umy_pre.18.a: "Accept his oath."
  umy_pre.18.b: "We do not buy princes."
 
  umy_pre.19.title: "The Atlas Rises"
- umy_pre.19.desc: "The tribes of the High Atlas have risen against [umy_sultan.GetName]. The rising may be our gold at work, or the sultan's taxes, or both. Their chiefs have sent to Ishbīliya to ask what the Emperor will do."
+ umy_pre.19.desc: "The tribes of the High Atlas have risen against [SCOPE.sCharacter('umy_sultan').GetName]. The rising may be our gold at work, or the sultan's taxes, or both. Their chiefs have sent to Ishbīliya to ask what the Emperor will do."
  umy_pre.19.a: "Arm the rebels."
  umy_pre.19.b: "Offer the sultan our help."
  umy_pre.19.c: "Put the question to Fās while it burns."
@@ -121,7 +121,7 @@
  # Fās strikes first
  # ---------------------------------------------------------------------------
  umy_fas.1.title: "The Sultan Asks for His Daughter"
- umy_fas.1.desc: "[umy_sultan.GetName] has written to ask that [umy_marinid_bride.GetName] come home to Fās for a season, to visit her mother, who is unwell. Her mother, our agents report, has never been better."
+ umy_fas.1.desc: "[SCOPE.sCharacter('umy_sultan').GetName] has written to ask that [SCOPE.sCharacter('umy_marinid_bride').GetName] come home to Fās for a season, to visit her mother, who is unwell. Her mother, our agents report, has never been better."
  umy_fas.1.a: "Send her home."
  umy_fas.1.b: "Her place is with her husband."
  umy_fas.1.c: "Send her, with her husband beside her."
@@ -129,24 +129,24 @@
  umy_fas.1.c.held: "Fās finds reasons to keep them"
 
  umy_fas.2.title: "The Strait Closed"
- umy_fas.2.desc: "By order of [umy_sultan.GetName], no Andalusī ship may unload in the ports of [umy_target.GetName] without paying a duty that the sultan's own merchants do not pay. In Ishbīliya the merchants are furious. In Fās, the sultan's merchants are delighted."
+ umy_fas.2.desc: "By order of [SCOPE.sCharacter('umy_sultan').GetName], no Andalusī ship may unload in the ports of [SCOPE.sCountry('umy_target').GetName] without paying a duty that the sultan's own merchants do not pay. In Ishbīliya the merchants are furious. In Fās, the sultan's merchants are delighted."
  umy_fas.2.a: "Pay the duties through Tangier."
  umy_fas.2.b: "Close our ports to them in turn."
 
  umy_fas.3.title: "Gold for the Mountains"
- umy_fas.3.desc: "The tribes of our own lands have been seen spending Marīnid silver. [umy_sultan.GetName] has learned the lesson we taught him in the Atlas, and is teaching it back."
+ umy_fas.3.desc: "The tribes of our own lands have been seen spending Marīnid silver. [SCOPE.sCharacter('umy_sultan').GetName] has learned the lesson we taught him in the Atlas, and is teaching it back."
  umy_fas.3.a: "Hunt down his agents."
  umy_fas.3.b: "Pay our tribes more than he does."
 
  umy_fas.4.title: "An Embassy to Constantinople"
- umy_fas.4.desc.sister: "An embassy from [umy_target.GetName] has reached the Ottoman court with rich gifts and a simple message: if the Naṣrids come for Fās, will the Ottomans stand by. [umy_sister_in_constantinople.GetName], a daughter of our house at the Ottoman court, has sent word of it."
- umy_fas.4.desc.plain: "An embassy from [umy_target.GetName] has reached the Ottoman court with rich gifts and a simple message: if the Naṣrids come for Fās, will the Ottomans stand by."
- umy_fas.4.a: "Ask [umy_sister_in_constantinople.GetName] to speak for us."
+ umy_fas.4.desc.sister: "An embassy from [SCOPE.sCountry('umy_target').GetName] has reached the Ottoman court with rich gifts and a simple message: if the Naṣrids come for Fās, will the Ottomans stand by. [SCOPE.sCharacter('umy_sister_in_constantinople').GetName], a daughter of our house at the Ottoman court, has sent word of it."
+ umy_fas.4.desc.plain: "An embassy from [SCOPE.sCountry('umy_target').GetName] has reached the Ottoman court with rich gifts and a simple message: if the Naṣrids come for Fās, will the Ottomans stand by."
+ umy_fas.4.a: "Ask [SCOPE.sCharacter('umy_sister_in_constantinople').GetName] to speak for us."
  umy_fas.4.b: "Send an embassy of our own."
  umy_fas.4.c: "Let the Ottomans think what they like."
 
  umy_fas.5.title: "The Bayʿa of the Heir"
- umy_fas.5.desc: "[umy_sultan.GetName] has done what Marīnid sultans did in uncertain times: summoned the notables of [umy_target.GetName] and had them swear to his heir in his own lifetime. Men who have sworn once are slow to swear again."
+ umy_fas.5.desc: "[SCOPE.sCharacter('umy_sultan').GetName] has done what Marīnid sultans did in uncertain times: summoned the notables of [SCOPE.sCountry('umy_target').GetName] and had them swear to his heir in his own lifetime. Men who have sworn once are slow to swear again."
  umy_fas.5.a: "Send gifts to the heir."
  umy_fas.5.b: "Oaths can be broken."
 

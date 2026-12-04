@@ -3,22 +3,22 @@
  # ---------------------------------------------------------------------------
  umy_pretender_risk_low_tt: "Princes with pensions have less reason to rebel."
  umy_pretender_risk_high_tt: "Princes far from Fās are princes no one is watching."
- umy_marinid_realm_tt: "The south of [umy_target.GetName] becomes a Marīnid vassal realm within the union, its ruler bound to the crown."
+ umy_marinid_realm_tt: "The south of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] becomes a Marīnid vassal realm within the union, its ruler bound to the crown."
  umy_tunis_next_tt: "Tūnis is next."
  umy_union_lost_tt: "The scheme begins again: the bayʿa was sworn once, and the case for one crown stands at #Y 50#!."
  umy_bride_stays_tt: "Fās hears that its daughter chose her husband's house."
  umy_offer_the_treaty_tt: "The #Y Union of the Two Shores#! can now be demanded in the peace."
 
  umy_post.2.title: "The Princes of Fās"
- umy_post.2.desc: "The Marīnid princes are alive and idle in their palaces, with nothing to do but remember that their father was a sultan. [umy_deposed_sultan.GetName], who wore the crown of [umy_target.GetName] until the bayʿa, receives visitors every day. Some of them are tribal chiefs."
+ umy_post.2.desc: "The Marīnid princes are alive and idle in their palaces, with nothing to do but remember that their father was a sultan. [SCOPE.sCharacter('umy_deposed_sultan').GetName], who wore the crown of [SCOPE.sCountry('umy_target').GetName] until the bayʿa, receives visitors every day. Some of them are tribal chiefs."
  umy_post.2.desc.no_sultan: "The Marīnid princes are alive and idle in their palaces, with nothing to do but remember that their father was a sultan. They receive visitors every day. Some of them are tribal chiefs."
  umy_post.2.a: "Pension them, and keep them close."
  umy_post.2.b: "Send them away, to Tilimsān and the coast."
- umy_post.2.c: "Give [umy_partisan.GetName] the south, as he was promised."
- umy_post.2.d: "Give [umy_deposed_sultan.GetName] the south, to rule as our man."
+ umy_post.2.c: "Give [SCOPE.sCharacter('umy_partisan').GetName] the south, as he was promised."
+ umy_post.2.d: "Give [SCOPE.sCharacter('umy_deposed_sultan').GetName] the south, to rule as our man."
 
  umy_post.3.title: "The Second Capital"
- umy_post.3.desc: "The umarāʾ of [umy_target.GetName] ask whether the Emperor means to rule them from Ishbīliya, across the water, or whether the court will ever see the walls of Fās. The umarāʾ of al-Andalus ask the opposite question."
+ umy_post.3.desc: "The umarāʾ of [SCOPE.sCountry('umy_target').GetName] ask whether the Emperor means to rule them from Ishbīliya, across the water, or whether the court will ever see the walls of Fās. The umarāʾ of al-Andalus ask the opposite question."
  umy_post.3.a: "The court will winter in Fās."
  umy_post.3.b: "Ishbīliya is the only seat of the crown."
 
@@ -29,25 +29,25 @@
  umy_post.4.c: "Let the tribes sort him out."
 
  umy_post.5.title: "The Ḥafṣids Watch"
- umy_post.5.desc: "An embassy has come from [umy_tunis.GetName], heavy with gifts and very polite. [umy_hafsid_sultan.GetName] congratulates the Emperor on his union with Fās, and asks, at some length and without quite saying so, whether the Emperor has any plans for Tūnis."
+ umy_post.5.desc: "An embassy has come from [SCOPE.sCountry('umy_tunis').GetName], heavy with gifts and very polite. [SCOPE.sCharacter('umy_hafsid_sultan').GetName] congratulates the Emperor on his union with Fās, and asks, at some length and without quite saying so, whether the Emperor has any plans for Tūnis."
  umy_post.5.a: "Reassure him: his crown is his own."
  umy_post.5.b: "Remind him that he too descends from Yūsuf I."
 
  umy_post.9.title: "The Two Shores Parted"
- umy_post.9.desc: "The union is broken. [umy_target.GetName] has its own crown again, and the court of Ishbīliya is learning what the Marīnids learned before it: a crown taken is a crown that can be lost."
+ umy_post.9.desc: "The union is broken. [SCOPE.sCountry('umy_target').GetName] has its own crown again, and the court of Ishbīliya is learning what the Marīnids learned before it: a crown taken is a crown that can be lost."
  umy_post.9.a: "Then we will take it again."
 
  umy_post.21.title: "The Bride's Choice"
- umy_post.21.desc: "War has come between her husband's house and her father's, and [umy_marinid_bride.GetName] has asked the Emperor for an audience. She will stay, she says, if he wishes it. Or she will go home, if he would rather not have a Marīnid in the palace while Marīnids are dying."
+ umy_post.21.desc: "War has come between her husband's house and her father's, and [SCOPE.sCharacter('umy_marinid_bride').GetName] has asked the Emperor for an audience. She will stay, she says, if he wishes it. Or she will go home, if he would rather not have a Marīnid in the palace while Marīnids are dying."
  umy_post.21.a: "Stay. Your place is here."
  umy_post.21.b: "Go home to your father, with our blessing."
 
  umy_post.22.title: "The Partisan Rises"
- umy_post.22.desc: "[umy_partisan.GetName] has kept his word. As our armies crossed the Strait he raised his banner behind the sultan's lines, and the tribes of the south are with him."
+ umy_post.22.desc: "[SCOPE.sCharacter('umy_partisan').GetName] has kept his word. As our armies crossed the Strait he raised his banner behind the sultan's lines, and the tribes of the south are with him."
  umy_post.22.a: "A prince of his word."
 
  umy_post.23.title: "The Gates of Fās"
- umy_post.23.desc: "Our banners fly over the capital of [umy_target.GetName]. The notables who would not swear in the hall of the palace have come to the camp instead, to ask what terms the Emperor will give."
+ umy_post.23.desc: "Our banners fly over the capital of [SCOPE.sCountry('umy_target').GetName]. The notables who would not swear in the hall of the palace have come to the camp instead, to ask what terms the Emperor will give."
  umy_post.23.a: "One crown. Nothing less."
 
  STATIC_MODIFIER_NAME_umy_marinid_pretender: "A Marīnid Pretender"
