@@ -63618,5 +63618,77 @@
   "years_subject_under_CAS": 0.0,
   "years_as_subject": 0.0
  },
+ "charters": [
+  {
+   "id": 184549401,
+   "province": "bahamas_province",
+   "target": "guanima",
+   "months": 29,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 16777261,
+   "province": "baracoa_province",
+   "target": "guantanamo",
+   "months": 29,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 117440546,
+   "province": "bayamo_province",
+   "target": "bani_cuba",
+   "months": 29,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 150994973,
+   "province": "camaguey_province",
+   "target": "mabuya",
+   "months": 29,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 369098753,
+   "province": "havana_province",
+   "target": "guaniguanico",
+   "months": 29,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 50331695,
+   "province": "kabinda_province",
+   "target": "malemba",
+   "months": 47,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 234881043,
+   "province": "moron_province",
+   "target": "guamuhaya",
+   "months": 29,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": []
+  }
+ ],
  "wars": []
 }

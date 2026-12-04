@@ -361,6 +361,22 @@ if i >= 0:
                    'years_as_subject': round(fx(var('GRA_years_as_subject_variable')), 3)}
 del sit
 
+# ---------- colonial charters: crown land still being settled, and who it is meant for ----------
+# A charter's province is not yet organised: its towns are the crown's until it is handed to the
+# subject named in goal_subject (goal=expand_subject); keep_as_territory keeps it under the crown.
+CM = rd('colony_manager'); CM = CM[CM.find('\tdatabase={'):]
+charters = []
+for cid_, body in re.findall(r'\n(\d+)=\{\n(.*?)\n\}', CM, re.S):
+    g = lambda key: (re.search(r'\n\t' + key + r'=(\S+)', '\n' + body) or [None, None])[1]
+    if g('country') != str(CID): continue
+    gs = g('goal_subject')
+    charters.append({'id': int(cid_), 'province': g('prov'), 'target': locname(g('target')) if g('target') else None,
+                     'months': int(g('months') or 0), 'goal': g('goal'), 'for': TAGS.get(int(gs)) if gs else None,
+                     'set_by_hand': g('goal_manually_set') == 'yes',
+                     'crown_locations': sorted(k for k, v in mine.items() if v.get('province') == g('prov'))})
+R['charters'] = sorted(charters, key=lambda c: c['province'] or '')
+del CM
+
 # ---------- wars that involve us, as a party or as an ally who can be called ----------
 W = rd('war_manager'); W = W[W.find('\tdatabase={'):]
 starts = [(int(mm.group(1)), mm.start()) for mm in re.finditer(r'\n(\d+)=\{', W)]

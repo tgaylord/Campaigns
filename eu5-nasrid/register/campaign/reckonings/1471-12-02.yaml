@@ -137,8 +137,10 @@ beats:
     'on': '1471-11-01'
     kind: land
     what: >-
-      Western Hispaniola becomes the Viceroyalty of Unaydilus, "little Andalus", under ʿAbd al-Qādir, with its
-      seat at Baynoa: five towns and nearly nineteen thousand people
+      The settlement of Marien, in the north-west of Hispaniola, is complete, and its five towns become the
+      Viceroyalty of Unaydilus, "little Andalus", under ʿAbd al-Qādir, with its seat at Baynoa and nearly nineteen
+      thousand people. The crown's four other charters on the island, at Jaragua, Maguana, Magua and Higüey, are
+      rewritten in its favour: each province passes to Unaydilus as it is settled
     where:
       - unaydilus
     threads:
@@ -265,7 +267,7 @@ tellings:
     text: |
       While Ishbīliya went hungry, the islands ate. The maize and timber the crown had paid for in Kūba came in, and by the end of 876 the viceroyalty's market was harvesting four times what its people ate. In Ṣafar 875 the province of Bayamo was settled and passed to the viceroy, and Kūba counted thirty-eight towns and a hundred thousand souls. [Mumina bint Ismāʿīl](person:mumina-bint-ismail) of the dīwān, who had taken to designing the settlers' towns herself, was sending shiploads of families across the Sea of Darkness each season, and the ships did not come back empty.
 
-      At the bottom of Africa the settlers of [al-Rajāʾ](place:al-raja) finished their work in Dhū al-Qaʿda 875, and the Cape became a colony of its own under Maḥmūd, a man born on that coast to the first settlers, with four towns and five thousand people. The captains of the India road had a harbour of their own at last, and the colony was already reaching east and north along the shore. Six months later the western half of Hispaniola became the Viceroyalty of [Unaydilus](place:unaydilus), "little Andalus", under ʿAbd al-Qādir, at Baynoa. The court's grammarians spent a week explaining the name, and the settlers took it at once.
+      At the bottom of Africa the settlers of [al-Rajāʾ](place:al-raja) finished their work in Dhū al-Qaʿda 875, and the Cape became a colony of its own under Maḥmūd, a man born on that coast to the first settlers, with four towns and five thousand people. The captains of the India road had a harbour of their own at last, and the colony was already reaching east and north along the shore. Six months later the settlers of Marien, in the north-west of Hispaniola, finished theirs, and its five towns became the Viceroyalty of [Unaydilus](place:unaydilus), "little Andalus", under ʿAbd al-Qādir, at Baynoa; the crown's charters for the rest of the island were rewritten so that each province would pass to the viceroy as it was settled. The court's grammarians spent a week explaining the name, and the settlers took it at once.
 
       On the plains far to the north, Najīb ʿAlawī's column had found a village that turned out with drums and a swept plaza and more food than the men had seen in a month. The interpreters warned him that a welcome so warm is never free, and that what is pressed on a guest in one breath is counted against him in the next. Najīb answered it with open hands and an open purse, and the headman gave him guides and porters for the road to Quivira.
 

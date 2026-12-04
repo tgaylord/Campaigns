@@ -77831,5 +77831,126 @@
   "years_subject_under_CAS": 0.0,
   "years_as_subject": 0.0
  },
+ "charters": [
+  {
+   "id": 184549401,
+   "province": "bahamas_province",
+   "target": "guanahani",
+   "months": 185,
+   "goal": "expand_subject",
+   "for": "AAA47",
+   "set_by_hand": true,
+   "crown_locations": [
+    "abacoa",
+    "bahama",
+    "caycos",
+    "eleuthera",
+    "exuma",
+    "guanima",
+    "inagua",
+    "jumento",
+    "lucayoneque"
+   ]
+  },
+  {
+   "id": 218103829,
+   "province": "chainouqua_province",
+   "target": "bredasdorp",
+   "months": 27,
+   "goal": "expand_subject",
+   "for": "AAA56",
+   "set_by_hand": false,
+   "crown_locations": [
+    "agulhas",
+    "klipgat"
+   ]
+  },
+  {
+   "id": 50331693,
+   "province": "cochoqua_province",
+   "target": "chariguriqua",
+   "months": 27,
+   "goal": "expand_subject",
+   "for": "AAA56",
+   "set_by_hand": false,
+   "crown_locations": [
+    "cochoqua",
+    "uri_ae_ona"
+   ]
+  },
+  {
+   "id": 184549390,
+   "province": "gouriqua_province",
+   "target": "hessequa",
+   "months": 27,
+   "goal": "expand_subject",
+   "for": "AAA56",
+   "set_by_hand": false,
+   "crown_locations": [
+    "gouriqua",
+    "gouritsmond"
+   ]
+  },
+  {
+   "id": 16777271,
+   "province": "higuey_province",
+   "target": "yuma",
+   "months": 66,
+   "goal": "expand_subject",
+   "for": "AAA11",
+   "set_by_hand": false,
+   "crown_locations": [
+    "bavaro",
+    "boya",
+    "hicayagua"
+   ]
+  },
+  {
+   "id": 318767117,
+   "province": "jaragua_province",
+   "target": "guanabo",
+   "months": 66,
+   "goal": "expand_subject",
+   "for": "AAA11",
+   "set_by_hand": false,
+   "crown_locations": [
+    "baoruco",
+    "cayguani",
+    "guacayakima",
+    "jaragua",
+    "yaguana"
+   ]
+  },
+  {
+   "id": 100663345,
+   "province": "magua_province",
+   "target": "magorix",
+   "months": 66,
+   "goal": "expand_subject",
+   "for": "AAA11",
+   "set_by_hand": false,
+   "crown_locations": [
+    "bohio",
+    "ciguayo",
+    "cubao",
+    "samana"
+   ]
+  },
+  {
+   "id": 59,
+   "province": "maguana_province",
+   "target": "banique",
+   "months": 66,
+   "goal": "expand_subject",
+   "for": "AAA11",
+   "set_by_hand": false,
+   "crown_locations": [
+    "azua",
+    "bani",
+    "jarabacoa",
+    "maguana"
+   ]
+  }
+ ],
  "wars": []
 }

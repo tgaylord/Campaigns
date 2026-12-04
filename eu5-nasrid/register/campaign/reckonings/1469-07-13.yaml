@@ -309,6 +309,22 @@ beats:
     detail:
       Dearth in the Land: −50% food and −15% production, for ten years, easing
       Trent: a time of struggle on the mainland, which only feeds the desire for new lands overseas
+  - id: 1469-07-13-jazirat-tilla-kept
+    'on': '1469-07-13'
+    kind: land
+    minor: true
+    what: >-
+      The settlement of Jazīrat Tilla is complete, and the island stays the crown's own: a waystation for the
+      ships of the Cape road, ruled from Ishbīliya, not handed to a viceroyalty
+    where:
+      - jazirat-tilla
+    threads:
+      - voyages
+    from:
+      - save
+    cite: saves of 31 August 1466 (the charter, three months old) and 13 July 1469 (the town held, the charter gone)
+    detail:
+      the date: some time between the two saves; the game keeps no record of the day
   - id: 1469-07-13-the-realm-in-the-lean-year
     'on': '1469-07-13'
     kind: realm

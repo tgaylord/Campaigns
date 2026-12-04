@@ -71423,5 +71423,138 @@
   "years_subject_under_CAS": 0.0,
   "years_as_subject": 0.0
  },
+ "charters": [
+  {
+   "id": 184549401,
+   "province": "bahamas_province",
+   "target": "exuma",
+   "months": 136,
+   "goal": "expand_subject",
+   "for": "AAA47",
+   "set_by_hand": true,
+   "crown_locations": [
+    "abacoa",
+    "caycos",
+    "eleuthera",
+    "guanima"
+   ]
+  },
+  {
+   "id": 117440546,
+   "province": "bayamo_province",
+   "target": "bayamo",
+   "months": 136,
+   "goal": "expand_subject",
+   "for": "AAA47",
+   "set_by_hand": true,
+   "crown_locations": [
+    "bani_cuba",
+    "cayaguayo",
+    "cueiba",
+    "lora",
+    "macaca"
+   ]
+  },
+  {
+   "id": 33554477,
+   "province": "goringhaikona_province",
+   "target": "gorachouqua",
+   "months": 18,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": [
+    "goringhaiqua"
+   ]
+  },
+  {
+   "id": 16777271,
+   "province": "higuey_province",
+   "target": "bavaro",
+   "months": 17,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": [
+    "boya"
+   ]
+  },
+  {
+   "id": 318767117,
+   "province": "jaragua_province",
+   "target": "cayguani",
+   "months": 17,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 100663345,
+   "province": "magua_province",
+   "target": "cubao",
+   "months": 17,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": [
+    "samana"
+   ]
+  },
+  {
+   "id": 59,
+   "province": "maguana_province",
+   "target": null,
+   "months": 17,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": [
+    "azua"
+   ]
+  },
+  {
+   "id": 436207619,
+   "province": "marien_province",
+   "target": null,
+   "months": 17,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": [
+    "tortuga"
+   ]
+  },
+  {
+   "id": 234881043,
+   "province": "moron_province",
+   "target": "cubanacan",
+   "months": 136,
+   "goal": "expand_subject",
+   "for": "AAA47",
+   "set_by_hand": true,
+   "crown_locations": [
+    "central_sabaneque",
+    "east_cubanacan",
+    "east_sabaneque",
+    "guamuhaya",
+    "magon",
+    "ornofay",
+    "sabana"
+   ]
+  },
+  {
+   "id": 285212680,
+   "province": "xaymaca_province",
+   "target": null,
+   "months": 21,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": true,
+   "crown_locations": [
+    "anaya"
+   ]
+  }
+ ],
  "wars": []
 }

@@ -316,6 +316,23 @@ else:
     for k in sorted(tp - tnk, key=str):
         if TAG in (k[1], k[2]) and k[0] not in ('opinion_improvement', 'building_spy_network', 'curry_favors'): add('Abroad', f'- Ended with {tagname(other(k))}: {words(k)}.')
 
+    # the colonial charters: crown land being settled, and what became of each charter since the last save
+    pn = lambda x: (x or '').replace('_province', '').replace('_', ' ').title()
+    goal = lambda c: f'for {tagname(c["for"])}' if c.get('for') else 'to found a new viceroyalty' if c.get('goal') == 'form_colonial_nation' else 'kept by the crown'
+    if 'charters' in E:
+        cn_, cp_ = {c['province']: c for c in E['charters']}, {c['province']: c for c in P.get('charters') or []}
+        who_has = lambda X, prov: sorted({t for t, sd in (X.get('subjects') or {}).items() for v in sd['locations'].values() if v.get('province') == prov})
+        for k in sorted(cn_.keys() - cp_.keys()):
+            add('Charters', f'- New charter: {pn(k)}, {goal(cn_[k])} ({len(cn_[k]["crown_locations"])} of the crown\'s towns there so far).')
+        for k in sorted(cp_.keys() & cn_.keys()):
+            if cp_[k].get('for') != cn_[k].get('for') or cp_[k].get('goal') != cn_[k].get('goal'): add('Charters', f'- {pn(k)} now {goal(cn_[k])} (was {goal(cp_[k])}).')
+        for k in sorted(cp_.keys() - cn_.keys()):
+            to = [t for t in who_has(E, k) if t not in who_has(P, k)] or who_has(E, k)
+            crown = [l for l, v in E['realm']['locations'].items() if v.get('province') == k]
+            add('Charters', f'- Charter ended: {pn(k)} ({goal(cp_[k])}). ' + (f'Its towns are now {", ".join(tagname(t) for t in to)}\'s: a handover.' if to else f'The crown keeps {len(crown)} town{"s" if len(crown) != 1 else ""} there: now ruled directly.' if crown else 'The crown holds nothing there now.'))
+        still = [f'{pn(k)} {goal(c)} ({len(c["crown_locations"])})' for k, c in sorted(cn_.items()) if c.get('goal') != 'keep_as_territory']
+        if still: add('Charters', '- Crown land still under charter (towns): ' + '; '.join(still) + '. Write it as charter land, not as a crown colony (SYSTEMS.md).')
+
     # law
     for key, label in (('laws', 'Law'), ('privileges', 'Privilege'), ('reforms', 'Reform')):
         objs = lambda X: {(x.get('slot'), x['object']) if key == 'laws' else x['object']: x for x in X['country'].get(key) or []}
@@ -340,7 +357,7 @@ else:
         if mv: add('Peoples', f'- Shares by {label}: ' + ', '.join(f'{k.replace("_", " ").capitalize()} {"+" if d > 0 else "−"}{abs(d):.1f} points' for d, k in mv) + '.')
 
     if flags: L += ['## Ask before writing', ''] + [f'- {x}' for x in flags] + ['']
-    for head in ('The numbers', 'Land', 'War and peace', 'The court', 'Births and deaths', 'Law and government', 'Abroad', 'Building', 'Peoples'):
+    for head in ('The numbers', 'Land', 'War and peace', 'The court', 'Births and deaths', 'Law and government', 'Abroad', 'Charters', 'Building', 'Peoples'):
         if sec.get(head): L += [f'## {head}', ''] + sec[head] + ['']
     if not sec: L += ['Nothing the tool tracks has changed.', '']
 todo = list(dict.fromkeys(todo))

@@ -263,7 +263,11 @@ if (campaign.map?.inset) {
     if (!ours.length && !subs.length) { outs[r.date] = null; continue; }
     const mine = new Set([...ours, ...subs]);
     const join = (tags) => tags.map((t) => all[t]?.d ?? "").join("");
-    outs[r.date] = { o: shape(join(ours)), s: shape(join(subs)),
+    // crown land under a colonial charter: still the crown's, but being settled for a viceroyalty (or for a new one)
+    const cfile = I.charters ? path.join(ROOT, I.charters.replace("{date}", r.date)) : null;
+    const ch = cfile && fs.existsSync(cfile) ? JSON.parse(fs.readFileSync(cfile, "utf8")) : {};
+    const c = Object.entries(ch).map(([t, v]) => [shape(v.d), t === "NEW" ? "a new viceroyalty" : labels[t] ?? tagNames[t]?.name ?? t, Math.round(v.c[0]), Math.round(v.c[1])]);
+    outs[r.date] = { o: shape(join(ours)), s: shape(join(subs)), c,
       n: Object.entries(all).filter(([t, v]) => !ours.includes(t) && v.px >= 400 && (labels[t] || tagNames[t]?.name))
         .map(([t, v]) => [labels[t] ?? tagNames[t].name, Math.round(v.c[0]), Math.round(v.c[1]), subs.includes(t) ? 1 : 0]) };
   }

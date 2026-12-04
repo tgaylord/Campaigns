@@ -156,6 +156,7 @@ map:
     say: The viceroyalties of the western isles, on a chart of their own.
     chart: ../data/map/west.json
     realms: ../data/map/west/realms-{date}.json
+    charters: ../data/map/west-charters/realms-{date}.json
     view:
       - 230
       - 170

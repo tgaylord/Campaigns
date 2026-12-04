@@ -62304,6 +62304,28 @@
   "years_subject_under_CAS": 0.0,
   "years_as_subject": 0.0
  },
+ "charters": [
+  {
+   "id": 184549398,
+   "province": "bonny_province",
+   "target": "calabar",
+   "months": 27,
+   "goal": "keep_as_territory",
+   "for": null,
+   "set_by_hand": true,
+   "crown_locations": []
+  },
+  {
+   "id": 50331695,
+   "province": "kabinda_province",
+   "target": "malemba",
+   "months": 4,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": false,
+   "crown_locations": []
+  }
+ ],
  "wars": [
   {
    "id": 805306374,

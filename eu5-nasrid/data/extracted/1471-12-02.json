@@ -73440,6 +73440,122 @@
   "years_subject_under_CAS": 0.0,
   "years_as_subject": 0.0
  },
+ "charters": [
+  {
+   "id": 184549401,
+   "province": "bahamas_province",
+   "target": "lucayoneque",
+   "months": 165,
+   "goal": "expand_subject",
+   "for": "AAA47",
+   "set_by_hand": true,
+   "crown_locations": [
+    "abacoa",
+    "caycos",
+    "eleuthera",
+    "exuma",
+    "guanima",
+    "inagua",
+    "jumento"
+   ]
+  },
+  {
+   "id": 218103829,
+   "province": "chainouqua_province",
+   "target": "agulhas",
+   "months": 7,
+   "goal": "expand_subject",
+   "for": "AAA56",
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 50331693,
+   "province": "cochoqua_province",
+   "target": "uri_ae_ona",
+   "months": 7,
+   "goal": "expand_subject",
+   "for": "AAA56",
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 184549390,
+   "province": "gouriqua_province",
+   "target": "gouritsmond",
+   "months": 7,
+   "goal": "expand_subject",
+   "for": "AAA56",
+   "set_by_hand": false,
+   "crown_locations": []
+  },
+  {
+   "id": 16777271,
+   "province": "higuey_province",
+   "target": "hicayagua",
+   "months": 46,
+   "goal": "expand_subject",
+   "for": "AAA11",
+   "set_by_hand": false,
+   "crown_locations": [
+    "bavaro",
+    "boya"
+   ]
+  },
+  {
+   "id": 318767117,
+   "province": "jaragua_province",
+   "target": "guacayakima",
+   "months": 46,
+   "goal": "expand_subject",
+   "for": "AAA11",
+   "set_by_hand": false,
+   "crown_locations": [
+    "cayguani",
+    "jaragua"
+   ]
+  },
+  {
+   "id": 100663345,
+   "province": "magua_province",
+   "target": "bohio",
+   "months": 46,
+   "goal": "expand_subject",
+   "for": "AAA11",
+   "set_by_hand": false,
+   "crown_locations": [
+    "cubao",
+    "samana"
+   ]
+  },
+  {
+   "id": 59,
+   "province": "maguana_province",
+   "target": "jarabacoa",
+   "months": 46,
+   "goal": "expand_subject",
+   "for": "AAA11",
+   "set_by_hand": false,
+   "crown_locations": [
+    "azua",
+    "bani"
+   ]
+  },
+  {
+   "id": 285212680,
+   "province": "xaymaca_province",
+   "target": "aguacadiba",
+   "months": 50,
+   "goal": "form_colonial_nation",
+   "for": null,
+   "set_by_hand": true,
+   "crown_locations": [
+    "anaya",
+    "maynoa",
+    "yaguabo"
+   ]
+  }
+ ],
  "wars": [
   {
    "id": 520093714,

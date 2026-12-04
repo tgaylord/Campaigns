@@ -152,10 +152,13 @@ function Inset({ date, lens }: { date: string; lens: "hold" | "grew" }) {
   return (
     <figure className="inset">
       <svg className="land" viewBox={v.join(" ")} role="img" aria-label={`${I.title}, ${date.slice(0, 4)}`} preserveAspectRatio="xMidYMid slice">
+        <defs><pattern id="charter-hatch" width={u * 1.6} height={u * 1.6} patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect className="hatch-gap" x="0" y="0" width={u * 0.7} height={u * 1.6} /></pattern></defs>
         <path className="l-land" d={I.coast} />
         {lens === "hold" && (
           <>
             <path className="l-subject" d={S[x.s]} /><path className="l-ours" d={S[x.o]} />
+            {x.c.map(([d, , ], k) => <path key={`c${k}`} className="l-charter" d={S[d]} />)}
+            {x.c.map(([, to, cx, cy]) => <text key={`t${to}`} className="nb charter" x={cx} y={cy + u * 5.2} textAnchor="middle" style={{ fontSize: u * 3.3, strokeWidth: u * 0.8 }}>{`settling for ${to}`}</text>)}
             {x.n.map(([n, cx, cy, sub]) => <text key={n} className={`nb${sub ? " ally" : ""}`} x={cx} y={cy} textAnchor="middle" style={{ fontSize: u * 4.2, strokeWidth: u * 0.9 }}>{n}</text>)}
           </>
         )}
@@ -165,6 +168,7 @@ function Inset({ date, lens }: { date: string; lens: "hold" | "grew" }) {
         })}
       </svg>
       <figcaption><b>{I.title}</b> {I.say}</figcaption>
+      {lens === "hold" && <p className="map-key"><span><i className="sw l-ours" />Ruled by the crown</span>{x.c.length > 0 && <span><i className="sw sw-charter" />Crown land under charter, to be handed to a viceroyalty once settled</span>}{x.s > 0 && <span><i className="sw l-subject" />Viceroyalties</span>}</p>}
     </figure>
   );
 }
