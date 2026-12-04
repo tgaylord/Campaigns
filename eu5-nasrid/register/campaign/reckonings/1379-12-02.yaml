@@ -183,6 +183,7 @@ beats:
       - qurtuba
     threads:
       - towns
+      - umayyad-claim
     from:
       - seen
       - told
@@ -230,11 +231,19 @@ beats:
   - id: 1378-07-09-tunis-marriage
     'on': '1378-07-09'
     kind: marriage
-    what: A royal marriage binds al-Andalus to the Ḥafṣids of Tunis
+    what: >-
+      A royal marriage binds al-Andalus to the Ḥafṣids of Tunis: very likely the wedding of the Emperor's sister
+      Umm al-Fatḥ bint Yūsuf, sixteen, daughter of Tizemt the Ḥafṣid, to the Ḥafṣid prince Abū Yaḥyā. Their
+      grandson will be sultan of Tūnis
+    who:
+      - umm-al-fath-bint-yusuf
     minor: true
+    threads:
+      - house
+      - umayyad-claim
     from:
       - save
-    cite: save of 2 December 1379
+    cite: save of 2 December 1379; her husband from the save of 1 August 1473
     detail:
       with: TUN
   - id: 1379-04-jamaa-of-the-capital

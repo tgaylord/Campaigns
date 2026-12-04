@@ -286,6 +286,7 @@ beats:
     threads:
       - two-princes
       - house
+      - umayyad-claim
     from:
       - save
     cite: save of 5 November 1423

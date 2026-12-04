@@ -1,0 +1,19 @@
+name: Abū Ḥammū ibn Yaḥyā
+arabic: أبو حمو بن يحيى
+house: Marīnid
+born: '1424-08-29'
+father: yahya-marinid
+roles:
+  - sultan of Fās (from 1469)
+traits:
+  - tax_optimizer
+  - well_connected
+note: >-
+  Sultan of the Marīnids of Fās from 9 July 1469, son of the sultan Yaḥyā and so a first cousin of the Emperor
+  Yūsuf II, whose mother Tella was Yaḥyā's sister; through his great-grandmother Jadīla bint Yūsuf he descends
+  from Yūsuf I of Gharnāṭa. He has seven sons, the heir Muḥammad (born 1449) first among them, and many
+  daughters; his daughter Tudert married Saʿd ibn Ismāʿīl, the Emperor's grandson, on 8 July 1473. Morocco's
+  only ally is al-Andalus (save of 1 August 1473).
+game:
+  id: 16796775
+  name: Abu Hammu

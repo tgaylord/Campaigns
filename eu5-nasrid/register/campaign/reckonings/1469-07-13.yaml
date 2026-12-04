@@ -48,6 +48,7 @@ beats:
       - yusuf-ibn-ismail-ibn-muhammad
     threads:
       - europe
+      - umayyad-claim
     from:
       - seen
     cite: Trent's screens of 1 May 1467

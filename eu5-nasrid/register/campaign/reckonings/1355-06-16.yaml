@@ -164,6 +164,7 @@ beats:
       - dua-marinid
     threads:
       - house
+      - umayyad-claim
     from:
       - told
     cite: Trent's account (about 12 August 1354)
@@ -181,6 +182,7 @@ beats:
       - tizemt-hafsid
     threads:
       - house
+      - umayyad-claim
     from:
       - told
     cite: Trent's account

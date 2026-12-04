@@ -131,6 +131,8 @@ beats:
     where:
       - ishbiliyya
       - qurtuba
+    threads:
+      - umayyad-claim
     from:
       - seen
       - told

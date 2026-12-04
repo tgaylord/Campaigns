@@ -12,6 +12,7 @@ roles:
 traits:
   - child_shrewd
   - accomplished_sailor
+  - babbling_buffoon
 stats:
   adm: 66
   dip: 59
@@ -49,6 +50,17 @@ drives:
     text: Speaks for the duke of Athens, the admiral he once beat off Terracina, when Athens offers fealty.
     by: chronicle
     source: Of the Peace of Balarm and the Duke of Athens
+  - from: '1473-08-01'
+    text: >-
+      A babbling buffoon at the table of kings, beside a father who had the silver tongue: he means well and
+      talks to every envoy himself, and the envoys stop listening. Capable all the same.
+    by: trent
+    source: Trent's screen and account, save of 1 August 1473
+  - from: '1473-07-08'
+    text: >-
+      Wants the Marīnid crown itself: the West under one crown, as the Franks are making one of France.
+    by: trent
+    source: Trent's direction, December 2026
 ties:
   - with: tiramakhan-mali
     kind: kin

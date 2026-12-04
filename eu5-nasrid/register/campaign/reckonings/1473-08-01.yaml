@@ -21,6 +21,7 @@ beats:
       - yusuf-ibn-ismail-ibn-muhammad
     threads:
       - voyages
+      - umayyad-claim
     from:
       - seen
     cite: Trent's screens of 1 May 1473
@@ -74,6 +75,7 @@ beats:
       - ismail-ibn-yusuf-ibn-ismail
     threads:
       - house
+      - umayyad-claim
     from:
       - save
       - told
@@ -167,6 +169,30 @@ beats:
     from:
       - save
     cite: save of 1 August 1473
+  - id: 1473-07-08-one-grandfather-three-crowns
+    'on': '1473-07-08'
+    kind: realm
+    what: >-
+      At Saʿd's wedding the Emperor toasts his Marīnid bride by reciting her descent from Yūsuf I, and his own,
+      and the Ḥafṣid sultan's: one grandfather, three crowns. The court talks of the West under one crown, as
+      the Franks are making one of France, and the Emperor sets his mind on the Marīnid throne itself
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+      - saad-ibn-ismail-ibn-yusuf
+      - abu-hammu-ibn-yahya
+      - ismail-ibn-yusuf-ibn-ismail
+    threads:
+      - umayyad-claim
+      - house
+    from:
+      - told
+      - save
+    cite: Trent's account and screen; descents from the save of 1 August 1473
+    detail:
+      the Emperor: a babbling buffoon in diplomacy (the game's trait), beside a silver-tongued father
+      Abū Ḥammū of Fās: the Emperor's first cousin, great-grandson of Jadīla bint Yūsuf, with seven sons
+      Abū Yaḥyā of Tūnis: grandson of Umm al-Fatḥ bint Yūsuf
+      the aim: the Marīnid crown whole, not a war of bites
 tellings:
   - id: 0878-03-06-of-the-peace-of-melfi
     'on': '1473-08-01'
@@ -259,7 +285,39 @@ tellings:
       - The secretaries' reading; the council's debate; the ships and the estates of Constantina and Sanlúcar.
       - Sugar and cotton, and the treasurers' plans in those words.
       - The ʿulamāʾ's silence.
+  - id: 0878-02-11-of-the-map-on-the-wall
+    'on': '1473-07-08'
+    title: Of the Map on the Wall
+    book: book-of-the-golden-century
+    verse: '17:37'
+    who:
+      - yusuf-ibn-ismail-ibn-muhammad
+      - ismail-ibn-yusuf-ibn-ismail
+      - saad-ibn-ismail-ibn-yusuf
+      - abu-hammu-ibn-yahya
+    where:
+      - ishbiliyya
+    covers:
+      - 1473-07-08-one-grandfather-three-crowns
+    text: |
+      The court knew the Emperor [Yūsuf](person:yusuf-ibn-ismail-ibn-muhammad) for two things. At sea there had been no better captain in the house of Naṣr for a hundred years; he had sunk Genoese and Athenians and Sicilians, and the sailors still called him the admiral. At the table of kings he was another man. His father Ismāʿīl had been the silver tongue of his age, who could tell an envoy exactly what he wished to hear and send him home happy and empty-handed. The son talked to every envoy himself, at length, and meant every word of it, and the envoys went home and wrote to their masters that the Emperor of al-Andalus was a babbling buffoon. His secretaries kept the letters from him. They could not keep the reputation.
+
+      The wedding showed both. At the feast for [Saʿd](person:saad-ibn-ismail-ibn-yusuf) and Tudert in Ṣafar 878 the Emperor rose to toast the bride and gave, instead, her pedigree. Her father the sultan [Abū Ḥammū](person:abu-hammu-ibn-yahya) was his own first cousin, the son of his mother's brother. Her great-great-grandmother Jadīla had been a daughter of Yūsuf I, and the Emperor himself was Yūsuf I's grandson's grandson's son, and through his mother Jadīla's great-grandson besides. At this point he lost count on his fingers, and the hall laughed with him. In Tūnis, he went on, the sultan Abū Yaḥyā was the grandson of the lady Umm al-Fatḥ, another daughter of the same Yūsuf. "One grandfather," he said, "and three crowns. In France they have made one crown out of the English and the French, and they share nothing but a quarrel." The Marīnid envoys smiled into their cups. The heir [Ismāʿīl](person:ismail-ibn-yusuf-ibn-ismail), who had his grandfather's tongue, spent the rest of the night assuring them it had been a joke.
+
+      It was not, and the court knew it. Thirty-one years had passed since the Golden Century was proclaimed, and every one of them had made the realm prouder. It had taken Sicily, led its allies against Genoa, broken Naples and mastered the sea beyond the horizon; the Christian envoys came with gifts, and the name of Yūsuf was spoken like the names of the caliphs. Fās and Tūnis had once crossed the Strait to save Gharnāṭa, and the Marīnids had crossed it twice more to subdue her; now they were al-Andalus's only friends, and had no others. In the verses of the court poets and the talk of the young umarāʾ the allies became "our cousins of the Maghrib", and then simply "the Maghrib". The old Mamlūk party, what was left of it, said that this was how alliances ended. The ʿulamāʾ were asked whether the lands of the Umayyads could be one crown again, and gave several answers.
+
+      The Emperor did not ask the ʿulamāʾ. He asked his admirals, the only council he had ever listened to, and told them what he did not want: no more wars for a province here and a port there, no war of bites. Abū Ḥammū had seven sons and a well-kept treasury, and he would not give up the throne of Fās for a toast. Then it would have to be had whole. The next morning the Emperor went into the hall of the dīwān, where the jurists' map of the Umayyad borders had hung for twenty-six years since his father called it a sword that does not leave the scabbard, and stood in front of it for most of the afternoon. When he left, he had it taken down and carried to his own rooms.
+
+      *And do not walk upon the earth exultantly. Indeed, you will never tear the earth apart, and you will never reach the mountains in height.*
+    behind: |
+      **What the save shows.** The Emperor Yūsuf II has the trait babbling_buffoon (and accomplished_sailor). Abū Ḥammū, sultan of Morocco since 9 July 1469 (born 1424; tax optimizer, well connected), is the son of Yaḥyā (born 1401), whose sister Tella was the Emperor's mother; both are children of Abū Ḥammū (born 1379), son of Abū al-Faḍl and Jadīla bint Yūsuf. Abū Ḥammū has seven sons, the heir Muḥammad (born 1449) first, and Tudert is his daughter. Abū Yaḥyā, sultan of Tunis since 1462 (born 1434), is the son of ʿAbd Allāh (born 1392), son of Umm al-Fatḥ bint Yūsuf. Morocco and Tunis each have one ally, al-Andalus; Morocco and Tunis both follow cognatic primogeniture. The Angevin union of Anjou, France and the Dauphiné dates from 1428.
+
+      **From Trent's account and screen.** The Babbling Buffoon: "While our ruler means well by personally engaging in diplomacy with our neighbors this is not coupled with a talent for conducting negotiations." Yūsuf "is capable, but has a reputation as a babbling buffoon, at least compared to his silver-tongued father. But that doesn't mean he can't have ambitions." As al-Andalus becomes hegemon of the western Mediterranean, the court's opinion of the Marīnids and Ḥafṣids shifts from allies to almost domineering; "how much of their blood runs through our emperors, and how much of ours runs through theirs? Wouldn't it be right for these western realms to be united under a singular crown? The Franks are certainly trying to." The play is for the Moroccan crown itself, not five wars taking bites.
+
+      **Invented colour.**
+      - The toast, the counting on fingers, the envoys and the heir's night of excuses.
+      - The poets, the young umarāʾ, the Mamlūk party and the ʿulamāʾ.
+      - The council of admirals; the afternoon before the map and its removal to the Emperor's rooms.
 questions:
   - The Ottomans now hold a claim to conquer one of our provinces (the save gives only its number). Do you see which one in the game?
-  - Have al-Yūsufiyya and the Cape colony (al-Rajāʾ) been renamed in the game yet?
   - When you carve the south into a ṭāʾifa (or two), shall I propose names? Apulia and Calabria have good old Arabic names to draw on.

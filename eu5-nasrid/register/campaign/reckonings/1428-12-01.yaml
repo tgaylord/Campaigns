@@ -177,6 +177,8 @@ beats:
     who:
       - edward-v-of-england
       - philippe-vii-of-france
+    threads:
+      - umayyad-claim
     from:
       - save
     cite: save of 1 December 1428

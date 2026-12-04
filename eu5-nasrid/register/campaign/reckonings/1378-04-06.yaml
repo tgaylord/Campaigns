@@ -255,6 +255,7 @@ beats:
       - abu-al-fadl-marinid
     threads:
       - house
+      - umayyad-claim
     from:
       - told
     cite: Trent's account, January 1376

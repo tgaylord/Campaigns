@@ -445,6 +445,7 @@ beats:
       - saad-ibn-yusuf
     threads:
       - house
+      - umayyad-claim
     from:
       - save
     cite: save of 16 January 1373

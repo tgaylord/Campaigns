@@ -55,12 +55,18 @@
     Western Ocean and the first settlements there.
 - kind: story
   id: umayyad-claim
-  title: The borders of the Umayyads
+  title: The Umayyad Inheritance
   state: open
-  from: '1447-08-01'
+  from: '1354-08-12'
   premise: >-
-    Since 1447 al-Andalus holds a claim to the old caliphate's borders. Outside Persia and Arabia, nearly all
-    of that land belongs to its allies. The court has not said what the claim is for.
+    For a century the house of Naṣr married into the two other Muslim crowns of the West: Duʿāʾ of Fās and
+    Tizemt of Tūnis came to Yūsuf I, Jadīla went to Fās and Umm al-Fatḥ to the Ḥafṣids, Tella came back from
+    Fās to bear the Emperor Yūsuf II. By the Golden Century the sultans of Fās and Tūnis descend from Yūsuf I as
+    surely as the Emperor does, and since 1447 a map of the Umayyad caliphate's borders, nearly all of it
+    allied land, has hung unused in the hall of the dīwān. In 1473, with Naples beaten and the western sea
+    its own, the court of al-Andalus begins to ask why the West should have three crowns when the Franks are
+    making one of France. Yūsuf II, a capable admiral but a clumsy talker beside his silver-tongued father,
+    means to have the Marīnid crown itself, not a war of bites.
 - kind: story
   id: sicily
   title: Sicily
