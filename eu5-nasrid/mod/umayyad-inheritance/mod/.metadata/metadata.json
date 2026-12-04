@@ -1,0 +1,11 @@
+﻿{
+	"name":	"The Umayyad Inheritance",
+	"id":	"trent.umayyad_inheritance",
+	"version":	"0.1",
+	"supported_game_version":	"1.4.*",
+	"short_description":	"Private mod for the Across the Pillars campaign: the Naṣrid bid for the Marīnid crown.",
+	"tags":	["Alternative history", "Diplomacy", "Events", "Government and Estates"],
+	"relationships":	[],
+	"game_custom_data":	{
+	}
+}

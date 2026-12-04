@@ -1,25 +1,36 @@
-# The Umayyad Inheritance: design, draft 1
+# The Umayyad Inheritance: design, draft 2
 
-A private mod for the Across the Pillars campaign, giving the Naṣrid bid for the Marīnid crown its mechanics. This is design **(ii)**: a custom casus belli and union peace treaty, reached through a chain of events, decisions and one interaction that build the claim's legitimacy. It is shaped so a full situation (iii) can wrap it later without rewriting anything.
+A private mod for the Across the Pillars campaign, giving the Naṣrid bid for the Marīnid crown its mechanics. We build design **(ii)** first: a custom casus belli and union peace treaty, reached through a chain of events, decisions and interactions. Design **(iii)**, a full situation, wraps it later. So every piece of state is kept where a situation can read it, and nothing has to be rewritten.
 
-Nothing is built until the decisions in §7 are settled. Each one is marked **D1, D2, …** with the options and Claude's recommendation; Trent picks.
+The campaign runs in three phases: **Pre-Union** (the case is built), **War** (if Fās refuses) and **Post-Union** (the union is held together). This draft details Pre-Union. War and Post-Union are designed far enough that Pre-Union's state and hooks serve them.
 
-Status: draft 1, 3 December 2026. Game 1.4.9; save of 1 August 1473.
+Status: draft 2, 4 December 2026, after Trent's decisions on D1–D12. Game 1.4.9; save of 1 August 1473. The mod stub is at `Documents\Paradox Interactive\Europa Universalis V\mod\ummayyad_inheritance` (the game's spelling of the folder; the mod id is `trent.umayyad_inheritance`).
+
+What changed from draft 1:
+- §1 records the decisions.
+- The content is split into the three phases (§5 to §7).
+- §4 adds rules that keep the mod working when characters die.
+- §8 adds the second ideation pass.
+- §9 adds the adversarial review, and the design was changed where it failed.
 
 ---
 
-## 1. Scope
+## 1. Decisions taken
 
-**In:**
-- one casus belli and one peace treaty that make Morocco a junior partner in a union under al-Andalus;
-- a legitimacy track (a variable on al-Andalus) with four sources: blood, faith, the tribes, the court;
-- a resistance track on the Marīnid side, so Fās answers;
-- about a dozen events, three or four decisions and one country interaction;
-- two endings: a peaceful bayʿa, or the sword.
-
-**Out, for now:** a situation panel (GUI), a new estate, changes to vanilla objects. Tunis is a sequel that reuses the same effects (§6.6).
-
-**Rule for the mod's code:** additive only. Every key starts `umy_`. No REPLACE or INJECT on vanilla objects. Every check is safe on a save that has never seen the mod (`has_variable`, `?=`).
+| # | Decision | Trent's answer |
+|---|---|---|
+| D1 | Tracks | **Two:** legitimacy (ours) and resolve (Fās's). |
+| D2 | Start | **A decision** Trent takes. |
+| D3 | Crown of Fās | **The Emperor himself, in a union** with al-Andalus as senior partner. It will likely stay a union. |
+| D4 | Pace | **The player can force the question** at legitimacy 50. |
+| D5 | The bayʿa | **A weighted roll**, legitimacy against resolve, shown in the tooltip. |
+| D6 | The buffoon | **A real penalty**, with a better envoy as the fix. *The mod must survive the death of any character in it* (§4). |
+| D7 | Tribes | **One interaction** on Morocco's tribes estate. The confederations are named only in the text. |
+| D8 | Fās's friends | **Morocco can call the Ottomans.** Later: ask the Ḥafṣids, who will have opinions. |
+| D9 | Mamlūks | **A real cost**, mild. |
+| D10 | Tunis | **After Morocco.** |
+| D11 | Names | **Arabic court forms** in event text; the game's names in tooltips. |
+| D12 | Source | **In the repo**, under `eu5-nasrid/mod/umayyad-inheritance/`. |
 
 ---
 
@@ -31,217 +42,228 @@ Read from the save of 1 August 1473 and the 1.4.9 game files. "To verify" marks 
 
 | Fact | Source |
 |---|---|
-| The Golden Century situation is active (since 7 August 1442). European and colonial dominance are both 100; the flashpoint meter is 32.6. | save, situation_manager |
-| The Crown of al-Andalus reform was adopted on 2 June 1469. | save, countries |
-| `cb_restore_ummayad_caliphate` (from "Invoke the Umayyad Legacy") is a superiority war: it conquers and subjugates, and has no union treaty. | research; EU5DB |
-| A "Grand Alliance" against the Colossus has formed before (`gc_grand_alliance_formed_recently`). | save |
-| Yūsuf II, 51: adm 66, dip 59, mil 52; traits accomplished_sailor and **babbling_buffoon**. | save |
-| The heir Ismāʿīl, 34: adm 79, dip 76, mil 47. His son Saʿd, 16, is **sickly** and married to Tudert of Fās. | save |
+| The Golden Century situation is active (since 7 August 1442). European and colonial dominance are both 100; the flashpoint meter is 32.6. | save |
+| The Crown of al-Andalus reform was adopted on 2 June 1469. | save |
+| `cb_restore_ummayad_caliphate` is a superiority war: conquest and subjugation, with no union treaty. | research |
+| A Grand Alliance against the Colossus has formed before (`gc_grand_alliance_formed_recently`). | save |
+| Yūsuf II, 51: 66/59/52; accomplished_sailor, **babbling_buffoon**. | save |
+| The heir Ismāʿīl, 34: 79/76/47. His son Saʿd, 16, is sickly and married to Tudert of Fās. Shams, Saʿd's sister, is married to Süleyman, heir of the Ottomans. | save |
 
 ### Morocco and Tunis
 
 | Fact | Source |
 |---|---|
-| Morocco and Tunis are both monarchies under `cognatic_primogeniture`, and each has al-Andalus as its only ally. | save |
-| Abū Ḥammū of Fās, 48: tax_optimizer, well_connected. He has seven sons. The heir Muḥammad, 24, has two sons. Tudert is far down the line. | save |
-| Morocco's tribes estate (Tamazight) is at 51% satisfaction. Its nobles are losing 232 gold a month. The tribes have a parliament agenda for pasture rights. | save, estate_manager |
-| Abū Yaḥyā of Tunis, 39: unmotivated, kind_hearted, **craven**. His heir ʿUthmān is 8, so a regency is possible if he dies. Tunis's tribes are at 50%. | save |
+| Both are monarchies under `cognatic_primogeniture`, and each has al-Andalus as its only ally. | save |
+| Abū Ḥammū of Fās, 48: tax_optimizer, well_connected. His sons are Muḥammad (the heir, 24, with two sons), Aḥmad (23, battlefield_medic), Yaḥyā (22, honest), Khālid (21), ʿAbd al-ʿAzīz (19) and al-Faḍl (15, child_gifted). His daughters include Tudert (20), now in Ishbīliya, and Tigmi (12, child_ambitious). | save |
+| Morocco's tribes estate (Tamazight) is at 51% satisfaction. Its nobles lose 232 gold a month on 2,783 in hand. | save |
+| Abū Yaḥyā of Tunis, 39: unmotivated, kind_hearted, **craven**. His heir ʿUthmān is 8. | save |
 | The Ottomans hold a conquer-province casus belli on al-Andalus from 1 August 1473. | save |
 
 ### Engine pieces
 
-| Piece | What it gives us | Source |
+| Piece | Use | Source |
 |---|---|---|
-| `peace_treaties/claim_french_throne.txt` | The template. It runs `create_union`, `set_senior_partner`, the `union_establish_seniority_policy` and `change_heir_selection` on the loser, gated on its own casus belli. | file |
-| `casus_belli/claim_throne.txt` | The vanilla claim is hardcoded and can't be created. Its war goal `take_capital_claim_throne` requires naming a character. | file |
-| `add_casus_belli = { type = … target = … }` | Grants a casus belli from script. `break_union.txt` uses it. | file |
-| `on_ruler_death`, `on_ruler_death_delayed`, `on_new_ruler`, `on_union_formation`, `on_marriage_union_formation`, `on_heir_selection_changed` | Hooks for the succession moment. | file `_hardcoded.txt` |
-| `relation_type:union_of_crowns_pact` and the `union_of_crowns_succession` heir law | A vanilla pact that unites two crowns when a ruler dies (England and Scotland). A ready-made model for a peaceful bayʿa. **To verify:** whether two non-Christian monarchies can hold it. | file |
-| `relation_type:inheritance_contract` | An heirless country is inherited by the contract partner when its ruler dies. Useless against seven sons, but a model for script. | file |
-| `place_relative_on_throne`, `propose_ruler` | Only after a union exists, or when the target has a regent and no heir. Useful later for Tunis. | file |
-| `add_estate_satisfaction`, `grant_estate_privilege` | Should run in Morocco's scope from an interaction of ours. **To verify** in a test save. | research, inferred |
+| `peace_treaties/claim_french_throne.txt` | The template: `create_union`, `set_senior_partner`, `union_establish_seniority_policy`, `change_heir_selection`, gated on its own casus belli. | file |
+| `casus_belli/claim_throne.txt` | The vanilla claim is hardcoded. Its war goal **names a character**, and its enthusiasm collapses if the target dies. We avoid it (§9, A3). | file |
+| `add_casus_belli` | Grants a casus belli from script. | file |
+| `on_ruler_death`, `on_ruler_death_delayed`, `on_new_ruler`, `on_union_formation`, `on_union_split`, `on_heir_selection_changed` | Hooks for successions, the union and its breaking. | file |
+| `relation_type:union_of_crowns_pact` | The vanilla England–Scotland pact, which joins two crowns when a ruler dies. **To verify** for two Muslim monarchies. | file |
+| `place_relative_on_throne`, `propose_ruler` | After a union, or during a regency. | file |
+| `add_estate_satisfaction` | In Morocco's scope from our interaction. **To verify.** | inferred |
+| Localization under `main_menu/localization/english/` | Already worked on this PC in Romani Provinciales. | Trent's mod |
 
 ---
 
-## 3. The story spine
+## 3. The state, kept situation-ready
 
-Three acts. The track and the endings in §4 to §6 hang off these.
+All state lives on **al-Andalus** (`c:GRA`), never on Morocco, because Morocco's tag can change: a formable, a union with someone else, or annexation (§9, A1). When design (iii) arrives, the situation reads these same variables.
 
-**Act I. The Map on the Wall (1473–).** Yūsuf takes the map of the Umayyad borders down from the dīwān and starts building the case. The court splits into the Golden Century party, which wants one crown for the West, and the old Mamlūk party, which says this is how alliances end. The genealogists and the jurists go to work, and agents go into the Atlas.
+| Variable | Type | Meaning |
+|---|---|---|
+| `umy_stage` | value | 0 not begun · 1 Pre-Union · 2 the question put · 3 War · 4 Post-Union · −1 abandoned |
+| `umy_target` | country | The crown sought. Morocco now; Tunis in the sequel. Every check uses `var:umy_target`, never the tag. |
+| `umy_legitimacy` | value 0–100 | The case for one crown. |
+| `umy_resolve` | value 0–100 | Fās's will to refuse, kept on our side. Starts at 30. |
+| `umy_heat` | value 0–100 | How openly the court talks about the scheme. Rises with arrogant choices and discovered meddling; drives Mamlūk and Ottoman reactions (§8). |
+| `umy_envoy` | character, optional | The chosen silver tongue (§4). |
+| `umy_claimant_two_houses` | character, optional | A son of Saʿd and Tudert, if born. |
+| Flags | `umy_blood_done`, `umy_fatwa_done`, `umy_sharifs_done`, … | One-time sources used. |
 
-**Act II. The Two Shores.** Fās notices. Abū Ḥammū is a tax-optimizing, well-connected sultan with seven sons, and he won't give up his crown for a toast. He courts the tribes back, looks for friends (the Ottomans, who already hold a claim on al-Andalus), and his resolve hardens. The Emperor's own embassies don't help: he talks too much. Ismāʿīl, who has his grandfather's tongue, does better. Tudert may give Saʿd a son with the blood of both houses.
-
-**Act III. The Bayʿa or the Sword.** At a succession, or when the Emperor forces the question, the notables of Fās either swear allegiance to the Naṣrid crown and the union forms in peace, or they refuse and the casus belli opens. The war is for Fās itself, the capital and the throne, not a war of bites. The aftermath is the long integration of the union (its five centralization laws), likely Ismāʿīl's reign, with Tunis next.
-
----
-
-## 4. The decision tree
-
-```mermaid
-flowchart TD
-    A[Activation: Take Down the Map<br/>decision, GRA] --> B{Act I: build legitimacy}
-    B --> B1[Blood: the genealogists<br/>one-time event]
-    B --> B2[Faith: fatwā of the Qarawiyyīn<br/>decision]
-    B --> B3[Tribes: Court the Confederations<br/>interaction on MOR, repeatable]
-    B --> B4[Court: Golden Century party vs Mamlūk party<br/>events at 25 / 50 / 75]
-    B1 & B2 & B3 & B4 --> L[(umy_legitimacy 0-100)]
-    B3 -.raises.-> R[(umy_resolve on MOR 0-100)]
-    E[Embassies to Fās<br/>Yūsuf speaks / Ismāʿīl speaks] -.->|buffoon: + resolve| R
-    E -.-> L
-    T[Tudert bears Saʿd a son] -.-> L
-    L --> C{Act III trigger}
-    R --> C
-    C -->|Abū Ḥammū dies, L ≥ 75, R low| P[The Bayʿa of Fās<br/>peaceful union]
-    C -->|Demand the Bayʿa decision, L ≥ 50| Q{Fās answers}
-    C -->|Abū Ḥammū dies, L < 75 or R high| Q
-    Q -->|R low| P
-    Q -->|R high| W[The Sultan Refuses<br/>alliance ends, casus belli granted]
-    W --> X[War for Fās] --> Y{Peace}
-    Y -->|win| U[Union of the Two Shores<br/>treaty]
-    Y -->|white peace / loss| F[Failure branch<br/>cooldown, legitimacy halved]
-    P --> U2[Union formed]
-    U --> U2
-    U2 --> Z[Aftermath: integration laws,<br/>Tunis sequel, Mamlūk reaction]
-    B3 -.tribes pushed too far.-> M[The Atlas Rises<br/>Moroccan tribal revolt]
-    M --> Q
-```
-
-### The two tracks
-
-| Track | Kept on | Range | Rises with | Falls with |
-|---|---|---|---|---|
-| `umy_legitimacy` | al-Andalus | 0–100 | each of the four sources; a Naṣrid-Marīnid grandson; dominance staying at 100 | time without action (slow), failures, a lost war |
-| `umy_resolve` | Morocco | 0–100 | our tribal meddling being discovered, the Emperor's embassies (the buffoon), Ottoman friendship, a new and young sultan's need to prove himself | Morocco's tribes estate unhappy with its own crown, defeats, a regency, the bayʿa party winning |
-
-**D1** asks whether we need both tracks.
+**Pacing rule:** at most one `umy` event every 6 months, apart from those triggered by a death or a decision.
 
 ---
 
-## 5. Content list
+## 4. Surviving deaths (D6)
 
-Ids are provisional. Every event's namespace is `umy`.
+No event, decision or treaty points to a character by name. Every character is found **by role** when the script runs, and every saved character scope is checked with `is_alive = yes` before use.
 
-### Activation
+| Who | Found as | If they die |
+|---|---|---|
+| The Emperor | `c:GRA.ruler` | The arc passes to the new ruler. Event *The Map Passes* (P-20) lets him keep it (stage stays), shelve it (legitimacy decays twice as fast) or end it (stage −1). The buffoon penalty checks the **current** ruler's trait, so it ends with Yūsuf unless his heir has it too. |
+| The envoy | `var:umy_envoy`, else the best diplomat among the ruler's adult family and cabinet | Cleared. The embassy decision offers the next best. If the heir is the envoy and becomes ruler, he stops being the envoy and the new ruler speaks for himself. |
+| The sultan of Fās | `var:umy_target.ruler` | Hook *A New Sultan in Fās* (P-21): +10 resolve for a young sultan with something to prove, −10 if a regency. At stage ≥ 1 with legitimacy ≥ 50, he can be offered the bayʿa at once. |
+| The Marīnid heir and princes | found through the target's ruler's children | Only flavour reads them. |
+| Tudert, Saʿd | found through the heir's children and their spouses | P-10 (the son of two houses) can't fire. A living claimant keeps his flag. A dead one is cleared monthly. |
+| The claimant child | `var:umy_claimant_two_houses` | Cleared, −5 legitimacy, and a mourning event if he was named. |
+
+**Other ways the arc can lose its target**, all checked by one scripted trigger `umy_target_valid`, which runs monthly:
+- the target stops existing, or stops being a monarchy;
+- it becomes someone else's subject, or joins someone else's union;
+- it changes tag (we keep the country scope, so this is safe unless it's annexed);
+- al-Andalus stops being a monarchy.
+
+If the target becomes invalid, the arc pauses: stage stays, and decisions hide. Event P-22 then explains it and offers to end the arc.
+
+---
+
+## 5. Phase 1: Pre-Union (detailed)
+
+### 5.1 Activation
 | Id | Kind | When | What |
 |---|---|---|---|
-| `umy_take_down_the_map` | decision (GRA) | Golden Century active, European dominance ≥ 50, crown_of_al_andalus held, MOR exists and is a monarchy | Starts the arc: sets `umy_stage = 1`, fires umy.1. One-time. |
-| umy.1 *The Map on the Wall* | event | on the decision | The opening telling as an event. Options: "One grandfather, three crowns" (go on), or "Leave it on the wall" (stops; the decision comes back after 5 years). |
+| `umy_take_down_the_map` | decision | Golden Century active, European dominance ≥ 50, `crown_of_al_andalus`, target exists and is a monarchy, stage 0 | Sets stage 1, target Morocco, resolve 30, heat 10. Fires P-1. |
+| **P-1** *The Map on the Wall* | event | the decision | Options: "One grandfather, three crowns" (go on; +5 heat), or "Leave it on the wall" (stage back to 0; the decision returns after 5 years). |
 
-### Act I: the four sources
-| Id | Kind | Source | Effects (first pass) |
+### 5.2 Legitimacy: the five sources
+Draft 1 had four sources. The ideation pass added **the sharīfs** as a fifth (§8).
+
+| Id | Kind | Source | Options and effects (first pass) |
 |---|---|---|---|
-| umy.2 *The Blood of Yūsuf I* | event, fires 30–60 days after umy.1 | Blood | +15 legitimacy. The option chooses the **claimant line** (D3). |
-| `umy_seek_fatwa` → umy.3 *The Fuqahāʾ of Fās* | decision, then event | Faith | Costs piety or gold. Options: argue the Mālikī case (+10, slow), endow the Qarawiyyīn (+15, gold), or pressure the jurists (+20, and +10 resolve if discovered). Better odds with the Crown of al-Andalus. |
-| `umy_court_the_confederations` | country interaction on MOR, 2-year cooldown | Tribes | Gold or influence. +5–8 legitimacy, and Morocco's tribes become less satisfied with their sultan. 25% chance per use of discovery: +5 resolve. If Morocco's tribes fall below a floor, The Atlas Rises (umy.12). |
-| umy.4 / umy.5 / umy.6 *The Golden Century party* | events at legitimacy 25 / 50 / 75 | Court | Pride and its price. Each offers a choice: back the party (+legitimacy, −stability or −Mamlūk opinion), or restrain it (+stability, a slower track). Gated on European dominance, so the arrogance is real. |
-| umy.7 *The Old Mamlūk Party* | event at the first threshold crossed | Court | The opposition speaks. Options: overrule (−Mamlūk opinion), reassure Cairo (an envoy, gold), or dismiss the faction's man from the dīwān. |
+| **P-2** *The Genealogists of the Ḥamrāʾ* | event, 30–90 days after P-1 | Blood | The Naṣrids descend from Saʿd ibn ʿUbāda of the Khazraj, Anṣār, not Quraysh and not Umayyad. The court historians have to make the case. (a) "Córdoba's heirs by right of Córdoba": the inheritance of place. +10 legitimacy. (b) "The blood of Yūsuf I runs in Fās": the cousinhood. +15, and +5 resolve, because Fās's own blood is being used against it. (c) "Find an Umayyad grandmother": +25, but sets `umy_forged_pedigree`. P-15 can expose it later. |
+| `umy_seek_fatwa` → **P-3** *The Fuqahāʾ of the Qarawiyyīn* | decision, then event | Faith | Can a crown that isn't Qurashī unite the West? The Mālikī jurists of Fās divide. (a) Argue it in the mosque: +10, slow. (b) Endow the Qarawiyyīn's library: gold, +15. (c) Lean on them: +20, +10 resolve, +10 heat. |
+| `umy_court_the_confederations` | interaction on the target, 2-year cooldown | Tribes | Gold. +6 legitimacy. Morocco's tribes become −10% satisfied with their sultan. 25% chance of discovery: +5 resolve, +5 heat. The text rotates through the Ṣanhāja of the Rif, the Maṣmūda of the High Atlas, the Zanāta of the plains (the Marīnids' own kin, and the hardest to turn), and the Arab Maʿqil of the south. |
+| `umy_honour_the_sharifs` → **P-4** *At the Tomb of Mawlāy Idrīs* | decision, then event | The sharīfs | The descendants of the Prophet in Fās, whose founder's tomb is the city's heart. Their word outweighs a sultan's genealogy. (a) Restore the shrine: gold, +10 legitimacy, −5 resolve. (b) Seek a sharīf's daughter for a prince of the house: +15 when it fires, but it needs an unmarried adult Naṣrid. (c) Stay away: nothing. |
+| **P-5 / P-6 / P-7** *The Golden Century Party* | events at legitimacy 25 / 50 / 75 | The court | The court's pride, rising. (a) Back the party: +10 legitimacy, +10 heat, and a Mamlūk opinion cost from 50 on. (b) Restrain it: +stability, −5 heat, and the track slows. At 75 the young umarāʾ want to say "caliph" aloud, and (a) sets `umy_caliphal_style`, which reads like a declaration in Cairo (§8). |
+| **P-8** *The Old Mamlūk Party* | event at the first P-5 to P-7 | The court (restraint) | (a) Overrule them: −Mamlūk opinion. (b) Send gold and an envoy to Cairo: −heat. (c) Dismiss their man from the dīwān: −5 stability, the party goes quiet, and P-16 fires at heat 60. |
 
-### Act II: Fās answers
+### 5.3 Fās answers
 | Id | Kind | When | What |
 |---|---|---|---|
-| `umy_embassy_to_fas` → umy.8 *An Embassy to Fās* | decision, 3-year cooldown | stage ≥ 1 | **The buffoon hook.** Options: "The Emperor will speak himself" (uses Yūsuf's diplomacy and the babbling_buffoon penalty: likely +resolve and a funny event text), or "Send the heir" (uses Ismāʿīl's 76: −resolve and +legitimacy, and Ismāʿīl gains standing; D6). |
-| umy.9 *Fās Takes Notice* | event, for MOR (AI) and shown to GRA | resolve ≥ 40 | Abū Ḥammū courts his tribes, raises guards, and looks east to the Ottomans. Gives Morocco a temporary bonus. |
-| umy.10 *A Son of Two Houses* | event on the birth of a child to Saʿd and Tudert | birth hook, or a monthly check | +10 legitimacy, and the child is marked as a claimant (`umy_two_houses_claimant`). Saʿd is sickly, so this may never come. |
-| umy.12 *The Atlas Rises* | event | Morocco's tribes too unhappy | A tribal revolt in Morocco. Options for us: back the rebels (+legitimacy, +resolve) or stay out. It can bring on the Act III question early. |
+| `umy_embassy_to_fas` → **P-9** *An Embassy to Fās* | decision, 3-year cooldown | stage 1 | **The buffoon hook.** (a) "The Emperor will speak himself": the ruler's diplomacy is checked, and if he's a babbling buffoon, +8 resolve, +3 legitimacy and a comic report. (b) "Send [envoy]": the best silver tongue (§4); −8 resolve, +5 legitimacy, and the envoy gains prestige. |
+| **P-10** *A Son of Two Houses* | event, monthly check | a living child of Saʿd and Tudert | +10 legitimacy. Sets the claimant. In the Post-Union phase he is the natural Naṣrid governor of Fās. |
+| **P-11** *Fās Takes Notice* | event at resolve 40 | | Abū Ḥammū raises the guard, courts his own tribes and writes east. The target gains a 10-year modifier: defensive bonus and tribes satisfaction. From here, D8's Ottoman option is open. |
+| **P-12** *The Debts of the Marīnid Lords* | decision, when the target's nobles are losing money | | Andalusī bankers lend to the umarāʾ of Fās. Gold. −10 resolve, +5 heat, and `umy_creditor` for later. Draws on the nobles' losses of 232 a month in the save. |
+| **P-13** *The War of the Poets* | repeating event, every 2–3 years | heat ≥ 20 | A court poet in Ishbīliya writes a qaṣīda on the one crown, and Fās answers with a satire on the Emperor who can't stop talking. (a) Answer with a better poem: prestige, and +legitimacy if the court poet is skilled. (b) Ban the satire: +resolve. (c) Laugh it off: −heat, and if the ruler is the buffoon, +legitimacy: the court loves him for it. |
+| **P-14** *Tudert's Letters* | event, once | Tudert alive | Tudert writes to her father. (a) Read her letters: +5 legitimacy, −opinion between her and her husband. (b) Let her write freely: −5 resolve, because Fās hears its daughter is honoured. (c) Ask her to carry the Emperor's word: an envoy option for P-9, unique and strong. |
+| **P-15** *The Forged Pedigree* | event | `umy_forged_pedigree`, heat ≥ 40, random | Fās's scholars find the forgery. (a) Brazen it out: +10 resolve. (b) Blame a court historian: −legitimacy, the historian is exiled. |
+| **P-16** *A Letter from the ʿAbbāsid Caliph* | event | heat ≥ 60, or `umy_caliphal_style` | The shadow caliph in Cairo writes: the caliphate sits in Cairo, and the West should remember it. (a) Answer with respect: −heat, −5 legitimacy. (b) Ignore it: Mamlūk opinion falls. (c) "Córdoba had a caliph before Cairo did": +10 legitimacy, the Mamlūk alliance is at risk (D9). |
+| **P-17** *The Disciples of al-Jazūlī* | event, once | resolve ≥ 50 or Morocco's tribes < 40% | The Sufi lodges of the Jazūlī way preach against weak sultans and foreign claims alike. (a) Patronise the zāwiyas: +legitimacy among the tribes, but the lodges are fickle. (b) Leave them be: the movement may turn on Fās instead. Either way, a wildcard. |
+| **P-18** *The Seventh Son* | event | one of Abū Ḥammū's sons (not the heir) is adult and has a dissatisfied trait, or a random chance at resolve ≥ 50 | A Marīnid prince offers the Emperor his bayʿa for the governorship of Fās after the union. (a) Accept: −15 resolve, sets `umy_marinid_partisan`, which matters in war and after. (b) Refuse: +5 legitimacy, honour. |
+| **P-19** *The Atlas Rises* | event | the target's tribes < 30% | A tribal revolt in Morocco. (a) Arm the rebels: +legitimacy, +resolve, +heat. (b) Offer the sultan help: −resolve, the alliance holds, and the arc slows. Can bring the question forward. |
+| **P-20** *The Map Passes* | event on our ruler's death | stage ≥ 1 | §4. |
+| **P-21** *A New Sultan in Fās* | event on the target's ruler's death | stage ≥ 1 | §4. At legitimacy ≥ 50, it offers to put the question at once. |
+| **P-22** *The Crown Is Gone* | event | `umy_target_valid` fails | §4. |
 
-### Act III: the bayʿa or the sword
+### 5.4 Putting the question
 | Id | Kind | When | What |
 |---|---|---|---|
-| `umy_demand_the_baya` | decision | legitimacy ≥ 50 | Forces the question now (umy.13). The player's way to set the pace (D4). |
-| (hook) | `on_ruler_death` in MOR | stage ≥ 1 | Fires umy.13 if legitimacy ≥ 50; otherwise a minor event noting the new sultan and +10 resolve (a young sultan proving himself). |
-| umy.13 *The Bayʿa of Fās* | event for MOR's notables (shown to both) | from either trigger | Resolved by legitimacy against resolve (D5). Success leads to umy.14. Failure leads to umy.15. |
-| umy.14 *The Two Shores* | event | peaceful success | Runs `umy_form_maghrib_union` (§6.2). The Mamlūk reaction follows. |
-| umy.15 *The Sultan Refuses* | event | failure | Ends the alliance, grants `cb_umy_two_shores` (10 years), and gives Morocco a defensive bonus. The Ottoman option follows (D8). |
-| `umy_union_of_the_two_shores` | peace treaty | war under `cb_umy_two_shores` | Runs the same `umy_form_maghrib_union`. Forced as the war's demand with `required_attack_peace_treaties` (to verify on 1.4.9). |
-| umy.16 *The Sword Sheathed* | event | the war ends without the treaty | Legitimacy halved, 10-year cooldown, a story-weighted hit to prestige. |
-| umy.17 *A Crown for the Maghrib* | event | union formed | The aftermath: integration, the Ḥafṣids watching, sets `umy_stage = 4` and unlocks the Tunis sequel (D9). |
+| `umy_demand_the_baya` | decision | stage 1, legitimacy ≥ 50 | Sets stage 2 and fires P-23. Forcing it below 75 adds +10 resolve, because an early demand is an insult. |
+| **P-23** *The Bayʿa of Fās* | event, both sides see it | from the decision, or from P-21 | The roll (D5). The chance of success is `legitimacy − resolve`, scaled to 5–95%, with modifiers: `umy_marinid_partisan` +10, `umy_creditor` +5, a regency in Fās +15, the sharīfs won +10. **Success** leads to Post-Union (§7) through `umy_form_maghrib_union`. **Failure** leads to *The Sultan Refuses*, and the War phase (§6). |
 
 ---
 
-## 6. Mechanics
+## 6. Phase 2: War (designed, not yet detailed)
 
-### 6.1 Files
-```
-eu5-nasrid/mod/umayyad-inheritance/      ← source of truth, in the repo
-  DESIGN.md                              ← this file
-  mod/                                   ← copied to Documents\…\Europa Universalis V\mod\umayyad_inheritance
-    .metadata/metadata.json              ← from the in-game stub
-    in_game/common/casus_belli/umy_casus_belli.txt
-    in_game/common/peace_treaties/umy_peace_treaties.txt
-    in_game/common/scripted_effects/umy_effects.txt
-    in_game/common/scripted_triggers/umy_triggers.txt
-    in_game/common/country_interactions/umy_interactions.txt
-    in_game/common/generic_actions/ or decisions/umy_decisions.txt   (to verify which folder decisions use)
-    in_game/common/on_action/umy_on_actions.txt
-    in_game/events/umy_events.txt
-    in_game/localization/english/umy_l_english.yml   ← UTF-8 with BOM
-```
-Script files are UTF-8 with BOM, like vanilla's. Claude writes in the repo and copies to the PC through the linked folder.
-
-### 6.2 The one shared effect
-Both endings call `umy_form_maghrib_union`, copied from the Hundred Years' War treaty:
-- `create_union` between al-Andalus and Morocco, with al-Andalus `set_senior_partner = yes`;
-- adds `union_establish_seniority_policy` and marks al-Andalus senior;
-- `change_heir_selection` on Morocco to al-Andalus's law;
-- a 25-year cooldown on taking over seniority;
-- story effects: the alliance replaced by the union, a stability hit for Morocco, prestige for us.
-
-**To verify in a test save:** who ends up ruling Morocco after `create_union` (Yūsuf himself, as for England and France?); what happens to Abū Ḥammū and his sons (court, exile, pretenders); and whether the union keeps working through Yūsuf's death and Ismāʿīl's accession.
-
-### 6.3 The casus belli
-`cb_umy_two_shores`: not visible or creatable in the GUI, granted only by umy.15 (or by the console for testing), 10 years, `ai_selection_desire = 0`. Its war goal is either `take_capital_claim_throne` (which needs a named character, so it fits D3) or a custom take-capital goal. Conquer costs are high, so the war is for the crown, not for land.
-
-### 6.4 Balance knobs (first values)
-| Knob | First value |
+| Piece | Design |
 |---|---|
-| Legitimacy needed for the peaceful bayʿa | 75, and resolve ≤ 40 |
-| Legitimacy needed to demand the bayʿa | 50 |
-| Court the Confederations | 150 gold, +6 legitimacy, −10% Moroccan tribes satisfaction, 25% discovery (+5 resolve) |
-| The Atlas Rises floor | Moroccan tribes satisfaction < 30% |
-| Legitimacy decay | −1 a year after 3 years without a source |
-| Buffoon embassy | +8 resolve, +3 legitimacy |
-| Ismāʿīl's embassy | −8 resolve, +5 legitimacy |
-| Treaty war-score cost | 70 base, like the French throne |
-
-### 6.5 Safety on the running save
-- New objects only. Nothing in vanilla is edited, so removing the mod leaves the save as it was, apart from variables nobody reads.
-- The only vanilla keys we depend on: the Golden Century variables, `crown_of_al_andalus`, `tribes_estate`, `union_establish_seniority_policy`, `take_capital_claim_throne`. A patch that renames one breaks only the trigger that uses it.
-- On-action hooks go in our own file. **To verify:** whether EU5 merges on-actions with the same name across files, as other Paradox games do; the research says entry modes don't work there.
-- Test on a copy of the 1473 save with debug mode. Read error.log after every load. Play ten years before enabling the mod in the real campaign.
-
-### 6.6 The Tunis sequel (later)
-The same effects with a target parameter. Abū Yaḥyā is craven and his heir is a child. The natural paths are a "submit without battle" option, and `propose_ruler` or `place_relative_on_throne` during a regency.
-
-### 6.7 The chronicle
-Every mod event is a beat in the Register (`from: seen` with Trent's screens). The two tracks get read from the save's variables by `reckon.py` (a small addition), so each reckoning reports legitimacy and resolve like the treasury.
+| **W-1** *The Sultan Refuses* | Ends the alliance, grants `cb_umy_two_shores` on the target (10 years), sets stage 3. Morocco's option (D8): call the Ottomans. The AI picks it if the Ottomans are strong and friendly, and it's shown to us either way. |
+| `cb_umy_two_shores` | Granted by script only. `ai_selection_desire = 0`. **A custom take-capital war goal, not the vanilla claim**, so no character is named and no death can empty the war (§9, A3). High conquer cost, so it's a war for the crown, not for land. |
+| `umy_union_of_the_two_shores` | The treaty: `umy_form_maghrib_union`. It is the war's required demand (`required_attack_peace_treaties`, to verify). |
+| War events (to detail) | The siege of Fās; Tudert's choice (stays in Ishbīliya, or flees home); the Marīnid partisan's revolt behind the lines (if accepted in P-18); the Ottoman fleet in the Strait; the Ḥafṣids' letter (D8, later). |
+| **W-9** *The Sword Sheathed* | The war ends without the treaty. Legitimacy halved, stage back to 1, a 10-year cooldown on the demand. |
 
 ---
 
-## 7. Decisions for Trent
+## 7. Phase 3: Post-Union (designed, not yet detailed)
 
-| # | Question | Options | Claude's recommendation |
-|---|---|---|---|
-| **D1** | One track or two? | (a) legitimacy only; (b) legitimacy and Moroccan resolve | **(b).** Resolve keeps Fās an actor, and the buffoon has something to raise. |
-| **D2** | How does the arc start? | (a) a decision, which Trent takes once the mod is on; (b) an event that fires on load if the conditions hold | **(a).** Trent chooses the moment, and it can match the telling of July 1473. |
-| **D3** | Who wears the crown of Fās? | (a) the Emperor himself: a union, senior al-Andalus; (b) a Naṣrid-Marīnid prince (Tudert's son, or Saʿd) as sultan under al-Andalus, a subject not a union; (c) the union first, then a Naṣrid on Fās's throne inside it, through `place_relative_on_throne` | **(a) now, (c) later.** It is the "one crown" of the story and the clean engine path. (c) gives Tudert's son a destiny if he is born. |
-| **D4** | Who sets the pace? | (a) only Abū Ḥammū's death opens Act III; (b) the player can force it at 50 | **(b).** He is 48 and may live another twenty years. |
-| **D5** | How is the bayʿa decided? | (a) a fixed threshold; (b) a weighted roll (legitimacy minus resolve); (c) Trent picks in an event, with the numbers shown as context | **(b)**, shown in the tooltip, so the outcome is uncertain but readable. |
-| **D6** | How strong is the buffoon? | (a) flavour only; (b) a real mechanical penalty, with "send Ismāʿīl" as the fix | **(b).** It's the character's defining weakness, and it gives Ismāʿīl a role before his reign. |
-| **D7** | Do the tribes need their own pieces? | (a) just the interaction on Morocco's tribes estate; (b) also name the confederations (Ṣanhāja, Maṣmūda, Zanāta) as story variables, each won separately | **(a)** for the build, with the names in event text. (b) is the seed for a later situation. |
-| **D8** | How do Morocco's friends respond when the sultan refuses? | (a) Morocco fights alone; (b) Morocco asks the Ottomans, who already hold a casus belli on us; (c) the Grand Alliance mechanics can join on their own | **(b) as an event option for Morocco**, with (c) left to the game. It ties in the Ottoman claim. |
-| **D9** | What about the Mamlūks? | (a) flavour; (b) a real cost: the alliance at risk if the court party wins every time | **(b), mild.** The Mamlūk party is the voice of restraint, and ignoring it should cost something. |
-| **D10** | Tunis | (a) design it now; (b) after Morocco | **(b).** |
-| **D11** | Names in the mod | (a) Arabic court forms (Fās, Tūnis, bayʿa) with plain-English glosses in tooltips; (b) the game's names | **(a)** in event text, the game's names in tooltips and in what the game generates. |
-| **D12** | Where the source lives | (a) in the repo under `eu5-nasrid/mod/` (Rome left this open); (b) only on the PC | **(a).** It's versioned with the story it serves. |
+| Piece | Design |
+|---|---|
+| `umy_form_maghrib_union` | Copied from the Hundred Years' War treaty: `create_union`, al-Andalus senior, the seniority policy, Morocco's heir law changed to ours, a 25-year cooldown on taking over seniority. Then sets stage 4. **To verify:** who rules Morocco afterwards, and that the union survives the senior ruler's death (§10). |
+| **U-1** *A Crown for the Maghrib* | The aftermath. The bayʿa ceremony, or the entry into Fās. |
+| **U-2** *The Princes of Fās* | Abū Ḥammū's sons: pensioned, exiled or rebels. The Marīnid partisan, if any, gets Fās. Pretender risk is tracked as heat on the junior side. |
+| **U-3** *The Second Capital* | Does the Emperor keep court in Fās part of the year? (Flavour, and the hook for the integration laws.) |
+| Integration | The union's five centralization laws, a long arc likely through Ismāʿīl's reign. |
+| Reactions | The Mamlūks, the Ottomans, the Grand Alliance and the Ḥafṣids (D8). **The Tunis sequel** (D10) opens here, with `umy_target` set to Tunis. |
 
 ---
 
-## 8. Still to verify, before building
+## 8. Second ideation pass: what was added
 
-1. In a test save: `create_union` and `set_senior_partner` between two Muslim monarchies, with the console (`effect`). Who rules, what happens to the old dynasty, and does the union survive the senior ruler's death?
-2. Whether `union_of_crowns_pact` can be held outside England and Scotland, which could make the peaceful bayʿa a vanilla relation.
-3. Which folder holds decisions in 1.4.9, and the exact field names, from `script_docs`.
+Added to Pre-Union because each brings in a real force from the Maghrib of the 1470s, or a character the save already has:
+
+- **The sharīfs of Fās** (P-4). In the real 1430s the Marīnids leaned on the rediscovered tomb of Idrīs II, and the sharīfs became the arbiters of Moroccan legitimacy. A Naṣrid claim needs them more than it needs the sultan.
+- **The genealogy problem** (P-2). The Naṣrids claimed the Anṣār, not Quraysh or Umayya. The "Umayyad inheritance" is really Córdoba's, and the court has to argue it, or forge it. That gives us a scandal (P-15).
+- **The ʿAbbāsid caliph in Cairo** (P-16). The Mamlūks kept an ʿAbbāsid shadow caliph. Any western talk of one crown, let alone a caliphate, reads as a challenge in Cairo. This makes the Mamlūk cost (D9) concrete rather than abstract.
+- **The Jazūlī lodges** (P-17). The great Sufi movement of fifteenth-century Morocco, hostile to weak sultans and to Christians, and later the seed of the Saʿdian sharīfs. It's a wildcard that can hurt either side.
+- **The War of the Poets** (P-13). Turns the babbling buffoon into a running joke both courts are in on. Laughing along can win sympathy.
+- **Tudert's letters** (P-14). Uses the one Marīnid already in the Naṣrid house as a person with a choice, not a token.
+- **The Seventh Son** (P-18). Seven sons is a lot of ambition. One can be bought, which also gives the Post-Union phase a governor.
+- **Debts of the Marīnid lords** (P-12). The save shows Fās's nobles bleeding 232 gold a month, and al-Andalus has the bankers.
+- **Heat** (`umy_heat`, §3). A third, hidden track for how loudly the scheme is talked about. It drives the reactions abroad, so arrogance has consequences even before any war.
+
+Considered and left out:
+- **Sabta and the Strait.** The town's owner needs checking. It may belong in the War phase.
+- **An Umayyad pretender found in some village.** Too close to a joke, and the forged pedigree already covers the idea.
+- **The Ottomans through Shams.** Kept for the War phase: Shams at Süleyman's court as a source of warnings.
+
+---
+
+## 9. Adversarial review
+
+Each finding states the risk and what was changed. A finding marked *open* still needs a test or a decision.
+
+| # | Finding | Change |
+|---|---|---|
+| A1 | **State on Morocco is fragile.** A formable, a union with another power or an annexation would take Morocco's variables with it. | All state on al-Andalus; the target is a saved country scope (§3). |
+| A2 | **Named characters break.** Draft 1's "send Ismāʿīl" and "Tudert's son" assumed people stay alive. | Role-based lookups and `is_alive` checks everywhere (§4). |
+| A3 | **The vanilla claim war goal names a character.** Its enthusiasm collapses if that character dies, so Yūsuf dying mid-war would empty the war. | Custom take-capital war goal, no character (§6). |
+| A4 | **Forcing the question at 50 makes 75 pointless.** | Early demands add +10 resolve, and the roll's odds depend on the gap, so 75 still pays (§5.4). |
+| A5 | **The peaceful bayʿa is cheaper than war and has no reaction abroad.** | Heat drives Mamlūk, Ottoman and Grand Alliance reactions whatever the path (§3, §8). The union itself adds heat. *Open: whether the game's own antagonism fires on a scripted `create_union`.* |
+| A6 | **Event spam.** 23 Pre-Union events could fire in a cluster. | At most one every 6 months, except death and decision events (§3). |
+| A7 | **Morocco's AI may break the alliance early** once its tribes are courted and resolve is high. | Intended: it's Fās answering. P-11 tells the player it's coming. *Open: whether the AI's opinion of us reads our interaction at all.* |
+| A8 | **The Ottoman casus belli already on us** could start a real war in the middle of the arc. | Not blocked. The arc doesn't pause for wars. P-11 and W-1 make the Ottoman link part of the story. |
+| A9 | **The union may not survive Yūsuf's death**, or may hand Morocco back to its sons. | *Open: the first thing to test* (§10). If it fails, the treaty also sets Morocco's heir law to ours, as the French template does, and we watch `on_union_split`. |
+| A10 | **Losing the Golden Century** if al-Andalus loses a quarter of its towns would void the gating. | The Golden Century gates only the start decision; nothing later depends on it. |
+| A11 | **Abū Ḥammū's death in a peaceful period** could hand the question to the player at a bad moment. | P-21 offers it, doesn't force it. |
+| A12 | **Removing the mod mid-campaign.** | Additive only; variables nobody reads are harmless. Tested on a copy before the real save. |
+| A13 | **Too much at once.** 23 events, five decisions, one interaction, a casus belli and a treaty is a lot to test. | Build in slices (§11). The union effect comes first, because everything depends on it. |
+| A14 | **The arc is entirely in our favour.** Fās has no win. | Resolve, P-11, the Jazūlī wildcard, the forged pedigree and W-9 all give Fās real ways to win. *Open: should Fās be able to force a crisis on us?* (Q4 in §12.) |
+
+---
+
+## 10. To verify, before building
+
+1. **The union spike** (the first task). On a copy of the 1473 save with debug mode, run the union by console (`effect`) between al-Andalus and Morocco. Check:
+   - who rules Morocco;
+   - what happens to Abū Ḥammū and his sons;
+   - whether the union survives the senior ruler's death (kill Yūsuf with `kill_character`);
+   - whether antagonism fires.
+2. Whether `union_of_crowns_pact` works between Muslim monarchies.
+3. The folder decisions live in on 1.4.9, and field names from `script_docs`.
 4. Whether `add_estate_satisfaction` works on another country's estate from our interaction.
 5. Whether on-actions merge across files.
 6. `required_attack_peace_treaties` on 1.4.9.
-7. A birth hook for umy.10, or the monthly check instead.
+7. A way to detect a birth (or the monthly check).
+8. Who holds Sabta.
+
+---
+
+## 11. Build order
+
+1. **The union spike** (§10, item 1). Nothing else starts until it passes.
+2. **The war core:** `umy_form_maghrib_union`, the casus belli, the war goal and the treaty, tested by console.
+3. **Pre-Union, slice 1:** state, activation, P-1, P-2, P-3, the interaction, P-9 and the demand with P-23.
+4. **Pre-Union, slice 2:** the court (P-5 to P-8), the sharīfs, Tudert, the poets, the seventh son.
+5. **Pre-Union, slice 3:** the wildcards and the death and validity events (P-15 to P-22).
+6. **War** and **Post-Union** details.
+7. **Design (iii):** the situation panel over the same variables.
+
+---
+
+## 12. Questions for Trent
+
+1. **The forged pedigree (P-2c).** Is a forgery in character for this court? The alternative is to keep the Umayyad claim purely "by right of Córdoba".
+2. **"Caliph" (P-7).** Should the Golden Century party ever get to use the word aloud? It's the strongest flavour in the arc, and the biggest Mamlūk risk.
+3. **The seventh son (P-18).** Does a bought Marīnid prince fit "one crown", or does it muddy it?
+4. **Fās's own crisis (A14).** Should Fās be able to strike first? For example, Abū Ḥammū demanding Tudert back, or closing the Strait trade.
+5. **Build order (§11).** The union spike first, then the war core, then Pre-Union in three slices. Or would you rather see Pre-Union's events in-game before the war core exists?
