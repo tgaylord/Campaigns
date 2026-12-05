@@ -536,7 +536,7 @@ With integration added, the situation runs **from Take Down the Map to One Crown
 | **D17** ✓ (b), Trent 4 Dec | Fās's agenda | (a) time-driven drift and agenda steps, through our events, as above; (b) also a real Fās war against us at the bottom of the ladder | **(b)**: "domineering enemy" means it can come for us. |
 | **D18** ✓ (b), Trent 4 Dec | The end of integration | (a) unification only (annex Morocco); (b) a choice between unification and a permanent union of two crowns, each with its own reward | **(b)**: two brilliant endings with different flavours, and a last hard choice. |
 | **D19** ✓ (a), Trent 4 Dec: vanilla's 50+ years is the base; it may extend beyond | Pacing | (a) tied to vanilla's union ladder (50+ years); (b) our own stages, faster | **(a)**: the game already makes it long; we add the story. |
-| **D20** open: Trent asked what form it takes; it can be several (§19.8) | The Ghuzāt | (a) as above; (b) another route for the Moroccan nobility | **(a)**, if the privilege can carry a levy; to verify. |
+| **D20** ✓ layered, several privileges (Trent 4 Dec); detailed in DESIGN-III §5 | The Ghuzāt | (a) as above; (b) another route for the Moroccan nobility | **(a)**, if the privilege can carry a levy; to verify. |
 
 ### 19.8 The Ghuzāt, layer by layer (sketch for D20)
 
@@ -560,3 +560,5 @@ Why not the other forms:
 - **A new estate** needs its own pop mapping, and it would give the Moroccan lords exactly the estate power in our court that Trent ruled out.
 - **A reform** spends the slot that *the Crown of the Two Shores* should have.
 - **A modifier alone** is too thin to carry a story.
+
+**Next:** the phase iii design is built out in `DESIGN-III.md` (draft 1, 4 December 2026), from these principles and answers.
