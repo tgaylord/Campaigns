@@ -204,6 +204,7 @@ umy_pre.8 = {
 	# Overrule them.
 	option = {
 		name = umy_pre.8.a
+		umy_change_legitimacy = { value = 5 tt = p5 }
 		if = {
 			limit = { country_exists = c:MAM }
 			c:MAM = { add_opinion = { modifier = umy_opinion_one_crown_talk target = ROOT } }
@@ -386,6 +387,7 @@ umy_pre.13 = {
 	option = {
 		name = umy_pre.13.b
 		umy_change_resolve = { value = 5 tt = p5 }
+		umy_change_heat = { value = -10 tt = m10 }
 	}
 
 	# Laugh it off.
