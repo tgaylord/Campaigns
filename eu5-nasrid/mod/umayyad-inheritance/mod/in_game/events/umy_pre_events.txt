@@ -68,6 +68,8 @@ umy_pre.4 = {
 	# Stay away.
 	option = {
 		name = umy_pre.4.c
+		add_prestige = prestige_weak_bonus
+		umy_change_heat = { value = -5 tt = m5 }
 	}
 }
 

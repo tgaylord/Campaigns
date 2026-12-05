@@ -431,3 +431,4 @@ The same check should run over every two-option event in slices 1–3.
 - *The Seventh Son* looked only at the sultan's sons; Muḥemmed II, young, has none grown, so the prince's name came out blank ("Character"). It now falls back to the sultan's brothers (his father's other sons: Abū Ḥammū's seven), and the text no longer says "a son of".
 - *A Son of Two Houses* needs a real newborn of both houses; fired by console it shows "Character". Not a bug.
 - *The Sultan Asks for His Daughter* (b) "Her place is with her husband" now also gives the case +5 (a Marīnid bride kept at the Naṣrid court is part of the claim). The other Fās events (`umy_fas.2` to `.6`) trade gold against the tracks or against later costs and are left as built.
+- *At the Tomb of Mawlāy Idrīs* (c) "We need no one's blessing" did nothing; it now gives prestige and the court's talk −5 (the proud, quiet answer, against gold or a marriage for the case). *The Debts of the Marīnid Lords* trades as built.
