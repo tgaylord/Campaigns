@@ -369,7 +369,7 @@ D19 sets vanilla's 50 years as the base, possibly longer. Two ways to extend it,
   - the Compact itself is set in the union's laws screen (§5.1), not by panel actions;
   - *Fund the Ghuzāt*;
   - *Send Gifts to the Lords of the Maghrib* (Concord for gold).
-- **The union's name** (DESIGN §18): the custom localization `union_name`, keyed on the union holding our target, the first entry in the list. Candidates: *the Union of the Two Shores*, *Mamlakat al-ʿUdwatayn*.
+- **The union's name** (DESIGN §18): the custom localization `union_name`, keyed on the union holding our target, the first entry in the list. Name chosen (D25): *the Union of the Two Shores*.
 
 ---
 
@@ -411,11 +411,11 @@ Each slice gets its console test before the next, as in phase ii.
 
 | # | Question | Options | Claude's lean |
 |---|---|---|---|
-| **D21** | The Act III tracks | (a) Concord plus the rights ladder, as above; (b) also a cost track (the burden), shown apart | **(a)**: the gold and upkeep show the cost without another number. |
-| **D22** | What Fās's war is for | (a) the four Strait towns (Algeciras, Gibraltar, Tarifa, Ronda); (b) those, plus reparations and a hostage | **(a)**: the Marīnids' old foothold, simple to read on the map. |
-| **D23** | After One Crown | (a) the Moroccan nobles join our nobles estate (the influx reaches the court); (b) they stay out, held to the Ghuzāt | **(a)**, as the price and the prize of unifying, with one last event to set the terms. |
-| **D24** | Beyond the ladder | (a) Act IV, Tūnis, in the same situation; (b) the New Córdoba coda; (c) both; (d) neither, for now | **(c)**, but designed after Act III is built. |
-| **D25** | The union's name | *the Union of the Two Shores*, *Mamlakat al-ʿUdwatayn*, or another | Trent's choice. |
+| **D21** ✓ (a), Trent 5 Dec | The Act III tracks | (a) Concord plus the rights ladder, as above; (b) also a cost track (the burden), shown apart | **(a)**: the gold and upkeep show the cost without another number. |
+| **D22** ✓ (a), Trent 5 Dec: the casus belli names the towns; once the war is declared, the AI makes its own peace | What Fās's war is for | (a) the four Strait towns (Algeciras, Gibraltar, Tarifa, Ronda); (b) those, plus reparations and a hostage | **(a)**: the Marīnids' old foothold, simple to read on the map. |
+| **D23** ✓ (a), Trent 5 Dec: the game has no way to keep them out once Morocco is annexed | After One Crown | (a) the Moroccan nobles join our nobles estate (the influx reaches the court); (b) they stay out, held to the Ghuzāt | **(a)**, as the price and the prize of unifying, with one last event to set the terms. |
+| **D24** ✓ (c), Trent 5 Dec: designed after Act III is built, but kept in mind now | Beyond the ladder | (a) Act IV, Tūnis, in the same situation; (b) the New Córdoba coda; (c) both; (d) neither, for now | **(c)**, but designed after Act III is built. |
+| **D25** ✓ *the Union of the Two Shores*, Trent 5 Dec | The union's name | *the Union of the Two Shores*, *Mamlakat al-ʿUdwatayn*, or another | Trent's choice. |
 | **D26** ✓ (c), Trent 5 Dec: all of phase iii first, so it fits together without bugs | When the mod goes into the real campaign (paused in August 1473, before the union) | (a) now, with slices 1–3; (b) after slice 4, the reworked Act I; (c) after all of phase iii | **(b)**: the campaign is in Act I, and Act I is what slice 4 changes. Acts II and III can be built while Trent plays Act I, which runs 5–20 years of game time. |
 | **D27** ✓ (b), Trent 5 Dec | How Fās's war starts | (a) Morocco's AI declares when it judges it can win; (b) an event: when Fās is hostile and has allies, it declares by script (`declare_war_with_cb`), and we're warned first | **(b)**: Morocco's AI may never attack a realm many times its size, so the threat would never come. |
 | **D28** ✓ (a), Trent 5 Dec | How hard integration should be | (a) a careful player reaches the ending; a careless one stalls or loses the union; (b) harder: even a careful player can lose it to bad luck | **(a)**, around the Golden Century's difficulty, with setbacks that cost time more often than they cost the union. |
