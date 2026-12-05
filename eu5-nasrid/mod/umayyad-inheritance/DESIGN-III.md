@@ -403,6 +403,8 @@ D19 sets vanilla's 50 years as the base, possibly longer. Two ways to extend it,
 
 Each slice gets its console test before the next, as in phase ii.
 
+**The real campaign waits for all of it (D26).** It stays paused in August 1473 until slices 4–10 are built and tested on the UMY testing playthrough; then the whole mod goes in at once.
+
 ---
 
 ## 12. Questions for Trent (round 5)
@@ -414,8 +416,8 @@ Each slice gets its console test before the next, as in phase ii.
 | **D23** | After One Crown | (a) the Moroccan nobles join our nobles estate (the influx reaches the court); (b) they stay out, held to the Ghuzāt | **(a)**, as the price and the prize of unifying, with one last event to set the terms. |
 | **D24** | Beyond the ladder | (a) Act IV, Tūnis, in the same situation; (b) the New Córdoba coda; (c) both; (d) neither, for now | **(c)**, but designed after Act III is built. |
 | **D25** | The union's name | *the Union of the Two Shores*, *Mamlakat al-ʿUdwatayn*, or another | Trent's choice. |
-| **D26** | When the mod goes into the real campaign (paused in August 1473, before the union) | (a) now, with slices 1–3; (b) after slice 4, the reworked Act I; (c) after all of phase iii | **(b)**: the campaign is in Act I, and Act I is what slice 4 changes. Acts II and III can be built while Trent plays Act I, which runs 5–20 years of game time. |
-| **D27** | How Fās's war starts | (a) Morocco's AI declares when it judges it can win; (b) an event: when Fās is hostile and has allies, it declares by script (`declare_war_with_cb`), and we're warned first | **(b)**: Morocco's AI may never attack a realm many times its size, so the threat would never come. |
-| **D28** | How hard integration should be | (a) a careful player reaches the ending; a careless one stalls or loses the union; (b) harder: even a careful player can lose it to bad luck | **(a)**, around the Golden Century's difficulty, with setbacks that cost time more often than they cost the union. |
-| **D29** | The Marīnid vassal realm (Al-Ḥawz) in Act III | (a) it stays Morocco's vassal, and at One Crown passes to us as a ṭāʾifa (D16's option b, possible once the land is ours); (b) it is folded into the crown at One Crown; (c) it becomes the Ghuzāt's home ground, where the shaykh's family holds land | **(a)**, with (c) as flavour if the shaykh is the seventh son. |
+| **D26** ✓ (c), Trent 5 Dec: all of phase iii first, so it fits together without bugs | When the mod goes into the real campaign (paused in August 1473, before the union) | (a) now, with slices 1–3; (b) after slice 4, the reworked Act I; (c) after all of phase iii | **(b)**: the campaign is in Act I, and Act I is what slice 4 changes. Acts II and III can be built while Trent plays Act I, which runs 5–20 years of game time. |
+| **D27** ✓ (b), Trent 5 Dec | How Fās's war starts | (a) Morocco's AI declares when it judges it can win; (b) an event: when Fās is hostile and has allies, it declares by script (`declare_war_with_cb`), and we're warned first | **(b)**: Morocco's AI may never attack a realm many times its size, so the threat would never come. |
+| **D28** ✓ (a), Trent 5 Dec | How hard integration should be | (a) a careful player reaches the ending; a careless one stalls or loses the union; (b) harder: even a careful player can lose it to bad luck | **(a)**, around the Golden Century's difficulty, with setbacks that cost time more often than they cost the union. |
+| **D29** ✓ (a), Trent 5 Dec; (c) dropped, the game has no mechanism for it | The Marīnid vassal realm (Al-Ḥawz) in Act III | (a) it stays Morocco's vassal, and at One Crown passes to us as a ṭāʾifa (D16's option b, possible once the land is ours); (b) it is folded into the crown at One Crown; (c) it becomes the Ghuzāt's home ground, where the shaykh's family holds land | **(a)**, with (c) as flavour if the shaykh is the seventh son. |
 
