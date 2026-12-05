@@ -1,0 +1,6 @@
+c:ADU = {
+    set_variable = { name = umy_standing value = 1 }
+    set_variable = { name = umy_resolve value = 65 }
+    remove_variable = umy_standing_hold
+    remove_variable = umy_pending_standing
+}

@@ -1,0 +1,5 @@
+c:ADU = {
+    set_variable = { name = umy_noble_grievance value = 80 }
+    set_variable = { name = umy_grievance_months value = 100 }
+    remove_variable = umy_umara_remember_cd
+}

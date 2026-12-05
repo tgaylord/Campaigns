@@ -1,0 +1,5 @@
+c:ADU = {
+    set_variable = { name = umy_standing value = 1 }
+    remove_variable = umy_agenda_cd
+    remove_variable = umy_event_cd
+}

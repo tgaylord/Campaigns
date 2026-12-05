@@ -1,0 +1,4 @@
+c:ADU = {
+    set_variable = { name = umy_concord value = 85 }
+    remove_variable = umy_a3_pending
+}
