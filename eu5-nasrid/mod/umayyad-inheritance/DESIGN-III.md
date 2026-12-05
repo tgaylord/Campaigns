@@ -23,7 +23,7 @@ The tracks the panel shows. State stays on al-Andalus (D13); the situation mirro
 | **The court's talk** (`umy_heat`) | I, II | 0–100 | How openly we scheme; drives Cairo and Constantinople. | yes |
 | **Fās's standing toward us** (`umy_standing`) | I | kin · wary · cold · hostile | The ally turning (§2.2). | new |
 | **Concord** (`umy_concord`) | III | 0–100 | How settled the Maghrib is under the one crown. Drives Morocco's mood toward us, and with it the votes on the union's laws (to verify); also how strong the reform is, and which setbacks can fire. | new |
-| **The rights of the umarāʾ** (`umy_umara_rights`) | III | 0–5 privileges | How entrenched the Moroccan nobility is. More rights mean more loyalty and less control. Shown as a ladder, not a bar. | new |
+| **The rights of the umarāʾ** (`umy_umara_rights`) | III | 0–5 rights | The Compact of the Maghrib (§5.1): how much the crown has promised the Moroccan nobility. More rights mean more loyalty in Morocco, less control, and more envy among our own nobles (§5.3). Shown as a ladder, not a bar. | new |
 | **Pretender risk** (`umy_pretender_risk`) | III | 0–100 | Built in slice 3; moves to the panel. | yes |
 
 Seven numbers is too many to show at once, so the panel shows the tracks of the current act only (§9).
@@ -210,23 +210,48 @@ This replaces *The Second Capital* (built, umy_post.3), as Trent asked: winterin
 
 Trent: several privileges that entrench their rights step by step, not one great one. The nobility has two halves.
 
-### 5.1 The umarāʾ who stay: rights in Morocco's own court
+### 5.1 The umarāʾ who stay: the Compact of the Maghrib
 
-Morocco keeps its estates while it is a country in the union, so this is where the nobles' power lives. Each right is a privilege on **Morocco's** nobles estate (or its tribes estate), granted by an event (`grant_estate_privilege` in Morocco's scope; **to verify** that we can grant it from our event). Each one raises `umy_umara_rights` by 1.
+**The problem (Trent, 4 December).** Morocco is the junior partner, and its AI runs its court. We don't control its estates or its privileges, and we never see its estate screen. A right granted there would be invisible to us, and Morocco's AI could take it away. Vanilla gives a senior partner only two levers over a junior: enforcing religion and enforcing culture (`union_enforcements.txt`), and nothing over its estates.
 
-| # | Right | Its stage | They gain | We pay |
+**The answer: the rights live in a compact that we hold**, not in Morocco's privilege list. It is the *ʿahd*, the Compact of the Maghrib: what the crown has promised the lords of the other shore. Each right is:
+
+| Part | Where | Why |
+|---|---|---|
+| **The decision** | an action in the situation panel (*Grant a Right*, *Revoke a Right*) | We choose; nothing depends on Morocco's AI. |
+| **The record** | the rights ladder in the panel, five pips | We see what we've promised. |
+| **Its effect on Morocco** | a country modifier on Morocco, put on by our event (more noble power and satisfaction in Morocco, less crown power, less tax) | A modifier can't be revoked by Morocco's AI the way a privilege can. Morocco's lords feel it in Morocco's own court. |
+| **Its cost to us** | gold, Concord's ceiling, and **our own nobles' envy** (§5.3) | The player pays where the player can see. |
+
+The rights themselves, with what each one does on each side:
+
+| # | Right | Its stage | On Morocco (modifier) | On us |
 |---|---|---|---|---|
-| 1 | **The Amān of the Banū Marīn**: the deposed house keeps its estates | 1 | their satisfaction; pretender risk falls | Morocco's crown power, a little |
-| 2 | **Iqṭāʿ in the Gharb**: land grants on the Atlantic plain | 2 | noble power in Morocco; levies | Morocco's tax there |
-| 3 | **Seats in the makhzan** (vanilla's `mor_makhzen_caids`) | 3 | the qāʾids run the provinces | integration slows (Concord gains less from offices) |
-| 4 | **The guich** (vanilla's `mor_guich_tribes`): tribes given land for service | 3–4 | the tribes' loyalty and horse | the tribes' power in Morocco |
+| 1 | **The Amān of the Banū Marīn**: the deposed house keeps its estates | 1 | the nobles' satisfaction up | pretender risk falls; a pension in gold |
+| 2 | **Iqṭāʿ in the Gharb**: land grants on the Atlantic plain | 2 | noble power up, tax down | less income from the union's partner (to verify: what reaches us from Morocco at all) |
+| 3 | **Seats in the makhzan**: the qāʾids run the provinces | 3 | noble power up, crown power down | Concord gains less from our offices |
+| 4 | **The guich**: tribes given land for service | 3–4 | the tribes' power and satisfaction up | Morocco's levies grow, and they answer the lords before the crown |
 | 5 | **Their own tribunal**: the nobles judge their own | 5 | the most loyal they will ever be | **blocks One Crown** unless revoked (§7) |
 
-**Revoking a right** is always possible:
-- Concord −10 and pretender risk +10;
-- a chance of **the Revolt of the Umarāʾ** (§6), certain if two rights go within five years.
+Each right raises Concord when granted and keeps it up month by month. **Revoking one** is always possible: Concord −10 and pretender risk +10, a chance of **the Revolt of the Umarāʾ** (§6), and the revolt is certain if two rights go within five years.
 
-**The trade throughout:** rights buy Concord now, and cost control and the cleaner ending later.
+**Morocco's AI still runs its own court**, and that is useful. What it does there is a signal, not a lever. The situation reads Morocco's noble and tribal satisfaction each month, and it feeds Concord: a Moroccan court content on its own helps, one in turmoil hurts.
+
+**Optional flavour:** each right can also show in Morocco's estate screen as a privilege that can't be revoked (`can_revoke = { always = no }`), for anyone who looks. The modifier does the real work. To verify whether a scripted grant on the AI's estate sticks.
+
+### 5.3 The envy of Ishbīliya: what it does to our nobles
+
+For over a century al-Andalus has cut down its umarāʾ and its tribes. Every right the crown gives the lords of Fās is a right our own lords lost. So the Moroccan nobility reaches our court **as pressure on our own nobles**, not as Moroccan estate power (Trent's rule holds):
+
+- **A standing modifier on us, *The Lords of Fās Hold What We Lost***, whose size scales with the number of rights granted: our nobles' satisfaction falls, and their wish for privileges of their own rises.
+- **Parity events.** At the second and the fourth right, our nobles ask for the same. The options:
+  - grant them a matching privilege (a real one on our nobles estate, from vanilla or the mod). That undoes part of a century's work: noble power comes back in our court;
+  - refuse, and their satisfaction drops sharply, with a chance of unrest;
+  - **buy them across the Strait**: give our own umarāʾ iqṭāʿ in Morocco. Our nobles are satisfied, but Concord falls and a Moroccan right is worth less, because the Maghrib's land went to Andalusī lords.
+- **Whose lords get the Maghrib?** The last option is the hard choice running through all of Act III: land and office in Morocco go either to Moroccan lords (Concord, Morocco's loyalty) or to our own (our nobles' loyalty, a lower Concord). Each stage's question can carry a version of it.
+- **The Ghuzāt** stay the one channel through which Moroccan nobles enter our realm in person (§5.2), and they enter as our nobles' private regiments, under our estate.
+
+**The trade, from both sides:** buying the Maghrib's loyalty reawakens our own aristocracy. Refusing keeps our crown strong, and leaves Morocco restless.
 
 ### 5.2 The umarāʾ who come: the Ghuzāt
 
@@ -320,7 +345,7 @@ D19 sets vanilla's 50 years as the base, possibly longer. Two ways to extend it,
 ## 10. To verify
 
 1. Whether the junior partner's votes on union laws follow its opinion of us (and so whether Concord can drive them through an opinion modifier).
-2. `grant_estate_privilege` on **Morocco's** estates from our event; mod-defined privileges with `potential` limited to Morocco in our union.
+2. A country modifier put on Morocco by our event, and whether it shows in Morocco's estate figures as intended. Optional: whether a scripted, unrevokable privilege on Morocco's estate sticks under its AI.
 3. `add_estate_private_regiment`: which unit types it takes, and how the regiments are raised.
 4. `add_migration` between two countries' locations.
 5. `move_country` on a Marīnid prince, and making him a general.
