@@ -492,6 +492,7 @@ umy.20 = {
 	# Keep it.
 	option = {
 		name = umy.20.a
+		custom_tooltip = umy_20_a_tt
 		if = {
 			limit = { has_variable = umy_shelved }
 			remove_variable = umy_shelved

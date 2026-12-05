@@ -419,3 +419,5 @@ The same check should run over every two-option event in slices 1–3.
 **Open for phase iii (Trent):**
 - *The Second Capital*: make wintering in Fās more costly now but worth more later (loyalty, future benefits).
 - **The Moroccan nobility.** al-Andalus has spent over a century cutting down its umarāʾ and its tribes; Morocco has not. The union should bring an influx of new nobles, new customs and new privileges: estate privileges, modifiers, events. The Moroccan nobles cannot hold estate power in the Andalusī court, so this needs another route (to design).
+
+**Seen in the test, the death tests (slice 3 complete):** killing Yūsuf fired *The Map Passes* for Ismāʿīl IV within the month, with all three options; killing Abū Ḥammū fired *A New Sultan in Fās* for Muḥemmed II. Option a of *The Map Passes* showed "None"; it now says the scheme goes on as it stands. Slices 1–3 are tested end to end.

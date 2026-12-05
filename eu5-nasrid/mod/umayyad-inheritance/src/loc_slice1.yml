@@ -78,6 +78,7 @@
 
  umy.20.title: "The Map Passes"
  umy.20.desc: "The dīwān has a new master, and the map of the Umayyad borders now hangs in [SCOPE.sCharacter('umy_emperor').GetName]'s rooms. The scheme for one crown was his predecessor's. It can be his, or it can wait, or it can end."
+ umy_20_a_tt: "The scheme for one crown goes on under the new Emperor, with the case, the resolve of [SCOPE.sCountry('umy_target').GetName] and the court's talk as they stand."
  umy.20.a: "It was my father's purpose. It is mine."
  umy.20.b: "Not now. Roll up the map."
  umy.20.c: "Put it back on the wall, where it belongs."
