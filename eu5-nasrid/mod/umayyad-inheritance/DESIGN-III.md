@@ -12,6 +12,21 @@ Phase iii turns the mod into one situation that runs about seventy years, from *
 
 ---
 
+## 0. Changed after the research (5 December)
+
+Trent asked how vanilla handles powerful nobles (France, Poland). The research report and the 1.4.9 files on the PC changed four things:
+
+| Was | Now | From |
+|---|---|---|
+| The Compact as modifiers put on Morocco by our events | **The Compact as the union's own laws**, set in the union's laws screen, one policy giving each shore its own modifiers (§5.1) | Across the Pillars' Iberian Union (`iberian_union_common_laws.txt`) |
+| Parity events on their own | **A disaster on al-Andalus, *The Umarāʾ Remember***, with a race to targets fixed when it starts, and a chance that grows each month it qualifies (§5.2) | *Rise of the Szlachta*; *Oligarchic Capture* (1.4) |
+| The Revolt of the Umarāʾ as a disaster | **Run from our situation**, ending by "concede or crush" (§6) | *War of the Aragonese Union*; *Court and Country* is player-only |
+| Costs in gold | **Political influence** as well (since 1.4, privileges cost it) | Patch 1.4 |
+
+Kept, because vanilla confirms the shape: the Ghuzāt as layers (their office exists, now with entrenchment as the danger's gauge); France's appanages left aside (the Marīnid vassal realm already plays that part, D16).
+
+Free from vanilla 1.4: estates above 25% power drain legitimacy (Morocco's untamed nobles cost it on their own), and nobles above 33% take a regency.
+
 ## 1. The tracks
 
 The tracks the panel shows. State stays on al-Andalus (D13); the situation mirrors it.
@@ -23,7 +38,8 @@ The tracks the panel shows. State stays on al-Andalus (D13); the situation mirro
 | **The court's talk** (`umy_heat`) | I, II | 0–100 | How openly we scheme; drives Cairo and Constantinople. | yes |
 | **Fās's standing toward us** (`umy_standing`) | I | kin · wary · cold · hostile | The ally turning (§2.2). | new |
 | **Concord** (`umy_concord`) | III | 0–100 | How settled the Maghrib is under the one crown. Drives Morocco's mood toward us, and with it the votes on the union's laws (to verify); also how strong the reform is, and which setbacks can fire. | new |
-| **The rights of the umarāʾ** (`umy_umara_rights`) | III | 0–5 rights | The Compact of the Maghrib (§5.1): how much the crown has promised the Moroccan nobility. More rights mean more loyalty in Morocco, less control, and more envy among our own nobles (§5.2). Shown as a ladder, not a bar. | new |
+| **The rights of the umarāʾ** (`umy_umara_rights`) | III | 0–5 | The Compact of the Maghrib (§5.1): how many of the union's own laws are set to the Moroccan lords. More rights mean more loyalty in Morocco, less control, and more grievance among our own nobles. Shown as a ladder, not a bar. | new |
+| **Our nobles' grievance** (`umy_noble_grievance`) | III | 0–100 | What the Compact costs at home (§5.2); at 60 it can start *The Umarāʾ Remember*. | new |
 | **Pretender risk** (`umy_pretender_risk`) | III | 0–100 | Built in slice 3; moves to the panel. | yes |
 
 Seven numbers is too many to show at once, so the panel shows the tracks of the current act only (§9).
@@ -210,46 +226,61 @@ This replaces *The Second Capital* (built, umy_post.3), as Trent asked: winterin
 
 Trent: several privileges that entrench their rights step by step, not one great one. The nobility has two halves.
 
-### 5.1 The umarāʾ who stay: the Compact of the Maghrib
+### 5.1 The umarāʾ who stay: the Compact of the Maghrib, as union laws
 
-**The problem (Trent, 4 December).** Morocco is the junior partner, and its AI runs its court. We don't control its estates or its privileges, and we never see its estate screen. A right granted there would be invisible to us, and Morocco's AI could take it away. Vanilla gives a senior partner only two levers over a junior: enforcing religion and enforcing culture (`union_enforcements.txt`), and nothing over its estates.
+**The problem (Trent, 4 December).** Morocco is the junior partner, and its AI runs its court. We don't control its estates or its privileges, and we never see its estate screen. Vanilla gives a senior partner no lever over a junior's estates; the union's enforcement actions cover only religion and culture (`union_enforcements.txt`).
 
-**The answer: the rights live in a compact that we hold**, not in Morocco's privilege list. It is the *ʿahd*, the Compact of the Maghrib: what the crown has promised the lords of the other shore. Each right is:
+**The answer, revised after the research (5 December): the Compact lives in the union's own laws**, the way Across the Pillars builds the Iberian Union. Read from the 1.4.9 files:
+- `iberian_union_common_laws.txt` adds union laws that only an Iberian union sees: `potential` checks the union's variable `iberian_union_active`.
+- Its laws open on vanilla's rungs (Composite Monarchy needs `union_codified_inheritance_law`).
+- **One policy gives each side its own modifiers.** In *Respect the Fueros*, the junior partner gets stability investment and the senior partner gets diplomatic reputation, through `country_modifier` blocks with `potential_trigger` on `special_status:senior_partner`.
 
-| Part | Where | Why |
-|---|---|---|
-| **The decision** | an action in the situation panel (*Grant a Right*, *Revoke a Right*) | We choose; nothing depends on Morocco's AI. |
-| **The record** | the rights ladder in the panel, five pips | We see what we've promised. |
-| **Its effect on Morocco** | a country modifier on Morocco, put on by our event (more noble power and satisfaction in Morocco, less crown power, less tax) | A modifier can't be revoked by Morocco's AI the way a privilege can. Morocco's lords feel it in Morocco's own court. |
-| **Its cost to us** | gold, Concord's ceiling, and **our own nobles' envy** (§5.2) | The player pays where the player can see. |
+So:
+- **The flag.** `umy_form_union_with` sets `umy_two_shores_active` on the union itself. Vanilla's `union.txt` needs no override: our own effect sets the variable, as vanilla sets the Iberian one.
+- **The rights become laws of our union** (`common/laws/umy_two_shores_laws.txt`). Each law opens on its vanilla rung, and each offers policies that are the hard choice of that stage:
 
-The rights themselves, with what each one does on each side:
+| Law (opens at) | Policy: to the Moroccan lords | Policy: to the Andalusī lords | Policy: to the crown |
+|---|---|---|---|
+| **The Amān** (union) | the deposed house keeps its estates. *Morocco:* noble satisfaction. *Us:* pretender risk falls. | — | their estates go to the crown. *Morocco:* crown power. *Us:* pretender risk rises. |
+| **The Iqṭāʿ of the Gharb** (foundation) | *Morocco:* noble power and levies, less tax. *Us:* our nobles' grievance rises (§5.2). | *Us:* our nobles' satisfaction; grievance falls. *Morocco:* its nobles' satisfaction falls; Concord falls. | *Morocco:* tax and control. *Us:* nothing; Concord rises slowly or not at all. |
+| **The Makhzan** (codified inheritance) | the qāʾids run the provinces. *Morocco:* noble power, less crown power. | Andalusī governors. *Us:* our nobles' satisfaction. *Morocco:* separatism. | crown officials. *Morocco:* control; noble satisfaction falls. |
+| **The Guich** (economic) | tribes hold land for service. *Morocco:* the tribes' power, levies. | — | the crown's own ʿabīd. *Morocco:* discipline, crown power; the tribes' satisfaction falls. |
+| **The Tribunal** (legislature) | the nobles judge their own. *Morocco:* the most loyal it will be; **blocks One Crown** (§7). | — | the chief qāḍī of Ishbīliya judges all. Needed for One Crown. |
 
-| # | Right | Its stage | On Morocco (modifier) | On us |
-|---|---|---|---|---|
-| 1 | **The Amān of the Banū Marīn**: the deposed house keeps its estates | 1 | the nobles' satisfaction up | pretender risk falls; a pension in gold |
-| 2 | **Iqṭāʿ in the Gharb**: land grants on the Atlantic plain | 2 | noble power up, tax down | less income from the union's partner (to verify: what reaches us from Morocco at all) |
-| 3 | **Seats in the makhzan**: the qāʾids run the provinces | 3 | noble power up, crown power down | Concord gains less from our offices |
-| 4 | **The guich**: tribes given land for service | 3–4 | the tribes' power and satisfaction up | Morocco's levies grow, and they answer the lords before the crown |
-| 5 | **Their own tribunal**: the nobles judge their own | 5 | the most loyal they will ever be | **blocks One Crown** unless revoked (§7) |
+**What this gives us over event modifiers:**
+- **It's in the game's own UI:** the union's laws screen, where Trent already sees the vanilla ladder.
+- **It lasts.** Morocco's AI can't revoke one policy; changing it takes a union vote. In a union vote each member's yes counts by its share of the union's power, and al-Andalus is by far the greater share, so our policy passes. The friction has to come from Concord and our nobles, not from the vote.
+- **One policy is one trade, felt on both shores at once.**
 
-Each right raises Concord when granted and keeps it up month by month. **Revoking one** is always possible: Concord −10 and pretender risk +10, a chance of **the Revolt of the Umarāʾ** (§6), and the revolt is certain if two rights go within five years.
+**The rights ladder** in the panel counts the policies set *to the Moroccan lords* (0–5). **Concord** rises month by month with each one. Changing one away from the Moroccan lords costs Concord −10 and pretender risk +10, and risks the Revolt of the Umarāʾ (§6).
 
-**Morocco's AI still runs its own court**, and that is useful. What it does there is a signal, not a lever. The situation reads Morocco's noble and tribal satisfaction each month, and it feeds Concord: a Moroccan court content on its own helps, one in turmoil hurts.
+**Costs in the game's currency.** Since 1.4, granting a privilege costs **political influence** (`add_political_influence`; al-Andalus held 95.6 in August 1473). The Compact's choices, *Winter in Fās* and the Ghuzāt charter cost political influence as well as gold. This is the crown's capital, spent on concessions, as vanilla spends it.
 
-**Optional flavour:** each right can also show in Morocco's estate screen as a privilege that can't be revoked (`can_revoke = { always = no }`), for anyone who looks. The modifier does the real work. To verify whether a scripted grant on the AI's estate sticks.
+**Morocco's AI still runs its own court.** What it does there is read as a signal: the situation reads Morocco's noble and tribal satisfaction each month into Concord. Since 1.4, an estate above 25% power drains legitimacy, so an untamed Moroccan nobility already costs Morocco without any script of ours.
 
-### 5.2 The envy of Ishbīliya: what it does to our nobles
+### 5.2 The envy of Ishbīliya: a disaster on the Polish model
 
-For over a century al-Andalus has cut down its umarāʾ and its tribes. Every right the crown gives the lords of Fās is a right our own lords lost. So the Moroccan nobility reaches our court **as pressure on our own nobles**, not as Moroccan estate power (Trent's rule holds):
+Al-Andalus has cut its umarāʾ down for a century. In August 1473 its nobles hold **one privilege** (noble marriage rights); the clergy, burghers and peasants hold the other nine. Every right given to the lords of Fās is one ours lost.
 
-- **A standing modifier on us, *The Lords of Fās Hold What We Lost***, whose size scales with the number of rights granted: our nobles' satisfaction falls, and their wish for privileges of their own rises.
-- **Parity events.** At the second and the fourth right, our nobles ask for the same. The options:
-  - grant them a matching privilege (a real one on our nobles estate, from vanilla or the mod). That undoes part of a century's work: noble power comes back in our court;
-  - refuse, and their satisfaction drops sharply, with a chance of unrest;
-  - **buy them across the Strait**: give our own umarāʾ iqṭāʿ in Morocco. Our nobles are satisfied, but Concord falls and a Moroccan right is worth less, because the Maghrib's land went to Andalusī lords.
-- **Whose lords get the Maghrib?** The last option is the hard choice running through all of Act III: land and office in Morocco go either to Moroccan lords (Concord, Morocco's loyalty) or to our own (our nobles' loyalty, a lower Concord). Each stage's question can carry a version of it.
-- **The Ghuzāt** stay the one channel through which Moroccan nobles enter our realm in person (§5.3), and they enter as our nobles' private regiments, under our estate.
+**The grievance.** `umy_noble_grievance` (0–100) sits on al-Andalus. Every policy *to the Moroccan lords* adds to it month by month, and so does every right left standing. Policies *to the Andalusī lords* take it down.
+
+**The disaster, *The Umarāʾ Remember***, cloned in shape from vanilla's *Rise of the Szlachta* (read from 1.4.9). It runs on al-Andalus, so the player-only problem (vanilla's *Court and Country* is `is_ai = no`) doesn't arise:
+
+- **Starts:** grievance ≥ 60, our nobles at ≥ 15% power, our crown below 60%. The chance grows each month the conditions hold, as in vanilla's *Oligarchic Capture* (a base, plus a little per month qualifying).
+- **On start:** it fixes the targets, Szlachta-style: a crown-power target, and a noble-power target, each set from where they stand that day.
+- **While it runs:**
+  - estate satisfaction falls;
+  - the realm drifts toward aristocracy;
+  - legitimacy drains;
+  - monthly events: *the lords ask for parity* (the parity events, now living here), *a noble faction at court*, *a noble lord turns to the Shaykh al-Ghuzāt*.
+- **Outcomes:**
+  - **The Crown Holds:** crown power reaches its target. Grievance resets and a modifier of crown supremacy follows, as in the Szlachta's crown outcome.
+  - **The Umarāʾ Restored:** noble power reaches its target. Our nobles gain **Heritable Iqṭāʿ** (a vanilla privilege: +33% noble power, large satisfaction, −5% control; it needs `iqta_law`, which al-Andalus has) and one more of the mod's. A century's work undone, and the crown lives with it.
+  - **Bought Across the Strait:** the player moves Compact policies to *the Andalusī lords* until grievance falls below 20. The nobles are calm, and Concord pays.
+
+**Vanilla does the rest for free.** Since 1.4, if nobles hold more than 33% of power, a regency goes to a noble. So if the umarāʾ are restored and a child takes the throne, both crowns are ruled by an Andalusī magnate. *A child on both thrones* (§6) arises from the game itself.
+
+**The Ghuzāt** stay the one channel through which Moroccan nobles enter our realm in person (§5.3), and they enter as our nobles' private regiments, under our estate. If the disaster runs, the shaykh is the lords' natural champion.
 
 **The trade, from both sides:** buying the Maghrib's loyalty reawakens our own aristocracy. Refusing keeps our crown strong, and leaves Morocco restless.
 
@@ -270,7 +301,7 @@ The influx into al-Andalus, kept out of our court's estate power. Built in layer
 | **The ribāṭ** | 4 | The Ghuzāt's quarters at Ronda: a unique building. Manpower, cavalry; the private regiments grow. | Upkeep. |
 | **Ghuzāt lands** (privilege 3) | 5 | Frontier estates for the corps. The corps at full strength. | Tax in those towns. |
 
-**The danger.** The more privileges, the stronger the corps, and the likelier *The Shaykh's Bid*: at a succession, a regency or a lost war, he backs a side. The way out is Muḥammad V's: **abolish the office**. That ends the corps and the risk, and costs Concord −15 and the anger of Morocco's lords (a free right revoked, §5.1).
+**The danger.** The more privileges, and the deeper the Ghuzāt office's **entrenchment** (vanilla's bureaucracies grow entrenched with time), the stronger the corps, and the likelier *The Shaykh's Bid*: at a succession, a regency or a lost war, he backs a side. The way out is Muḥammad V's: **abolish the office**. That ends the corps and the risk, and costs Concord −15 and the anger of Morocco's lords (a free right revoked, §5.1).
 
 ---
 
@@ -283,7 +314,7 @@ Each one costs time on the ladder (the stage's reward waits), Concord, or both. 
 | **A Marīnid pretender** | 1 | pretender risk (built) | built | built |
 | **A Naṣrid pretender in Fās** | 1 | A-4 took place in Act I | a cousin of our own house claims the joint throne at a succession | killed, bought or pardoned |
 | **The Umarāʾ of Ishbīliya** | 2 | winters in Fās | our own court asks for the Emperor back | give way, or face them down |
-| **The Revolt of the Umarāʾ** | 3 | rights revoked, or Concord < 25 | **a disaster** on the Aragonese Union model: noble rebels in Morocco, our legitimacy bleeding, monthly events | rebels beaten, or rights restored |
+| **The Revolt of the Umarāʾ** | 3 | rights revoked, or Concord < 25 | Run **from our situation, not as a disaster on Morocco** (a disaster on an AI country may never fire, and its choices would be the AI's). Noble rebels raised in Morocco by our event, our legitimacy bleeding, monthly events for us. | **concede or crush**, as vanilla's War of the Aragonese Union ends: the right set back *to the Moroccan lords*, or no rebels left |
 | **The Shaykh's Bid** | 3 | the Ghuzāt entrenched, plus a succession, regency or lost war | the corps backs a side | bought, beaten or abolished |
 | **The Tribes Rise** | 4 | tribute pressed, or the guich refused | a tribal revolt in Morocco | put down, or the guich granted |
 | **The Merchants of Fās** | 4 | the dinar struck in Ishbīliya | Fās's markets close to us for a few years | concessions, or wait it out |
@@ -335,7 +366,7 @@ D19 sets vanilla's 50 years as the base, possibly longer. Two ways to extend it,
 - **The watchers (D15).** Three rows, one each for Cairo, Constantinople and Tūnis. Each row has a flag, **one word** for its mood (*friendly*, *watching*, *alarmed*, *hostile*), and a tooltip giving the reasons: opinion, the flags set, the court's talk. In Act III the rows follow what matters: the Ottomans, Tūnis (or the sequel), and the Algiers court.
 - **Actions.** Act I's five actions become situation actions (§15 of DESIGN). Act III adds:
   - *Winter in Fās*;
-  - *Grant a Right* and *Revoke a Right*;
+  - the Compact itself is set in the union's laws screen (§5.1), not by panel actions;
   - *Fund the Ghuzāt*;
   - *Send Gifts to the Lords of the Maghrib* (Concord for gold).
 - **The union's name** (DESIGN §18): the custom localization `union_name`, keyed on the union holding our target, the first entry in the list. Candidates: *the Union of the Two Shores*, *Mamlakat al-ʿUdwatayn*.
@@ -345,7 +376,7 @@ D19 sets vanilla's 50 years as the base, possibly longer. Two ways to extend it,
 ## 10. To verify
 
 1. Whether the junior partner's votes on union laws follow its opinion of us (and so whether Concord can drive them through an opinion modifier).
-2. A country modifier put on Morocco by our event, and whether it shows in Morocco's estate figures as intended. Optional: whether a scripted, unrevokable privilege on Morocco's estate sticks under its AI.
+2. Our own union laws (`umy_two_shores_laws.txt`) on the Iberian pattern: the flag set on the union by our effect, the laws appearing on their rungs, and the junior-side modifiers reaching Morocco. Also `pre_selected_senior_partner`, so the seniority vote can never hand the senior seat to Morocco.
 3. `add_estate_private_regiment`: which unit types it takes, and how the regiments are raised.
 4. `add_migration` between two countries' locations.
 5. `move_country` on a Marīnid prince, and making him a general.
