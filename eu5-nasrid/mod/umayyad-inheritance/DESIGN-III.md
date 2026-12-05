@@ -421,3 +421,28 @@ Each slice gets its console test before the next, as in phase ii.
 | **D28** ✓ (a), Trent 5 Dec | How hard integration should be | (a) a careful player reaches the ending; a careless one stalls or loses the union; (b) harder: even a careful player can lose it to bad luck | **(a)**, around the Golden Century's difficulty, with setbacks that cost time more often than they cost the union. |
 | **D29** ✓ (a), Trent 5 Dec; (c) dropped, the game has no mechanism for it | The Marīnid vassal realm (Al-Ḥawz) in Act III | (a) it stays Morocco's vassal, and at One Crown passes to us as a ṭāʾifa (D16's option b, possible once the land is ours); (b) it is folded into the crown at One Crown; (c) it becomes the Ghuzāt's home ground, where the shaykh's family holds land | **(a)**, with (c) as flavour if the shaykh is the seventh son. |
 
+---
+
+## 13. Build status (5 December 2026, overnight)
+
+Slices 4 to 10 are built, linted (`src/lint.py`: 29 script files, 1,045 loc keys, 86 events, 0 errors) and copied to the PC, each file checked against the repo. **Not yet run in the game.** The test plan is in `TESTING.md`, under "Phase iii".
+
+| Slice | Files |
+|---|---|
+| 4, Act I | `scripted_effects/umy_act1_effects.txt`, `events/umy_act1_events.txt`; the embassy, picker, P-11, the ties and the decisions changed in place |
+| 5, Act II | `scripted_effects/umy_war_effects.txt`, `events/umy_war_events.txt`; `cb_umy_marinid_answer`, `umy_take_the_strait`; the treaty also follows Fās's war |
+| 6-9, Act III | `laws/umy_two_shores_laws.txt`, `government_reforms/umy_reforms.txt`, `estate_privileges/umy_privileges.txt`, `bureaucracies/umy_bureaucracies.txt`, `building_types/umy_buildings.txt`, `disasters/umy_umara_remember.txt`, `scripted_effects/umy_act3_effects.txt`, `events/umy_act3_events.txt`, `events/umy_disaster_events.txt`; *Winter in Fās* and *Gifts for the Lords* in the decisions |
+| 10, the situation | `situations/umy_umayyad_inheritance.txt`, `customizable_localization/umy_custom_loc.txt`, `customizable_localization/international_organizations.txt` (the vanilla file, with our union name added), `gui/panels/situation/umy_umayyad_inheritance.gui` |
+
+### Where the build differs from this design
+
+- **No situation actions yet.** The decisions stay the controls in every act. The generic-action format is long and untested here, so the actions wait until the panel is proven in game.
+- **Three outcomes, not four.** *One Crown*, *Two Shores*, and *The Map Back on the Wall* only if the scheming country is gone. A scheme set aside (stage 0) keeps the panel, so it can be taken up again. *The Shores Parted* is left out: a lost union restarts Act I, as built in slice 3.
+- **No plague window.** No trigger for an outbreak in Morocco could be confirmed in the files.
+- **The Ghuzāt's horse are a privilege's modifiers** (light-cavalry power, levies), not private regiments. `add_estate_private_regiment` exists, but which unit types it takes is unverified. The families, the shaykh, the office, the ribāṭ and the danger are built as designed.
+- **Our nobles' envy is three tiered modifiers** (one or two rights, three or four, five), not one scaled modifier.
+- **Concord isn't coupled to Morocco's opinion.** Union votes weigh each member by its share of power, so al-Andalus carries its own laws. Concord's friction comes from the setbacks and from our nobles.
+- **The Dīwān al-ʿUdwatayn's modifiers sit on us.** Whether a modifier on us can reach Morocco's locations is still to verify (§10, item 10); its Concord bonus works either way.
+- **Fās's allies are read, not made.** The war waits for Morocco to have anyone it can call. Putting Morocco into the Grand Alliance by script is not built (§10, item 8).
+- **The Second Capital** (`umy_post.3`) no longer fires; the Two Courts (stage 2) and *Winter in Fās* replace it.
+

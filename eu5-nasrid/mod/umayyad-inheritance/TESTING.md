@@ -101,7 +101,7 @@ Everything below is built, linted and copied to the PC (31 files, each checked a
 | 3 | `run umy_test_cold.txt`; let a month pass. | *The Ambassador Recalled*. Options a and b bring Fās back to wary for five years; c leaves it cold. While cold, **An Embassy to Fās** and **Lend to the Lords** are greyed out with "Fās has not recalled its ambassador". |
 | 4 | `run umy_test_agenda.txt`; let a month pass. | One step of Fās's agenda fires (first *The Lords' Debts Paid*, then *A Marīnid Wedding Elsewhere*, and so on). Repeat to walk the list. Console: `event umy_a1.11` to `.15`, `event umy_a1.19`, `event umy_a1.21`. |
 | 5 | `event umy_a1.14` (*A Naṣrid in Fās*). | It names a man of our dynasty and moves him to Morocco's court (check his character screen). Option a has a 50/50 roll to bring him back. |
-| 6 | **An Embassy to Fās**, then "The Emperor will speak for himself". | The option shows the odds of the speech landing (Yūsuf, a buffoon with 59 diplomacy, should be about 15%). Either way the court's talk rises by 5. |
+| 6 | **An Embassy to Fās**, then "The Emperor will speak for himself". | The option shows the odds of the speech landing (Yūsuf, a buffoon with 59 diplomacy, gets the floor of 5%; a ruler of 60+ without the trait gets 40%). Either way the court's talk rises by 5. |
 | 7 | Send the envoy instead. | "The Envoy Abroad" on us for six months; one time in four, *The Envoy's Following* a year later. |
 
 ## Slice 5: Act II, both ways
