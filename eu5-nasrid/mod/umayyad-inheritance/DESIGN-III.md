@@ -23,7 +23,7 @@ The tracks the panel shows. State stays on al-Andalus (D13); the situation mirro
 | **The court's talk** (`umy_heat`) | I, II | 0–100 | How openly we scheme; drives Cairo and Constantinople. | yes |
 | **Fās's standing toward us** (`umy_standing`) | I | kin · wary · cold · hostile | The ally turning (§2.2). | new |
 | **Concord** (`umy_concord`) | III | 0–100 | How settled the Maghrib is under the one crown. Drives Morocco's mood toward us, and with it the votes on the union's laws (to verify); also how strong the reform is, and which setbacks can fire. | new |
-| **The rights of the umarāʾ** (`umy_umara_rights`) | III | 0–5 rights | The Compact of the Maghrib (§5.1): how much the crown has promised the Moroccan nobility. More rights mean more loyalty in Morocco, less control, and more envy among our own nobles (§5.3). Shown as a ladder, not a bar. | new |
+| **The rights of the umarāʾ** (`umy_umara_rights`) | III | 0–5 rights | The Compact of the Maghrib (§5.1): how much the crown has promised the Moroccan nobility. More rights mean more loyalty in Morocco, less control, and more envy among our own nobles (§5.2). Shown as a ladder, not a bar. | new |
 | **Pretender risk** (`umy_pretender_risk`) | III | 0–100 | Built in slice 3; moves to the panel. | yes |
 
 Seven numbers is too many to show at once, so the panel shows the tracks of the current act only (§9).
@@ -221,7 +221,7 @@ Trent: several privileges that entrench their rights step by step, not one great
 | **The decision** | an action in the situation panel (*Grant a Right*, *Revoke a Right*) | We choose; nothing depends on Morocco's AI. |
 | **The record** | the rights ladder in the panel, five pips | We see what we've promised. |
 | **Its effect on Morocco** | a country modifier on Morocco, put on by our event (more noble power and satisfaction in Morocco, less crown power, less tax) | A modifier can't be revoked by Morocco's AI the way a privilege can. Morocco's lords feel it in Morocco's own court. |
-| **Its cost to us** | gold, Concord's ceiling, and **our own nobles' envy** (§5.3) | The player pays where the player can see. |
+| **Its cost to us** | gold, Concord's ceiling, and **our own nobles' envy** (§5.2) | The player pays where the player can see. |
 
 The rights themselves, with what each one does on each side:
 
@@ -239,7 +239,7 @@ Each right raises Concord when granted and keeps it up month by month. **Revokin
 
 **Optional flavour:** each right can also show in Morocco's estate screen as a privilege that can't be revoked (`can_revoke = { always = no }`), for anyone who looks. The modifier does the real work. To verify whether a scripted grant on the AI's estate sticks.
 
-### 5.3 The envy of Ishbīliya: what it does to our nobles
+### 5.2 The envy of Ishbīliya: what it does to our nobles
 
 For over a century al-Andalus has cut down its umarāʾ and its tribes. Every right the crown gives the lords of Fās is a right our own lords lost. So the Moroccan nobility reaches our court **as pressure on our own nobles**, not as Moroccan estate power (Trent's rule holds):
 
@@ -249,11 +249,11 @@ For over a century al-Andalus has cut down its umarāʾ and its tribes. Every ri
   - refuse, and their satisfaction drops sharply, with a chance of unrest;
   - **buy them across the Strait**: give our own umarāʾ iqṭāʿ in Morocco. Our nobles are satisfied, but Concord falls and a Moroccan right is worth less, because the Maghrib's land went to Andalusī lords.
 - **Whose lords get the Maghrib?** The last option is the hard choice running through all of Act III: land and office in Morocco go either to Moroccan lords (Concord, Morocco's loyalty) or to our own (our nobles' loyalty, a lower Concord). Each stage's question can carry a version of it.
-- **The Ghuzāt** stay the one channel through which Moroccan nobles enter our realm in person (§5.2), and they enter as our nobles' private regiments, under our estate.
+- **The Ghuzāt** stay the one channel through which Moroccan nobles enter our realm in person (§5.3), and they enter as our nobles' private regiments, under our estate.
 
 **The trade, from both sides:** buying the Maghrib's loyalty reawakens our own aristocracy. Refusing keeps our crown strong, and leaves Morocco restless.
 
-### 5.2 The umarāʾ who come: the Ghuzāt
+### 5.3 The umarāʾ who come: the Ghuzāt
 
 The influx into al-Andalus, kept out of our court's estate power. Built in layers (DESIGN §19.8), on what vanilla already has:
 - the Ghuzāt office, which al-Andalus doesn't run (its six offices are the ḥisba, the ḥijāba, the dīwān al-inshāʾ, the dīwān al-mustakhlaṣ, the dhimma pact and the daʿwa);
