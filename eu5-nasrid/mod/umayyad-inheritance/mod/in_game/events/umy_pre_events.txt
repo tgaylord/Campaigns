@@ -720,8 +720,8 @@ umy_pre.20 = {
 	}
 
 	immediate = {
+		umy_save_tunis_scopes = yes	# first, so the Ḥafṣid sultan takes the left portrait
 		umy_save_scopes = yes
-		umy_save_tunis_scopes = yes
 		set_variable = umy_tunis_sided
 	}
 
@@ -761,8 +761,8 @@ umy_pre.21 = {
 	}
 
 	immediate = {
+		umy_save_tunis_scopes = yes	# first, so the Ḥafṣid sultan takes the left portrait
 		umy_save_scopes = yes
-		umy_save_tunis_scopes = yes
 		set_variable = umy_tunis_sided
 	}
 
