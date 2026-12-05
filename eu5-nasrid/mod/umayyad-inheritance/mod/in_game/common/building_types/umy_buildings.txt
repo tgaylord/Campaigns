@@ -1,0 +1,144 @@
+﻿# The Umayyad Inheritance: buildings raised by event (DESIGN-III §4.3-4.4, §5.3).
+# Event-only, like al_azhar_madrasa and grand_palace (event_only_buildings.txt):
+# country_potential and allow are never true, so only construct_building places them.
+
+# The palace of Fās al-Jadīd, after four winters of the court in Fās.
+umy_palace_fas_jadid = {
+	audio_tier = 6
+	is_special = yes
+	is_foreign = no
+	pop_type = nobles
+	max_levels = 1
+	employment_size = noble_cultural_employment
+	category = cultural_category
+	town = yes
+	city = yes
+	megalopolis = yes
+	expensive = yes
+	build_time = large_capital_build_time
+
+	country_potential = { always = no }
+	allow = { always = no }
+	location_potential = {
+		this = location:fez
+	}
+
+	modifier = {
+		local_max_control = 0.10
+		local_unrest = -1
+		local_cultural_influence = 0.25
+		local_crown_estate_power = 0.10
+	}
+
+	possible_production_methods = {
+		early_capital_building_maintenance
+		early_capital_building_silver_maintenance
+	}
+	graphical_tags = { palace }
+	construction_demand = capital_building_construction
+}
+
+# The Arsenal of the Strait: the Marīnid dār al-ṣināʿa revived.
+umy_arsenal_strait = {
+	audio_tier = 4
+	is_special = yes
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = grand_shipyard_employment
+	category = naval_category
+	town = yes
+	city = yes
+	megalopolis = yes
+	expensive = yes
+	build_time = large_port_building_time
+
+	country_potential = { always = no }
+	allow = { always = no }
+	location_potential = {
+		is_port = yes
+		OR = {
+			this = location:algeciras
+			this = location:ceuta
+			this = location:tangier
+		}
+	}
+
+	modifier = {
+		local_sailors = 0.25
+		local_defensive = 0.25
+		local_repair_speed = 0.25
+	}
+	capital_country_modifier = {
+		naval_morale_modifier = 0.05
+	}
+
+	possible_production_methods = {
+		soldier_building_maintenance
+	}
+	construction_demand = port_building_construction
+}
+
+# The Ribāṭ of the Ghuzāt at Ronda.
+umy_ribat_ghuzat = {
+	audio_tier = 3
+	is_special = yes
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = manpower_employment
+	category = military_category
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+	build_time = generic_event_building
+
+	country_potential = { always = no }
+	allow = { always = no }
+	location_potential = {
+		this = location:ronda
+	}
+
+	modifier = {
+		local_manpower = 0.02
+		local_defensive = 0.15
+		local_nobles_estate_power = 0.10
+	}
+
+	possible_production_methods = {
+		soldier_building_maintenance
+	}
+	construction_demand = soldier_building_construction
+}
+
+# A Naṣrid madrasa in Fās, beside the Bū ʿInāniyya.
+umy_nasrid_madrasa_fas = {
+	audio_tier = 5
+	is_special = yes
+	is_foreign = no
+	pop_type = clergy
+	max_levels = 1
+	category = cultural_category
+	employment_size = 1
+	city = yes
+	megalopolis = yes
+	expensive = yes
+	build_time = large_cultural_building_time
+
+	country_potential = { always = no }
+	allow = { always = no }
+	location_potential = {
+		this = location:fez
+	}
+
+	modifier = {
+		local_max_literacy = 5
+		local_cultural_influence = 0.25
+	}
+
+	possible_production_methods = {
+		library_maintenance
+	}
+	construction_demand = library_construction
+}

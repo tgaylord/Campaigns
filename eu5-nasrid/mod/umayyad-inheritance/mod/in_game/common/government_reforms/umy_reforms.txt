@@ -1,0 +1,52 @@
+﻿# The Umayyad Inheritance: the reforms of the two shores (DESIGN-III §7).
+# Unlocked by script (unlock_government_reform_effect), the way the Golden Century unlocks
+# the Crown of al-Andalus, and scaling with Concord the way it scales with European dominance.
+
+# Unlocked when the union forms; grows with Concord; a reform slot at One Crown.
+umy_crown_two_shores = {
+	unique = yes
+	government = monarchy
+	potential = {
+		has_unlocked_government_reform_trigger = { type = umy_crown_two_shores }
+	}
+	country_modifier = {
+		diplomatic_reputation = 1
+		global_max_control = 0.05
+		navy_galley_power = 0.10
+		scale = {
+			value = 0
+			if = {
+				limit = { has_variable = umy_concord }
+				add = var:umy_concord
+			}
+			multiply = 0.01
+			desc = umy_scales_with_concord_tt
+		}
+	}
+	country_modifier = {
+		potential_trigger = {
+			custom_tooltip = {
+				text = umy_one_crown_reached_tt
+				has_variable = umy_one_crown
+			}
+		}
+		government_reform_slots = 1
+	}
+	years = 2
+}
+
+# Unlocked at the Two Shores ending: a permanent union of two crowns.
+umy_pact_two_shores = {
+	unique = yes
+	government = monarchy
+	potential = {
+		has_unlocked_government_reform_trigger = { type = umy_pact_two_shores }
+	}
+	country_modifier = {
+		diplomatic_reputation = 2
+		global_manpower_modifier = 0.10
+		global_sailors_modifier = 0.10
+		monthly_prestige = 0.5
+	}
+	years = 2
+}

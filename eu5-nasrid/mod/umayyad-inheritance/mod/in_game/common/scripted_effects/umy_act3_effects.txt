@@ -1,0 +1,433 @@
+﻿# The Umayyad Inheritance: Act III, the two shores (DESIGN-III §4-§7). Scope: the scheming country.
+#
+#   umy_concord            0-100  how settled the Maghrib is under the one crown
+#   umy_a3_stage           1-7    the stage of integration (8: ended)
+#   umy_umara_rights       0-5    policies of our union set to the Moroccan lords (the Compact)
+#   umy_andalusi_grants    0-2    policies set to the Andalusī lords
+#   umy_crown_grants       0-5    policies set to the crown
+#   umy_noble_grievance    0-100  what the Compact costs at home (The Umarāʾ Remember)
+#   umy_winters_fas        count  winters the court has spent in Fās
+
+# Starts Act III, from umy_form_union_with (and for unions formed before phase iii, from the pulse).
+umy_act3_begin = {
+	set_variable = { name = umy_concord value = 30 }
+	set_variable = { name = umy_a3_stage value = 1 }
+	set_variable = { name = umy_noble_grievance value = 0 }
+	set_variable = { name = umy_umara_rights value = 0 }
+	set_variable = { name = umy_winters_fas value = 0 }
+	union ?= { set_variable = umy_two_shores_active }
+	unlock_government_reform_effect = { type = umy_crown_two_shores }
+}
+
+umy_change_concord = {
+	change_variable = { name = umy_concord add = $value$ }
+	clamp_variable = { name = umy_concord min = 0 max = 100 }
+	custom_tooltip = umy_tt_concord_$tt$
+}
+
+umy_change_grievance = {
+	change_variable = { name = umy_noble_grievance add = $value$ }
+	clamp_variable = { name = umy_noble_grievance min = 0 max = 100 }
+	custom_tooltip = umy_tt_grievance_$tt$
+}
+
+# Counts the union's policies (the Compact of the Maghrib, DESIGN-III §5.1).
+umy_count_compact = {
+	set_variable = { name = umy_umara_rights_last value = var:umy_umara_rights }
+	set_variable = { name = umy_umara_rights value = 0 }
+	set_variable = { name = umy_andalusi_grants value = 0 }
+	set_variable = { name = umy_crown_grants value = 0 }
+	if = { limit = { umy_policy_set = { policy = umy_aman_confirmed_policy } } change_variable = { name = umy_umara_rights add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_gharb_moroccan_lords_policy } } change_variable = { name = umy_umara_rights add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_makhzan_qaids_policy } } change_variable = { name = umy_umara_rights add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_guich_tribes_policy } } change_variable = { name = umy_umara_rights add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_tribunal_nobles_policy } } change_variable = { name = umy_umara_rights add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_gharb_andalusi_lords_policy } } change_variable = { name = umy_andalusi_grants add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_makhzan_andalusi_policy } } change_variable = { name = umy_andalusi_grants add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_aman_forfeit_policy } } change_variable = { name = umy_crown_grants add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_gharb_crown_policy } } change_variable = { name = umy_crown_grants add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_makhzan_crown_policy } } change_variable = { name = umy_crown_grants add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_guich_abid_policy } } change_variable = { name = umy_crown_grants add = 1 } }
+	if = { limit = { umy_policy_set = { policy = umy_tribunal_chief_qadi_policy } } change_variable = { name = umy_crown_grants add = 1 } }
+}
+
+# Called from umy.0 every month while the union holds.
+umy_act3_pulse = {
+	if = {
+		limit = { NOT = { has_variable = umy_concord } }
+		umy_act3_begin = yes
+	}
+	union ?= {
+		if = {
+			limit = { NOT = { has_variable = umy_two_shores_active } }
+			set_variable = umy_two_shores_active
+		}
+	}
+
+	# The Compact, and a right taken back (DESIGN-III §5.1).
+	umy_count_compact = yes
+	if = {
+		limit = { var:umy_umara_rights < var:umy_umara_rights_last }
+		umy_change_concord = { value = -10 tt = m10 }
+		umy_change_pretender_risk = { value = 10 tt = p10 }
+		if = {
+			limit = { has_variable = umy_rights_revoked_recent }
+			set_variable = umy_revolt_certain
+		}
+		set_variable = { name = umy_rights_revoked_recent value = yes days = 1825 }
+		trigger_event_non_silently = umy_a3.9
+	}
+
+	# Our nobles' grievance (DESIGN-III §5.2).
+	change_variable = { name = umy_noble_grievance add = { value = var:umy_umara_rights multiply = 0.15 } }
+	change_variable = { name = umy_noble_grievance subtract = { value = var:umy_andalusi_grants multiply = 0.25 } }
+	if = {
+		limit = { var:umy_umara_rights = 0 }
+		change_variable = { name = umy_noble_grievance subtract = 0.1 }
+	}
+	clamp_variable = { name = umy_noble_grievance min = 0 max = 100 }
+	if = {
+		limit = { umy_grievance_qualifies = yes }
+		change_variable = { name = umy_grievance_months add = 1 }
+	}
+	else = {
+		set_variable = { name = umy_grievance_months value = 0 }
+	}
+	remove_country_modifier = umy_envy_minor
+	remove_country_modifier = umy_envy_major
+	remove_country_modifier = umy_envy_severe
+	if = {
+		limit = { var:umy_umara_rights >= 5 }
+		add_country_modifier = { modifier = umy_envy_severe years = -1 }
+	}
+	else_if = {
+		limit = { var:umy_umara_rights >= 3 }
+		add_country_modifier = { modifier = umy_envy_major years = -1 }
+	}
+	else_if = {
+		limit = { var:umy_umara_rights >= 1 }
+		add_country_modifier = { modifier = umy_envy_minor years = -1 }
+	}
+
+	# Concord, month by month (DESIGN-III §4.1).
+	set_variable = { name = umy_concord_drift value = 0 }
+	if = {
+		limit = { NOT = { at_war = yes } }
+		change_variable = { name = umy_concord_drift add = 0.05 }
+	}
+	change_variable = { name = umy_concord_drift add = { value = var:umy_umara_rights multiply = 0.08 } }
+	change_variable = { name = umy_concord_drift subtract = { value = var:umy_crown_grants multiply = 0.03 } }
+	change_variable = { name = umy_concord_drift subtract = { value = var:umy_andalusi_grants multiply = 0.05 } }
+	if = {
+		limit = { any_current_bureaucracy_type = { this = bureaucracy_type:umy_diwan_udwatayn_bureaucracy } }
+		change_variable = { name = umy_concord_drift add = 0.10 }
+	}
+	if = {
+		limit = { has_variable = umy_palace_built }
+		change_variable = { name = umy_concord_drift add = 0.05 }
+	}
+	if = {
+		limit = {
+			var:umy_union_target = {
+				country_has_estate = estate_type:nobles_estate
+				estate_satisfaction = { estate_type = estate_type:nobles_estate value < 0.3 }
+			}
+		}
+		change_variable = { name = umy_concord_drift subtract = 0.10 }
+	}
+	if = {
+		limit = {
+			var:umy_union_target = {
+				country_has_estate = estate_type:nobles_estate
+				estate_satisfaction = { estate_type = estate_type:nobles_estate value > 0.6 }
+			}
+		}
+		change_variable = { name = umy_concord_drift add = 0.05 }
+	}
+	if = {
+		limit = { has_variable = umy_revolt_active }
+		change_variable = { name = umy_concord_drift subtract = 0.30 }
+	}
+	if = {
+		limit = { has_variable = umy_jazuli_preaching }
+		change_variable = { name = umy_concord_drift subtract = 0.10 }
+	}
+	change_variable = { name = umy_concord add = var:umy_concord_drift }
+	clamp_variable = { name = umy_concord min = 0 max = 100 }
+
+	# The stages (DESIGN-III §4.2): one question per rung, when the union reaches its age.
+	if = {
+		limit = { NOT = { has_variable = umy_a3_pending } }
+		if = {
+			limit = {
+				var:umy_a3_stage = 1
+				union ?= { international_organization_lifetime >= 5 }
+			}
+			set_variable = { name = umy_a3_pending value = yes days = 30 }
+			trigger_event_non_silently = umy_a3.20
+		}
+		else_if = {
+			limit = {
+				var:umy_a3_stage = 2
+				union ?= { international_organization_lifetime >= 10 }
+			}
+			set_variable = { name = umy_a3_pending value = yes days = 30 }
+			trigger_event_non_silently = umy_a3.30
+		}
+		else_if = {
+			limit = {
+				var:umy_a3_stage = 3
+				union ?= { international_organization_lifetime >= 20 }
+			}
+			set_variable = { name = umy_a3_pending value = yes days = 30 }
+			trigger_event_non_silently = umy_a3.40
+		}
+		else_if = {
+			limit = {
+				var:umy_a3_stage = 4
+				union ?= { international_organization_lifetime >= 30 }
+			}
+			set_variable = { name = umy_a3_pending value = yes days = 30 }
+			trigger_event_non_silently = umy_a3.50
+		}
+		else_if = {
+			limit = {
+				var:umy_a3_stage = 5
+				union ?= { international_organization_lifetime >= 40 }
+			}
+			set_variable = { name = umy_a3_pending value = yes days = 30 }
+			trigger_event_non_silently = umy_a3.60
+		}
+		else_if = {
+			limit = {
+				var:umy_a3_stage = 6
+				union ?= { international_organization_lifetime >= 50 }
+				var:umy_concord >= 80
+				NOT = { has_variable = umy_ending_delay }
+			}
+			set_variable = { name = umy_a3_pending value = yes days = 30 }
+			trigger_event_non_silently = umy_a3.70
+		}
+	}
+
+	# The rewards (DESIGN-III §4.1): the stage's law adopted, and Concord at the stage's mark.
+	if = {
+		limit = {
+			var:umy_a3_stage >= 2
+			NOT = { has_variable = umy_a3_reward_2 }
+			union ?= { international_organization_has_law = law:union_foundation_law }
+			var:umy_concord >= 30
+		}
+		set_variable = umy_a3_reward_2
+		trigger_event_non_silently = umy_a3.21
+	}
+	else_if = {
+		limit = {
+			var:umy_a3_stage >= 3
+			NOT = { has_variable = umy_a3_reward_3 }
+			union ?= { international_organization_has_law = law:union_codified_inheritance_law }
+			var:umy_concord >= 40
+		}
+		set_variable = umy_a3_reward_3
+		trigger_event_non_silently = umy_a3.31
+	}
+	else_if = {
+		limit = {
+			var:umy_a3_stage >= 4
+			NOT = { has_variable = umy_a3_reward_4 }
+			union ?= { international_organization_has_law = law:union_economic_law }
+			var:umy_concord >= 50
+		}
+		set_variable = umy_a3_reward_4
+		trigger_event_non_silently = umy_a3.41
+	}
+	else_if = {
+		limit = {
+			var:umy_a3_stage >= 5
+			NOT = { has_variable = umy_a3_reward_5 }
+			union ?= { international_organization_has_law = law:union_diplomatic_law }
+			var:umy_concord >= 60
+		}
+		set_variable = umy_a3_reward_5
+		trigger_event_non_silently = umy_a3.51
+	}
+	else_if = {
+		limit = {
+			var:umy_a3_stage >= 6
+			NOT = { has_variable = umy_a3_reward_6 }
+			union ?= { international_organization_has_law = law:union_legislature_law }
+			var:umy_concord >= 70
+		}
+		set_variable = umy_a3_reward_6
+		trigger_event_non_silently = umy_a3.61
+	}
+
+	# The setbacks (DESIGN-III §6): at most one every two years, likelier as Concord falls.
+	if = {
+		limit = {
+			NOT = { has_variable = umy_revolt_active }
+			OR = {
+				has_variable = umy_revolt_certain
+				var:umy_concord < 25
+			}
+		}
+		remove_variable = umy_revolt_certain
+		trigger_event_non_silently = umy_a3.81
+	}
+	else_if = {
+		limit = {
+			has_variable = umy_revolt_active
+			OR = {
+				var:umy_concord >= 40
+				var:umy_umara_rights > var:umy_revolt_rights_at_start
+			}
+		}
+		trigger_event_non_silently = umy_a3.82
+	}
+	else_if = {
+		limit = { NOT = { has_variable = umy_setback_cd } }
+		umy_pick_setback = yes
+	}
+}
+
+# One setback, if one is due (DESIGN-III §6). Chances rise as Concord falls.
+umy_pick_setback = {
+	if = {
+		limit = {
+			var:umy_winters_fas >= 2
+			NOT = { has_variable = umy_ishbiliya_complained }
+		}
+		random = {
+			chance = 2
+			set_variable = { name = umy_setback_cd value = yes days = 730 }
+			trigger_event_non_silently = umy_a3.80
+		}
+	}
+	else_if = {
+		limit = {
+			has_estate_privilege = estate_privilege:umy_shaykh_al_ghuzat
+			NOT = { has_variable = umy_shaykh_bid_done }
+			OR = {
+				has_regent = yes
+				has_variable = umy_recent_succession
+				at_war = yes
+			}
+		}
+		random = {
+			chance = 5
+			set_variable = { name = umy_setback_cd value = yes days = 730 }
+			trigger_event_non_silently = umy_a3.83
+		}
+	}
+	else_if = {
+		limit = {
+			umy_policy_set = { policy = umy_guich_abid_policy }
+			NOT = { has_variable = umy_tribes_rose }
+		}
+		random = {
+			chance = 2
+			modifier = { add = 2 var:umy_concord < 50 }
+			set_variable = { name = umy_setback_cd value = yes days = 730 }
+			trigger_event_non_silently = umy_a3.84
+		}
+	}
+	else_if = {
+		limit = {
+			has_variable = umy_coin_in_ishbiliya
+			NOT = { has_variable = umy_merchants_struck }
+		}
+		random = {
+			chance = 2
+			set_variable = { name = umy_setback_cd value = yes days = 730 }
+			trigger_event_non_silently = umy_a3.85
+		}
+	}
+	else_if = {
+		limit = {
+			var:umy_a3_stage >= 5
+			NOT = { has_variable = umy_algiers_folded }
+			NOT = { has_variable = umy_algiers_court_done }
+		}
+		random = {
+			chance = 1
+			modifier = { add = 2 var:umy_concord < 50 }
+			set_variable = { name = umy_setback_cd value = yes days = 730 }
+			trigger_event_non_silently = umy_a3.86
+		}
+	}
+	else_if = {
+		limit = {
+			umy_policy_set = { policy = umy_tribunal_chief_qadi_policy }
+			NOT = { has_variable = umy_jazuli_preached }
+		}
+		random = {
+			chance = 2
+			set_variable = { name = umy_setback_cd value = yes days = 730 }
+			trigger_event_non_silently = umy_a3.87
+		}
+	}
+	else_if = {
+		limit = {
+			has_variable = umy_nasrid_exile
+			NOT = { has_variable = umy_exile_pensioned }
+			has_variable = umy_recent_succession
+			NOT = { has_variable = umy_exile_claimed }
+		}
+		set_variable = { name = umy_setback_cd value = yes days = 730 }
+		trigger_event_non_silently = umy_a3.88
+	}
+}
+
+# The Shaykh al-Ghuzāt (DESIGN-III §5.3): the seventh son if we bought him, else the ablest
+# grown prince of the Marīnid house still in Morocco. Saved as scope:umy_shaykh_candidate.
+umy_find_shaykh = {
+	if = {
+		limit = {
+			has_variable = umy_marinid_partisan
+			var:umy_marinid_partisan = { is_alive = yes is_ruler = no }
+		}
+		var:umy_marinid_partisan = { save_scope_as = umy_shaykh_candidate }
+	}
+	else = {
+		var:umy_union_target = {
+			random_character = {
+				limit = {
+					is_alive = yes
+					is_adult = yes
+					is_female = no
+					is_ruler = no
+					NOT = { dynasty ?= ROOT.ruler.dynasty }
+				}
+				weight = {
+					base = 1
+					modifier = { add = 10 mil >= 50 }
+				}
+				save_scope_as = umy_shaykh_candidate
+			}
+		}
+	}
+}
+
+# The families cross (DESIGN-III §5.3): Moroccan noble households settle in Ronda and Granada
+# over two years. To verify in game: the amount's unit (vanilla scales it from the source's population).
+umy_ghuzat_families_cross = {
+	add_migration = {
+		owner = this
+		from_location = location:fez
+		to_location = location:ronda
+		culture = culture:moroccan
+		type = pop_type:nobles
+		amount = 1
+		months = 24
+	}
+	add_migration = {
+		owner = this
+		from_location = location:fez
+		to_location = location:granada
+		culture = culture:moroccan
+		type = pop_type:nobles
+		amount = 1
+		months = 24
+	}
+	custom_tooltip = umy_families_cross_tt
+}

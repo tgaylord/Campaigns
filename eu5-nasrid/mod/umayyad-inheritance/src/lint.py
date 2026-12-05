@@ -76,6 +76,14 @@ opinions = defs.get('biases', set())
 cbs = defs.get('casus_belli', set())
 wargoals = defs.get('wargoals', set())
 treaties = defs.get('peace_treaties', set())
+# Phase iii: laws (and the policies inside them), reforms, privileges, offices, buildings, disasters.
+others = set()
+for kind in ('laws', 'government_reforms', 'estate_privileges', 'bureaucracies', 'building_types', 'disasters'):
+    others |= defs.get(kind, set())
+for p, t in text.items():
+    if p.parent.name == 'laws':
+        others |= set(re.findall(r'\b(umy_\w+_policy)\s*=\s*\{', t))
+VANILLA_LOC = {'an_event_occurs_tt', 'no_event_occurs_tt'}
 
 # loc
 loc = {}
@@ -88,14 +96,14 @@ for p in locs:
             loc[m.group(1)] = m.group(2)
 
 def need_loc(key, where):
-    if key not in loc:
+    if key not in loc and key not in VANILLA_LOC:
         errors.append(f'missing loc: {key} ({where})')
 
 # effects / triggers used
 for m in re.finditer(r'(?<!scope:)(?<!var:)\b(umy_[a-z_]+)\s*=\s*(yes|no|\{)', all_text):
     name = m.group(1)
     if name in effects or name in triggers or name in decisions or name in modifiers or name in opinions \
-       or name in cbs or name in wargoals or name in treaties:
+       or name in cbs or name in wargoals or name in treaties or name in others:
         continue
     # variables, flags and scopes are not definitions
     if re.search(r'(name|modifier|type|value)\s*=\s*' + re.escape(name), all_text):

@@ -137,3 +137,16 @@ umy_strait_town_lost = {
 		NOT = { owns = location:ronda }
 	}
 }
+
+# Act III: our nobles' grievance is high enough for The Umarāʾ Remember (DESIGN-III §5.2).
+umy_grievance_qualifies = {
+	has_variable = umy_noble_grievance
+	var:umy_noble_grievance >= 60
+	"estate_power(estate_type:nobles_estate)" >= 0.15
+	"estate_power(estate_type:crown_estate)" < 0.6
+}
+
+# Act III: the union's own laws (DESIGN-III §5.1). Scope: the scheming country.
+umy_policy_set = {
+	union ?= { international_organization_has_policy = policy:$policy$ }
+}

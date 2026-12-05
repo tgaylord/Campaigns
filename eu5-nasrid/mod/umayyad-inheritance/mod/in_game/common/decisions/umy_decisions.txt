@@ -283,3 +283,93 @@ umy_lend_to_the_marinid_lords = {
 		}
 	}
 }
+
+##############################################################################
+# Act III (DESIGN-III §4.3): the Two Courts.
+##############################################################################
+
+# Winter in Fās: costly now, worth more later (Trent, 4 December).
+umy_winter_in_fas = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		umy_in_union_phase = yes
+		has_variable = umy_a3_stage
+		var:umy_a3_stage >= 2
+		var:umy_a3_stage < 8
+	}
+
+	allow = {
+		umy_union_valid = yes
+		custom_tooltip = {
+			text = umy_cooldown_two_years_tt
+			NOT = { has_variable = umy_cd_winter }
+		}
+		political_influence >= 20
+		NOT = { at_war = yes }
+	}
+
+	ai_will_do = { value = 0 }
+
+	option = {
+		name = umy_winter_in_fas.a
+		effect = {
+			umy_save_union_scopes = yes
+			set_variable = { name = umy_cd_winter value = yes days = 730 }
+			change_gold_effect = { scale = -2 }
+			add_political_influence = -20
+			add_estate_satisfaction = {
+				type = estate_type:nobles_estate
+				value = estate_satisfaction_mild_penalty
+			}
+			if = {
+				limit = { var:umy_winters_fas = 0 }
+				add_stability = stability_mild_penalty
+			}
+			umy_change_concord = { value = 5 tt = p5 }
+			change_variable = { name = umy_winters_fas add = 1 }
+			custom_tooltip = umy_winter_counted_tt
+			if = {
+				limit = {
+					var:umy_winters_fas >= 4
+					NOT = { has_variable = umy_palace_built }
+					OR = {
+						NOT = { has_variable = umy_palace_offered }
+						var:umy_winters_fas >= 6
+					}
+				}
+				trigger_event_non_silently = { id = umy_a3.22 days = 30 }
+			}
+		}
+	}
+}
+
+# Gifts for the lords of the Maghrib: Concord for gold.
+umy_gifts_to_the_lords = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		umy_in_union_phase = yes
+		has_variable = umy_concord
+	}
+
+	allow = {
+		umy_union_valid = yes
+		custom_tooltip = {
+			text = umy_cooldown_one_year_tt
+			NOT = { has_variable = umy_cd_gifts }
+		}
+	}
+
+	ai_will_do = { value = 0 }
+
+	option = {
+		name = umy_gifts_to_the_lords.a
+		effect = {
+			set_variable = { name = umy_cd_gifts value = yes days = 365 }
+			change_gold_effect = { scale = -2 }
+			umy_change_concord = { value = 3 tt = p3 }
+			umy_change_grievance = { value = 2 tt = p2 }
+		}
+	}
+}

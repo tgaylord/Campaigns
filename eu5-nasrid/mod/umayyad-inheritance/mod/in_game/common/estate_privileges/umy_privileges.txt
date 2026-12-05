@@ -1,0 +1,57 @@
+﻿# The Umayyad Inheritance: privileges (DESIGN-III §5.2-5.3).
+# Unlocked by events (unlock_estate_privilege_effect), then granted by the player in the estate
+# screen at the game's own price in political influence.
+
+# The Ghuzāt restored: Zanāta horse as our nobles' private regiments. Costs crown power,
+# gives the newcomers no estate power of their own (Trent's rule).
+umy_ghuzat_restored = {
+	estate = nobles_estate
+	potential = {
+		has_unlocked_estate_privilege_trigger = { type = umy_ghuzat_restored }
+	}
+	country_modifier = {
+		army_light_cavalry_power = 0.10
+		global_crown_estate_power = -0.05
+	}
+}
+
+# The Shaykh al-Ghuzāt: the corps has a commander of its own.
+umy_shaykh_al_ghuzat = {
+	estate = nobles_estate
+	potential = {
+		has_unlocked_estate_privilege_trigger = { type = umy_shaykh_al_ghuzat }
+		has_estate_privilege = estate_privilege:umy_ghuzat_restored
+	}
+	country_modifier = {
+		army_light_cavalry_power = 0.05
+		land_morale_modifier = 0.05
+		global_crown_estate_power = -0.05
+	}
+}
+
+# Ghuzāt lands on the frontier: the corps at full strength.
+umy_ghuzat_lands = {
+	estate = nobles_estate
+	potential = {
+		has_unlocked_estate_privilege_trigger = { type = umy_ghuzat_lands }
+		has_estate_privilege = estate_privilege:umy_shaykh_al_ghuzat
+	}
+	country_modifier = {
+		global_manpower_modifier = 0.05
+		global_levy_size_modifier = 0.05
+		global_crown_estate_power = -0.05
+	}
+}
+
+# The umarāʾ restored (the outcome of The Umarāʾ Remember, beside Heritable Iqṭāʿ).
+umy_umara_restored = {
+	estate = nobles_estate
+	potential = {
+		has_unlocked_estate_privilege_trigger = { type = umy_umara_restored }
+	}
+	country_modifier = {
+		global_nobles_estate_power = 0.25
+		nobles_estate_target_satisfaction = 0.10
+		global_max_control = -0.05
+	}
+}

@@ -53,6 +53,7 @@ umy.0 = {
 				NOT = { ruler = var:umy_last_ruler }
 			}
 			set_variable = { name = umy_last_ruler value = ruler }
+			set_variable = { name = umy_recent_succession value = yes days = 730 }
 			if = {
 				limit = { umy_in_pre_union = yes }
 				trigger_event_non_silently = umy.20
@@ -138,14 +139,10 @@ umy.0 = {
 			}
 			else = {
 				change_variable = { name = umy_union_months add = 1 }
+				# Act III (DESIGN-III §4): Concord, the Compact, the stages and the setbacks.
+				# The Second Capital (umy_post.3) is replaced by the Two Courts (stage 2).
+				umy_act3_pulse = yes
 				if = {
-					limit = {
-						var:umy_union_months >= 12
-						NOT = { has_variable = umy_second_capital_settled }
-					}
-					trigger_event_non_silently = umy_post.3
-				}
-				else_if = {
 					limit = {
 						var:umy_union_months >= 24
 						NOT = { has_variable = umy_hafsids_watched }

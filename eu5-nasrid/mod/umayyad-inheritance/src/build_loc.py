@@ -10,8 +10,11 @@ gen = [' # ---------------------------------------------------------------------
 names = {'legitimacy': 'The case for one crown',
          'resolve': "The resolve of [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName]",
          'heat': "The court's talk of one crown",
-         'pretender': "The restlessness of the Marīnid princes"}
-good = {'legitimacy': True, 'resolve': False, 'heat': False, 'pretender': False}
+         'pretender': "The restlessness of the Marīnid princes",
+         'concord': "Concord between the two shores",
+         'grievance': "The grievance of our umarāʾ"}
+good = {'legitimacy': True, 'resolve': False, 'heat': False, 'pretender': False,
+        'concord': True, 'grievance': False}
 for k, label in names.items():
     for n in range(1, 31):
         for sign in 'pm':

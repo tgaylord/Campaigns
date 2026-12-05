@@ -1,0 +1,981 @@
+﻿namespace = umy_a3
+
+# The Umayyad Inheritance: Act III, the two shores (DESIGN-III §4-§7).
+# The stages hang on the union's vanilla laws; their rewards wait for the law and for Concord.
+#
+#   umy_a3.9    A Right Taken Back
+#   umy_a3.20   The Two Courts              (stage 2, 5 years)      .21 its reward   .22 the palace
+#   umy_a3.30   The Umarāʾ of the Maghrib   (stage 3, 10 years)     .31 its reward
+#   umy_a3.40   One Treasury                (stage 4, 20 years)     .41 its reward
+#   umy_a3.50   One Voice Abroad            (stage 5, 30 years)     .51 its reward
+#   umy_a3.60   One Law                     (stage 6, 40 years)     .61 its reward
+#   umy_a3.70   One Crown or Two Shores     (the ending, 50 years and Concord 80)
+#   umy_a3.80-88  the setbacks (§6)
+
+##############################################################################
+# umy_a3.9: a right taken back
+##############################################################################
+umy_a3.9 = {
+	type = country_event
+	title = umy_a3.9.title
+	desc = umy_a3.9.desc
+	outcome = negative
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		custom_tooltip = umy_revoke_warning_tt
+	}
+
+	# The crown's word is the crown's to change.
+	option = {
+		name = umy_a3.9.a
+		add_prestige = prestige_mild_bonus
+	}
+
+	# Gifts for the lords who lost it.
+	option = {
+		name = umy_a3.9.b
+		change_gold_effect = { scale = -2 }
+		umy_change_concord = { value = 5 tt = p5 }
+	}
+}
+
+##############################################################################
+# umy_a3.20: stage 2, the Two Courts
+##############################################################################
+umy_a3.20 = {
+	type = country_event
+	title = umy_a3.20.title
+	desc = umy_a3.20.desc
+	outcome = neutral
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = { name = umy_a3_stage value = 2 }
+		custom_tooltip = umy_stage_2_tt
+	}
+
+	# The court will cross the Strait when it must.
+	option = {
+		name = umy_a3.20.a
+		umy_change_concord = { value = 3 tt = p3 }
+	}
+
+	# Ishbīliya is the seat; Fās will be governed from it.
+	option = {
+		name = umy_a3.20.b
+		add_estate_satisfaction = {
+			type = estate_type:nobles_estate
+			value = estate_satisfaction_mild_bonus
+		}
+		umy_change_concord = { value = -3 tt = m3 }
+	}
+}
+
+umy_a3.21 = {
+	type = country_event
+	title = umy_a3.21.title
+	desc = umy_a3.21.desc
+	outcome = positive
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		add_country_modifier = { modifier = umy_two_courts years = 20 mode = add_and_extend }
+	}
+
+	# Celebrate it in Fās.
+	option = {
+		name = umy_a3.21.a
+		change_gold_effect = { scale = -1 }
+		umy_change_concord = { value = 5 tt = p5 }
+	}
+
+	# Celebrate it in Ishbīliya.
+	option = {
+		name = umy_a3.21.b
+		add_prestige = prestige_mild_bonus
+		add_estate_satisfaction = {
+			type = estate_type:nobles_estate
+			value = estate_satisfaction_mild_bonus
+		}
+	}
+}
+
+umy_a3.22 = {
+	type = country_event
+	title = umy_a3.22.title
+	desc = umy_a3.22.desc
+	outcome = positive
+
+	trigger = {
+		umy_in_union_phase = yes
+		NOT = { has_variable = umy_palace_built }
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_palace_offered
+	}
+
+	# Raise the palace.
+	option = {
+		name = umy_a3.22.a
+		change_gold_effect = { scale = -4 }
+		location:fez = {
+			construct_building = {
+				building_type = building_type:umy_palace_fas_jadid
+				cost_multiplier = 0
+				cost_multiplier_reason = "game_concept_event"
+			}
+		}
+		set_variable = umy_palace_built
+		custom_tooltip = umy_palace_built_tt
+	}
+
+	# Not yet: the umarāʾ of Ishbīliya would never forgive it.
+	option = {
+		name = umy_a3.22.b
+		add_estate_satisfaction = {
+			type = estate_type:nobles_estate
+			value = estate_satisfaction_mild_bonus
+		}
+		custom_tooltip = umy_palace_later_tt
+	}
+}
+
+##############################################################################
+# umy_a3.30: stage 3, the Umarāʾ of the Maghrib (the Ghuzāt, DESIGN-III §5.3)
+##############################################################################
+umy_a3.30 = {
+	type = country_event
+	title = umy_a3.30.title
+	desc = umy_a3.30.desc
+	outcome = neutral
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = { name = umy_a3_stage value = 3 }
+		custom_tooltip = umy_stage_3_tt
+		umy_find_shaykh = yes
+	}
+
+	# Restore the Ghuzāt.
+	option = {
+		name = umy_a3.30.a
+		unlock_estate_privilege_effect = { type = umy_ghuzat_restored }
+		if = {
+			limit = {
+				NOT = { any_current_bureaucracy_type = { this = bureaucracy_type:ghuzat_mujahidin_bureaucracy } }
+			}
+			add_bureaucracy = bureaucracy_type:ghuzat_mujahidin_bureaucracy
+		}
+		umy_ghuzat_families_cross = yes
+		if = {
+			limit = { exists = scope:umy_shaykh_candidate }
+			scope:umy_shaykh_candidate = { move_country = ROOT }
+			set_variable = { name = umy_shaykh value = scope:umy_shaykh_candidate }
+			custom_tooltip = umy_shaykh_comes_tt
+		}
+		set_variable = umy_ghuzat_open
+		umy_change_concord = { value = 5 tt = p5 }
+		umy_change_grievance = { value = 5 tt = p5 }
+	}
+
+	# The Maghrib's lords stay in the Maghrib.
+	option = {
+		name = umy_a3.30.b
+		set_variable = umy_ghuzat_refused
+		umy_change_concord = { value = -5 tt = m5 }
+		umy_change_grievance = { value = -10 tt = m10 }
+	}
+}
+
+umy_a3.31 = {
+	type = country_event
+	title = umy_a3.31.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { has_variable = umy_ghuzat_open }
+				desc = umy_a3.31.desc.ghuzat
+			}
+			triggered_desc = {
+				desc = umy_a3.31.desc.plain
+			}
+		}
+	}
+	outcome = positive
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = exterior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		if = {
+			limit = { has_variable = umy_ghuzat_open }
+			unlock_estate_privilege_effect = { type = umy_shaykh_al_ghuzat }
+			unlock_estate_privilege_effect = { type = umy_ghuzat_lands }
+		}
+	}
+
+	# Raise the ribāṭ at Ronda.
+	option = {
+		name = umy_a3.31.a
+		trigger = { has_variable = umy_ghuzat_open }
+		change_gold_effect = { scale = -2 }
+		location:ronda = {
+			construct_building = {
+				building_type = building_type:umy_ribat_ghuzat
+				cost_multiplier = 0
+				cost_multiplier_reason = "game_concept_event"
+			}
+		}
+	}
+
+	# Give the shaykh a town of his own instead.
+	option = {
+		name = umy_a3.31.b
+		trigger = { has_variable = umy_ghuzat_open }
+		umy_change_concord = { value = 5 tt = p5 }
+		umy_change_grievance = { value = 5 tt = p5 }
+	}
+
+	# Without the Ghuzāt: the qāʾids of Fās are thanked, and paid.
+	option = {
+		name = umy_a3.31.c
+		trigger = { NOT = { has_variable = umy_ghuzat_open } }
+		change_gold_effect = { scale = -1 }
+		umy_change_concord = { value = 10 tt = p10 }
+	}
+
+	# Without the Ghuzāt: the crown keeps its gold and its distance.
+	option = {
+		name = umy_a3.31.d
+		trigger = { NOT = { has_variable = umy_ghuzat_open } }
+		add_prestige = prestige_mild_bonus
+	}
+}
+
+##############################################################################
+# umy_a3.40: stage 4, One Treasury
+##############################################################################
+umy_a3.40 = {
+	type = country_event
+	title = umy_a3.40.title
+	desc = umy_a3.40.desc
+	outcome = neutral
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = { name = umy_a3_stage value = 4 }
+		set_variable = umy_diwan_unlocked
+		custom_tooltip = umy_stage_4_tt
+	}
+
+	# Strike the dinar of the two shores in Fās.
+	option = {
+		name = umy_a3.40.a
+		set_variable = umy_coin_in_fas
+		umy_change_concord = { value = 5 tt = p5 }
+	}
+
+	# Strike it in Ishbīliya.
+	option = {
+		name = umy_a3.40.b
+		set_variable = umy_coin_in_ishbiliya
+		add_country_modifier = { modifier = umy_dinar_ishbiliya years = -1 }
+		custom_tooltip = umy_merchants_warning_tt
+	}
+}
+
+umy_a3.41 = {
+	type = country_event
+	title = umy_a3.41.title
+	desc = umy_a3.41.desc
+	outcome = positive
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+	}
+
+	# At Algeciras, on our shore.
+	option = {
+		name = umy_a3.41.a
+		trigger = { owns = location:algeciras }
+		change_gold_effect = { scale = -3 }
+		location:algeciras = {
+			construct_building = {
+				building_type = building_type:umy_arsenal_strait
+				cost_multiplier = 0
+				cost_multiplier_reason = "game_concept_event"
+			}
+		}
+	}
+
+	# At Ṭanja, on theirs.
+	option = {
+		name = umy_a3.41.b
+		trigger = { var:umy_union_target = { owns = location:tangier } }
+		change_gold_effect = { scale = -3 }
+		location:tangier = {
+			construct_building = {
+				building_type = building_type:umy_arsenal_strait
+				cost_multiplier = 0
+				cost_multiplier_reason = "game_concept_event"
+			}
+		}
+		umy_change_concord = { value = 5 tt = p5 }
+	}
+
+	# Neither: the treasury has other uses.
+	option = {
+		name = umy_a3.41.c
+		change_gold_effect = { scale = 1 }
+		umy_change_concord = { value = 3 tt = p3 }
+	}
+}
+
+##############################################################################
+# umy_a3.50: stage 5, One Voice Abroad
+##############################################################################
+umy_a3.50 = {
+	type = country_event
+	title = umy_a3.50.title
+	desc = umy_a3.50.desc
+	outcome = neutral
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = { name = umy_a3_stage value = 5 }
+		set_variable = umy_tunis_sequel_open
+		custom_tooltip = umy_stage_5_tt
+	}
+
+	# Morocco's treaties, and Algiers with them, answer to Ishbīliya.
+	option = {
+		name = umy_a3.50.a
+		set_variable = umy_algiers_folded
+		umy_change_concord = { value = -5 tt = m5 }
+		add_prestige = prestige_mild_bonus
+	}
+
+	# Leave Morocco a voice of its own.
+	option = {
+		name = umy_a3.50.b
+		umy_change_concord = { value = 5 tt = p5 }
+		custom_tooltip = umy_algiers_open_tt
+	}
+}
+
+umy_a3.51 = {
+	type = country_event
+	title = umy_a3.51.title
+	desc = umy_a3.51.desc
+	outcome = positive
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		add_country_modifier = { modifier = umy_one_voice years = -1 }
+	}
+
+	# Let Cairo hear it first.
+	option = {
+		name = umy_a3.51.a
+		umy_change_heat = { value = 5 tt = p5 }
+		add_prestige = prestige_mild_bonus
+	}
+
+	# Say it quietly; the Ottomans are listening.
+	option = {
+		name = umy_a3.51.b
+		umy_change_heat = { value = -5 tt = m5 }
+	}
+}
+
+##############################################################################
+# umy_a3.60: stage 6, One Law
+##############################################################################
+umy_a3.60 = {
+	type = country_event
+	title = umy_a3.60.title
+	desc = umy_a3.60.desc
+	outcome = neutral
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = { name = umy_a3_stage value = 6 }
+		custom_tooltip = umy_stage_6_tt
+	}
+
+	# The chief qāḍī of Ishbīliya over the qāḍīs of Fās.
+	option = {
+		name = umy_a3.60.a
+		set_variable = umy_one_law_chief
+		add_legitimacy = 5
+		umy_change_concord = { value = -5 tt = m5 }
+	}
+
+	# The qāḍīs of Fās keep their own bench.
+	option = {
+		name = umy_a3.60.b
+		umy_change_concord = { value = 5 tt = p5 }
+	}
+}
+
+umy_a3.61 = {
+	type = country_event
+	title = umy_a3.61.title
+	desc = umy_a3.61.desc
+	outcome = positive
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_reform_full
+	}
+
+	# A Naṣrid madrasa in Fās, beside the Bū ʿInāniyya.
+	option = {
+		name = umy_a3.61.a
+		change_gold_effect = { scale = -3 }
+		location:fez = {
+			construct_building = {
+				building_type = building_type:umy_nasrid_madrasa_fas
+				cost_multiplier = 0
+				cost_multiplier_reason = "game_concept_event"
+			}
+		}
+	}
+
+	# Endow the Qarawiyyīn instead.
+	option = {
+		name = umy_a3.61.b
+		change_gold_effect = { scale = -2 }
+		umy_change_concord = { value = 10 tt = p10 }
+	}
+}
+
+##############################################################################
+# umy_a3.70: the ending, One Crown or Two Shores (DESIGN-III §7, D18 b)
+##############################################################################
+umy_a3.70 = {
+	type = country_event
+	title = umy_a3.70.title
+	desc = umy_a3.70.desc
+	outcome = positive
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+	}
+
+	# One Crown.
+	option = {
+		name = umy_a3.70.a
+		trigger = {
+			var:umy_umara_rights <= 3
+			NOT = { umy_policy_set = { policy = umy_tribunal_nobles_policy } }
+		}
+		union ?= { add_policy_to_international_organization = policy:union_crown_unification_policy }
+		set_variable = umy_one_crown
+		set_variable = { name = umy_a3_stage value = 8 }
+		custom_tooltip = umy_one_crown_tt
+	}
+
+	# Two Shores.
+	option = {
+		name = umy_a3.70.b
+		trigger = {
+			var:umy_umara_rights >= 3
+			NOT = { has_variable = umy_ghuzat_abolished }
+		}
+		union ?= { add_policy_to_international_organization = policy:union_federal_union_policy }
+		unlock_government_reform_effect = { type = umy_pact_two_shores }
+		set_variable = umy_two_shores_pact
+		set_variable = { name = umy_a3_stage value = 8 }
+		custom_tooltip = umy_two_shores_tt
+	}
+
+	# Not yet.
+	option = {
+		name = umy_a3.70.c
+		set_variable = { name = umy_ending_delay value = yes days = 1825 }
+		custom_tooltip = umy_ending_later_tt
+	}
+}
+
+##############################################################################
+# The setbacks (DESIGN-III §6)
+##############################################################################
+
+# The Umarāʾ of Ishbīliya ask for the Emperor back.
+umy_a3.80 = {
+	type = country_event
+	title = umy_a3.80.title
+	desc = umy_a3.80.desc
+	outcome = negative
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_ishbiliya_complained
+	}
+
+	# Give way: the court stays home for a while.
+	option = {
+		name = umy_a3.80.a
+		change_variable = { name = umy_winters_fas subtract = 2 }
+		clamp_variable = { name = umy_winters_fas min = 0 max = 100 }
+		custom_tooltip = umy_winters_lost_tt
+		add_estate_satisfaction = {
+			type = estate_type:nobles_estate
+			value = estate_satisfaction_mild_bonus
+		}
+	}
+
+	# Face them down.
+	option = {
+		name = umy_a3.80.b
+		add_stability = stability_mild_penalty
+		add_estate_satisfaction = {
+			type = estate_type:nobles_estate
+			value = estate_satisfaction_mild_penalty
+		}
+	}
+}
+
+# The Revolt of the Umarāʾ begins (run from our side; ends by concede or crush).
+umy_a3.81 = {
+	type = country_event
+	title = umy_a3.81.title
+	desc = umy_a3.81.desc
+	outcome = negative
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = exterior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_revolt_active
+		set_variable = { name = umy_revolt_rights_at_start value = var:umy_umara_rights }
+		add_country_modifier = { modifier = umy_revolt_umara years = -1 }
+		var:umy_union_target = {
+			create_rebel = {
+				category = estate
+				estate = nobles_estate
+				name = umy_revolt_umara_name
+				save_scope_as = umy_revolt_rebels
+			}
+		}
+		set_variable = { name = umy_revolt_rebels value = scope:umy_revolt_rebels }
+		custom_tooltip = umy_revolt_ends_tt
+	}
+
+	# Crush them.
+	option = {
+		name = umy_a3.81.a
+		add_prestige = prestige_mild_bonus
+		umy_change_concord = { value = -5 tt = m5 }
+	}
+
+	# Promise them their rights back.
+	option = {
+		name = umy_a3.81.b
+		umy_change_pretender_risk = { value = -5 tt = m5 }
+		umy_change_grievance = { value = 5 tt = p5 }
+	}
+}
+
+# The Revolt of the Umarāʾ ends.
+umy_a3.82 = {
+	type = country_event
+	title = umy_a3.82.title
+	desc = umy_a3.82.desc
+	outcome = positive
+
+	trigger = { has_variable = umy_revolt_active }
+
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		remove_variable = umy_revolt_active
+		remove_country_modifier = umy_revolt_umara
+		if = {
+			limit = { has_variable = umy_revolt_rebels }
+			destroy_rebel ?= var:umy_revolt_rebels
+			remove_variable = umy_revolt_rebels
+		}
+	}
+
+	option = {
+		name = umy_a3.82.a
+		umy_change_concord = { value = 5 tt = p5 }
+	}
+}
+
+# The Shaykh's Bid.
+umy_a3.83 = {
+	type = country_event
+	title = umy_a3.83.title
+	desc = umy_a3.83.desc
+	outcome = negative
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_shaykh_bid_done
+		if = {
+			limit = {
+				has_variable = umy_shaykh
+				var:umy_shaykh = { is_alive = yes }
+			}
+			var:umy_shaykh = { save_scope_as = umy_shaykh_candidate }
+		}
+	}
+
+	# Buy him again.
+	option = {
+		name = umy_a3.83.a
+		change_gold_effect = { scale = -3 }
+		add_political_influence = -20
+	}
+
+	# Do as Muḥammad V did: abolish the office.
+	option = {
+		name = umy_a3.83.b
+		if = {
+			limit = { has_estate_privilege = estate_privilege:umy_ghuzat_lands }
+			revoke_estate_privilege = estate_privilege:umy_ghuzat_lands
+		}
+		if = {
+			limit = { has_estate_privilege = estate_privilege:umy_shaykh_al_ghuzat }
+			revoke_estate_privilege = estate_privilege:umy_shaykh_al_ghuzat
+		}
+		if = {
+			limit = { has_estate_privilege = estate_privilege:umy_ghuzat_restored }
+			revoke_estate_privilege = estate_privilege:umy_ghuzat_restored
+		}
+		set_variable = umy_ghuzat_abolished
+		umy_change_concord = { value = -15 tt = m15 }
+		custom_tooltip = umy_ghuzat_abolished_tt
+	}
+
+	# Let him choose his side, and see.
+	option = {
+		name = umy_a3.83.c
+		random_list = {
+			50 = {
+				desc = umy_a3.83.c.crown
+				add_prestige = prestige_mild_bonus
+				umy_change_concord = { value = 5 tt = p5 }
+			}
+			50 = {
+				desc = umy_a3.83.c.faction
+				add_stability = stability_mild_penalty
+				add_legitimacy = -10
+			}
+		}
+	}
+}
+
+# The Tribes Rise.
+umy_a3.84 = {
+	type = country_event
+	title = umy_a3.84.title
+	desc = umy_a3.84.desc
+	outcome = negative
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = exterior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_tribes_rose
+		var:umy_union_target = {
+			add_country_modifier = { modifier = umy_tribes_risen years = 3 mode = add_and_extend }
+		}
+	}
+
+	# Put them down.
+	option = {
+		name = umy_a3.84.a
+		umy_change_concord = { value = -5 tt = m5 }
+		add_prestige = prestige_mild_bonus
+	}
+
+	# Give them the guich.
+	option = {
+		name = umy_a3.84.b
+		trigger = {
+			union ?= { has_variable = umy_two_shores_active }
+		}
+		union ?= { add_policy_to_international_organization = policy:umy_guich_tribes_policy }
+		var:umy_union_target = { remove_country_modifier = umy_tribes_risen }
+		umy_change_concord = { value = 5 tt = p5 }
+	}
+}
+
+# The Merchants of Fās.
+umy_a3.85 = {
+	type = country_event
+	title = umy_a3.85.title
+	desc = umy_a3.85.desc
+	outcome = negative
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_merchants_struck
+	}
+
+	# Concessions.
+	option = {
+		name = umy_a3.85.a
+		change_gold_effect = { scale = -2 }
+		umy_change_concord = { value = 3 tt = p3 }
+	}
+
+	# Wait it out.
+	option = {
+		name = umy_a3.85.b
+		add_country_modifier = { modifier = umy_fas_markets_closed years = 3 mode = add_and_extend }
+	}
+}
+
+# The Algiers Court.
+umy_a3.86 = {
+	type = country_event
+	title = umy_a3.86.title
+	desc = umy_a3.86.desc
+	outcome = negative
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_algiers_court_done
+	}
+
+	# Fold Algiers in, now.
+	option = {
+		name = umy_a3.86.a
+		set_variable = umy_algiers_folded
+		umy_change_concord = { value = -5 tt = m5 }
+	}
+
+	# Buy the heir.
+	option = {
+		name = umy_a3.86.b
+		change_gold_effect = { scale = -3 }
+		umy_change_pretender_risk = { value = -10 tt = m10 }
+	}
+
+	# Leave it.
+	option = {
+		name = umy_a3.86.c
+		umy_change_pretender_risk = { value = 10 tt = p10 }
+		umy_change_concord = { value = 3 tt = p3 }
+	}
+}
+
+# The Jazūlī Preachers.
+umy_a3.87 = {
+	type = country_event
+	title = umy_a3.87.title
+	desc = umy_a3.87.desc
+	outcome = negative
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_jazuli_preached
+	}
+
+	# Patronise the zāwiyas.
+	option = {
+		name = umy_a3.87.a
+		change_gold_effect = { scale = -2 }
+		umy_change_concord = { value = 5 tt = p5 }
+	}
+
+	# Close them.
+	option = {
+		name = umy_a3.87.b
+		add_legitimacy = 5
+		set_variable = { name = umy_jazuli_preaching value = yes days = 1095 }
+		custom_tooltip = umy_jazuli_preaching_tt
+	}
+}
+
+# A Naṣrid in Fās claims both crowns (the exile of A-4).
+umy_a3.88 = {
+	type = country_event
+	title = umy_a3.88.title
+	desc = umy_a3.88.desc
+	outcome = negative
+
+	trigger = { umy_in_union_phase = yes }
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+		set_variable = umy_exile_claimed
+	}
+
+	# Buy him off.
+	option = {
+		name = umy_a3.88.a
+		change_gold_effect = { scale = -2 }
+		set_variable = umy_exile_pensioned
+	}
+
+	# Bring him home in chains.
+	option = {
+		name = umy_a3.88.b
+		add_prestige = prestige_mild_bonus
+		umy_change_concord = { value = -5 tt = m5 }
+		if = {
+			limit = {
+				has_variable = umy_nasrid_exile
+				var:umy_nasrid_exile = { is_alive = yes }
+			}
+			var:umy_nasrid_exile = { move_country = ROOT }
+		}
+		remove_variable = umy_nasrid_exile
+	}
+
+	# Let him claim; nobody listens to a guest.
+	option = {
+		name = umy_a3.88.c
+		umy_change_pretender_risk = { value = 15 tt = p15 }
+	}
+}

@@ -88,3 +88,66 @@ umy_envoy_abroad = {
 	game_data = { category = country decaying = yes }
 	country_cabinet_efficiency = -0.05
 }
+
+##############################################################################
+# Phase iii, Act III (DESIGN-III §4-§6)
+##############################################################################
+
+# On us: The Lords of Fās Hold What We Lost, by how many rights the Compact grants (§5.2).
+umy_envy_minor = {
+	game_data = { category = country }
+	nobles_estate_target_satisfaction = -0.05
+}
+umy_envy_major = {
+	game_data = { category = country }
+	nobles_estate_target_satisfaction = -0.10
+}
+umy_envy_severe = {
+	game_data = { category = country }
+	nobles_estate_target_satisfaction = -0.15
+}
+
+# On us: the Two Courts settled (stage 2), 20 years.
+umy_two_courts = {
+	game_data = { category = country }
+	monthly_prestige = 0.25
+	global_max_control = 0.02
+}
+
+# On us: the dinar of the two shores struck in Ishbīliya (stage 4).
+umy_dinar_ishbiliya = {
+	game_data = { category = country }
+	tax_income_efficiency = 0.03
+}
+
+# On us: the union speaks as one (stage 5).
+umy_one_voice = {
+	game_data = { category = country }
+	diplomatic_reputation = 1
+}
+
+# On us: while the Revolt of the Umarāʾ runs (§6).
+umy_revolt_umara = {
+	game_data = { category = country }
+	monthly_legitimacy = -0.1
+}
+
+# On Morocco: the tribes have risen (§6), 3 years.
+umy_tribes_risen = {
+	game_data = { category = country decaying = yes }
+	monthly_tribes_estate_rebel_growth = 0.1
+	tribes_estate_target_satisfaction = -0.10
+}
+
+# On us: the markets of Fās closed to us (§6), 3 years.
+umy_fas_markets_closed = {
+	game_data = { category = country decaying = yes }
+	tax_income_efficiency = -0.03
+}
+
+# On us: the crown held against the umarāʾ (The Umarāʾ Remember), 20 years.
+umy_crown_supremacy = {
+	game_data = { category = country }
+	global_crown_estate_power = 0.10
+	nobles_estate_target_satisfaction = -0.05
+}

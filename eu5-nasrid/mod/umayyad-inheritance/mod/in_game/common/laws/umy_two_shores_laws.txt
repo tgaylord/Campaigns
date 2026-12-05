@@ -1,0 +1,423 @@
+﻿# The Umayyad Inheritance: the Compact of the Maghrib, as laws of our union (DESIGN-III §5.1).
+# Modelled on Across the Pillars' Iberian Union (dlc/D009_across_the_pillars/in_game/common/laws/
+# iberian_union_common_laws.txt): laws only our union sees (the union's variable umy_two_shores_active,
+# set by umy_form_union_with), opening on vanilla's rungs, each policy giving the senior partner (us)
+# and the junior partner (Morocco) their own modifiers.
+#
+# Every law offers the stage's hard choice: to the Moroccan lords, to the Andalusī lords, or to the crown.
+# The situation counts the policies set to the Moroccan lords (umy_umara_rights) and feeds our nobles'
+# grievance from them (umy_act3_effects.txt).
+
+##############################################################################
+# 1. The Amān (opens with the union)
+##############################################################################
+umy_aman_law = {
+	type = international_organization
+	law_category = common_laws
+	potential = {
+		international_organization_type = international_organization_type:union
+		has_variable = umy_two_shores_active
+	}
+	allow = {
+	}
+
+	# The deposed house keeps its estates.
+	umy_aman_confirmed_policy = {
+		opinion_bonus = 10
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			nobles_estate_target_satisfaction = 0.10
+			global_nobles_estate_power = 0.10
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_maintain
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+
+	# Their estates go to the crown.
+	umy_aman_forfeit_policy = {
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			global_crown_estate_power = 0.10
+			nobles_estate_target_satisfaction = -0.10
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_centralization
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+}
+
+##############################################################################
+# 2. The Iqṭāʿ of the Gharb (opens with the foundation law, 5 years)
+##############################################################################
+umy_gharb_iqta_law = {
+	type = international_organization
+	law_category = common_laws
+	potential = {
+		international_organization_type = international_organization_type:union
+		has_variable = umy_two_shores_active
+	}
+	allow = {
+		international_organization_has_law = law:union_foundation_law
+	}
+
+	# Granted to the Moroccan lords.
+	umy_gharb_moroccan_lords_policy = {
+		opinion_bonus = 10
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			global_nobles_estate_power = 0.25
+			nobles_estate_target_satisfaction = 0.10
+			global_max_control = -0.05
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_maintain
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+
+	# Granted to the Andalusī lords.
+	umy_gharb_andalusi_lords_policy = {
+		country_modifier = {
+			potential_trigger = {
+				has_special_status_in_international_organization = {
+					type = special_status:senior_partner
+					international_organization = union
+				}
+			}
+			nobles_estate_target_satisfaction = 0.10
+		}
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			nobles_estate_target_satisfaction = -0.15
+			global_max_control = -0.05
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_centralization
+			subtract = 25
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+
+	# Kept for the crown.
+	umy_gharb_crown_policy = {
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			global_max_control = 0.05
+			nobles_estate_target_satisfaction = -0.05
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_centralization
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+}
+
+##############################################################################
+# 3. The Makhzan (opens with codified inheritance, 10 years)
+##############################################################################
+umy_makhzan_law = {
+	type = international_organization
+	law_category = common_laws
+	potential = {
+		international_organization_type = international_organization_type:union
+		has_variable = umy_two_shores_active
+	}
+	allow = {
+		international_organization_has_law = law:union_codified_inheritance_law
+	}
+
+	# The qāʾids of Fās run the provinces.
+	umy_makhzan_qaids_policy = {
+		opinion_bonus = 10
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			global_nobles_estate_power = 0.25
+			global_crown_estate_power = -0.10
+			nobles_estate_target_satisfaction = 0.05
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_maintain
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+
+	# Andalusī governors.
+	umy_makhzan_andalusi_policy = {
+		country_modifier = {
+			potential_trigger = {
+				has_special_status_in_international_organization = {
+					type = special_status:senior_partner
+					international_organization = union
+				}
+			}
+			nobles_estate_target_satisfaction = 0.10
+		}
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			global_max_control = 0.05
+			nobles_estate_target_satisfaction = -0.15
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_centralization
+			subtract = 25
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+
+	# Officials of the crown.
+	umy_makhzan_crown_policy = {
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			global_max_control = 0.05
+			global_crown_estate_power = 0.10
+			nobles_estate_target_satisfaction = -0.10
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_centralization
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+}
+
+##############################################################################
+# 4. The Guich (opens with the economic law, 20 years)
+##############################################################################
+umy_guich_law = {
+	type = international_organization
+	law_category = common_laws
+	potential = {
+		international_organization_type = international_organization_type:union
+		has_variable = umy_two_shores_active
+	}
+	allow = {
+		international_organization_has_law = law:union_economic_law
+	}
+
+	# Tribes hold land in return for service.
+	umy_guich_tribes_policy = {
+		opinion_bonus = 10
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			global_tribes_estate_power = 0.25
+			tribes_estate_target_satisfaction = 0.10
+			global_levy_size_modifier = 0.10
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_maintain
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+
+	# The crown's own ʿabīd.
+	umy_guich_abid_policy = {
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			discipline = 0.025
+			global_crown_estate_power = 0.10
+			tribes_estate_target_satisfaction = -0.10
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_centralization
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+}
+
+##############################################################################
+# 5. The Tribunal (opens with the legislature law, 40 years)
+##############################################################################
+umy_tribunal_law = {
+	type = international_organization
+	law_category = common_laws
+	potential = {
+		international_organization_type = international_organization_type:union
+		has_variable = umy_two_shores_active
+	}
+	allow = {
+		international_organization_has_law = law:union_legislature_law
+	}
+
+	# The nobles judge their own. Blocks One Crown (DESIGN-III §7).
+	umy_tribunal_nobles_policy = {
+		opinion_bonus = 15
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			nobles_estate_target_satisfaction = 0.15
+			global_nobles_estate_power = 0.25
+			global_max_control = -0.05
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_maintain
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+
+	# The chief qāḍī of Ishbīliya judges all. Needed for One Crown.
+	umy_tribunal_chief_qadi_policy = {
+		country_modifier = {
+			potential_trigger = {
+				NOT = {
+					has_special_status_in_international_organization = {
+						type = special_status:senior_partner
+						international_organization = union
+					}
+				}
+			}
+			global_max_control = 0.05
+			nobles_estate_target_satisfaction = -0.10
+		}
+		country_modifier = {
+			potential_trigger = {
+				has_special_status_in_international_organization = {
+					type = special_status:senior_partner
+					international_organization = union
+				}
+			}
+			legislative_efficiency = 0.05
+		}
+		on_activate = {
+			on_union_policy_change_effect = yes
+		}
+		wants_this_policy_bias = {
+			add = union_member_opinion_on_centralization
+		}
+		wants_keep_policy = {
+			add = { desc = "VOTE_CONSERVATIVE_CLIMATE" value = 50 }
+		}
+	}
+}

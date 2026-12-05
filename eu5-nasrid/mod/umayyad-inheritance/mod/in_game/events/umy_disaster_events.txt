@@ -1,0 +1,210 @@
+﻿namespace = umy_d
+
+# The Umayyad Inheritance: The Umarāʾ Remember (DESIGN-III §5.2), disasters/umy_umara_remember.txt.
+#
+#   umy_d.1   The Umarāʾ Remember (start)
+#   umy_d.2   The Lords Ask for Parity
+#   umy_d.3   A Faction at Court
+#   umy_d.4   A Lord Turns to the Shaykh
+#   umy_d.6   The Crown Holds            (outcome)
+#   umy_d.7   The Umarāʾ Restored        (outcome)
+#   umy_d.8   Bought Across the Strait   (outcome)
+
+umy_d.1 = {
+	type = country_event
+	title = umy_d.1.title
+	desc = umy_d.1.desc
+	outcome = negative
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+	}
+
+	option = {
+		name = umy_d.1.a
+		custom_tooltip = umy_d_race_tt
+	}
+}
+
+umy_d.2 = {
+	type = country_event
+	title = umy_d.2.title
+	desc = umy_d.2.desc
+	outcome = negative
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+	}
+
+	# Grant them the same: Heritable Iqṭāʿ.
+	option = {
+		name = umy_d.2.a
+		trigger = { NOT = { has_estate_privilege = estate_privilege:heritable_iqta } }
+		unlock_estate_privilege_effect = { type = heritable_iqta }
+		grant_estate_privilege = estate_privilege:heritable_iqta
+		umy_change_grievance = { value = -20 tt = m20 }
+	}
+
+	# Refuse.
+	option = {
+		name = umy_d.2.b
+		add_estate_satisfaction = {
+			type = estate_type:nobles_estate
+			value = estate_satisfaction_mild_penalty
+		}
+		add_political_influence = 10
+	}
+
+	# Buy them across the Strait: Andalusī lords for the Gharb.
+	option = {
+		name = umy_d.2.c
+		trigger = {
+			union ?= { international_organization_has_law = law:union_foundation_law }
+			NOT = { umy_policy_set = { policy = umy_gharb_andalusi_lords_policy } }
+		}
+		union ?= { add_policy_to_international_organization = policy:umy_gharb_andalusi_lords_policy }
+		umy_change_concord = { value = -10 tt = m10 }
+		umy_change_grievance = { value = -20 tt = m20 }
+	}
+}
+
+umy_d.3 = {
+	type = country_event
+	title = umy_d.3.title
+	desc = umy_d.3.desc
+	outcome = negative
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+	}
+
+	# Break the faction.
+	option = {
+		name = umy_d.3.a
+		add_stability = stability_mild_penalty
+		umy_change_grievance = { value = -10 tt = m10 }
+	}
+
+	# Buy its leaders.
+	option = {
+		name = umy_d.3.b
+		change_gold_effect = { scale = -2 }
+		umy_change_grievance = { value = -5 tt = m5 }
+	}
+}
+
+umy_d.4 = {
+	type = country_event
+	title = umy_d.4.title
+	desc = umy_d.4.desc
+	outcome = negative
+
+	illustration_tags = {
+		10 = interior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_union_scopes = yes
+	}
+
+	# Let the Ghuzāt take him in; the corps grows.
+	option = {
+		name = umy_d.4.a
+		umy_change_grievance = { value = -10 tt = m10 }
+		add_political_influence = -10
+	}
+
+	# Forbid it.
+	option = {
+		name = umy_d.4.b
+		umy_change_grievance = { value = 5 tt = p5 }
+		umy_change_concord = { value = 3 tt = p3 }
+	}
+}
+
+umy_d.6 = {
+	type = country_event
+	title = umy_d.6.title
+	desc = umy_d.6.desc
+	outcome = positive
+
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+
+	immediate = {
+		set_variable = { name = umy_noble_grievance value = 0 }
+		add_country_modifier = { modifier = umy_crown_supremacy years = 20 mode = add_and_extend }
+	}
+
+	option = {
+		name = umy_d.6.a
+		add_stability = 10
+	}
+}
+
+umy_d.7 = {
+	type = country_event
+	title = umy_d.7.title
+	desc = umy_d.7.desc
+	outcome = negative
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		set_variable = { name = umy_noble_grievance value = 0 }
+		if = {
+			limit = { NOT = { has_estate_privilege = estate_privilege:heritable_iqta } }
+			unlock_estate_privilege_effect = { type = heritable_iqta }
+			grant_estate_privilege = estate_privilege:heritable_iqta
+		}
+		unlock_estate_privilege_effect = { type = umy_umara_restored }
+		grant_estate_privilege = estate_privilege:umy_umara_restored
+	}
+
+	option = {
+		name = umy_d.7.a
+		custom_tooltip = umy_d_restored_tt
+	}
+}
+
+umy_d.8 = {
+	type = country_event
+	title = umy_d.8.title
+	desc = umy_d.8.desc
+	outcome = neutral
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		set_variable = { name = umy_noble_grievance value = 0 }
+	}
+
+	option = {
+		name = umy_d.8.a
+		umy_change_concord = { value = -5 tt = m5 }
+	}
+}

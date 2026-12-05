@@ -125,6 +125,8 @@ umy_form_union_with = {
 	# The union's partner is kept apart from the scheme's target, so a later arc (Tūnis) can move on
 	# while Post-Union keeps watching this one.
 	set_variable = { name = umy_union_target value = $target$ }
+	# Act III (DESIGN-III §4): Concord, the union's own laws, the reform.
+	umy_act3_begin = yes
 }
 
 # Ends the alliance with $target$ in both directions, if there is one.

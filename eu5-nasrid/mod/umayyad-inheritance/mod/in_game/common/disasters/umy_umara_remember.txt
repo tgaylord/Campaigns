@@ -1,0 +1,125 @@
+﻿# The Umayyad Inheritance: The Umarāʾ Remember (DESIGN-III §5.2).
+# What the Compact of the Maghrib costs at home. Shaped on vanilla's Rise of the Szlachta (a race to
+# targets fixed when it starts) and Oligarchic Capture (a chance that grows each month it qualifies).
+# Runs on al-Andalus, the player's country, so vanilla's player-only problem doesn't arise.
+
+umy_umara_remember = {
+	image = "gfx/interface/illustrations/disaster/rise_of_the_szlachta.dds"
+
+	monthly_spawn_chance = {
+		value = monthly_spawn_chance_low
+		add = {
+			value = 0
+			if = {
+				limit = { has_variable = umy_grievance_months }
+				add = var:umy_grievance_months
+			}
+			multiply = 0.002
+		}
+		max = 0.2
+	}
+
+	fire_only_once = no
+
+	can_start = {
+		umy_grievance_qualifies = yes
+		has_any_active_disaster = no
+		NOT = { has_variable = umy_umara_remember_cd }
+	}
+
+	# The Crown Holds.
+	outcome = {
+		name = "umy_umara_remember_crown_holds"
+		desc = "umy_umara_remember_crown_holds_desc"
+		trigger = {
+			has_variable = umy_target_crown_power
+			"estate_power(estate_type:crown_estate)" > var:umy_target_crown_power
+		}
+		effect = {
+			trigger_event_non_silently = umy_d.6
+		}
+	}
+	# The Umarāʾ Restored.
+	outcome = {
+		name = "umy_umara_remember_restored"
+		desc = "umy_umara_remember_restored_desc"
+		trigger = {
+			has_variable = umy_target_nobles_power
+			"estate_power(estate_type:nobles_estate)" > var:umy_target_nobles_power
+		}
+		effect = {
+			trigger_event_non_silently = umy_d.7
+		}
+	}
+	# Bought Across the Strait.
+	outcome = {
+		name = "umy_umara_remember_bought"
+		desc = "umy_umara_remember_bought_desc"
+		trigger = {
+			has_variable = umy_noble_grievance
+			var:umy_noble_grievance < 20
+		}
+		effect = {
+			trigger_event_non_silently = umy_d.8
+		}
+	}
+
+	modifier = {
+		global_estate_target_satisfaction = -0.10
+		monthly_towards_aristocracy = societal_value_minor_monthly_move
+		monthly_legitimacy = -0.1
+	}
+
+	on_start = {
+		trigger_event_non_silently = umy_d.1
+		set_variable = {
+			name = umy_target_crown_power
+			value = {
+				add = {
+					value = 0.6
+					subtract = "estate_power(estate_type:crown_estate)"
+				}
+				divide = 2
+				add = "estate_power(estate_type:crown_estate)"
+				max = 0.6
+				min = 0.3
+			}
+		}
+		set_variable = {
+			name = umy_target_nobles_power
+			value = {
+				add = "estate_power(estate_type:nobles_estate)"
+				multiply = 1.5
+				add = 0.05
+				max = 0.5
+				min = 0.2
+			}
+		}
+	}
+
+	on_end = {
+		set_variable = { name = umy_umara_remember_cd value = yes days = 3650 }
+		set_variable = { name = umy_grievance_months value = 0 }
+	}
+
+	on_monthly = {
+		random_list = {
+			8 = { custom_tooltip = an_event_occurs_tt }
+			92 = { custom_tooltip = no_event_occurs_tt }
+		}
+		hidden_effect = {
+			random_list = {
+				92 = {}
+				4 = { trigger_event_silently = umy_d.2 }
+				2 = { trigger_event_silently = umy_d.3 }
+				2 = {
+					modifier = {
+						factor = 0
+						NOT = { has_estate_privilege = estate_privilege:umy_ghuzat_restored }
+					}
+					trigger_event_silently = umy_d.4
+				}
+			}
+		}
+	}
+}
