@@ -48,6 +48,7 @@ umy_fas.1 = {
 	# Refuse: her place is with her husband.
 	option = {
 		name = umy_fas.1.b
+		umy_change_legitimacy = { value = 5 tt = p5 }
 		umy_change_resolve = { value = 5 tt = p5 }
 		umy_change_heat = { value = 5 tt = p5 }
 		var:umy_target = { add_opinion = { modifier = umy_opinion_daughter_kept target = ROOT } }
