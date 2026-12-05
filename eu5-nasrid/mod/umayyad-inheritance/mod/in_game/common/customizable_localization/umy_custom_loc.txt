@@ -1,0 +1,144 @@
+﻿# The Umayyad Inheritance: words for the panel (DESIGN-III §9). Called on the player's country:
+# [GetPlayer.Custom('umy_panel_body')] and the like.
+
+umy_panel_body = {
+	type = country
+	text = {
+		trigger = { has_variable = umy_concord }
+		localization_key = UMY_PANEL_ACT3
+	}
+	text = {
+		trigger = { has_variable = umy_stage var:umy_stage = 3 }
+		localization_key = UMY_PANEL_ACT2
+	}
+	text = {
+		localization_key = UMY_PANEL_ACT1
+		fallback = yes
+	}
+}
+
+umy_standing_word = {
+	type = country
+	text = {
+		trigger = { has_variable = umy_standing var:umy_standing >= 3 }
+		localization_key = UMY_STANDING_HOSTILE
+	}
+	text = {
+		trigger = { has_variable = umy_standing var:umy_standing = 2 }
+		localization_key = UMY_STANDING_COLD
+	}
+	text = {
+		trigger = { has_variable = umy_standing var:umy_standing = 1 }
+		localization_key = UMY_STANDING_WARY
+	}
+	text = {
+		localization_key = UMY_STANDING_KIN
+		fallback = yes
+	}
+}
+
+umy_war_word = {
+	type = country
+	text = {
+		trigger = { has_variable = umy_fas_war }
+		localization_key = UMY_WAR_THEIRS
+	}
+	text = {
+		localization_key = UMY_WAR_OURS
+		fallback = yes
+	}
+}
+
+# The watchers (D15): one word each for Cairo, Constantinople and Tūnis.
+umy_watch_cairo = {
+	type = country
+	text = {
+		trigger = { has_variable = umy_caliphal_style }
+		localization_key = UMY_WATCH_HOSTILE
+	}
+	text = {
+		trigger = { has_variable = umy_heat var:umy_heat >= 60 }
+		localization_key = UMY_WATCH_ALARMED
+	}
+	text = {
+		trigger = { has_variable = umy_heat var:umy_heat >= 30 }
+		localization_key = UMY_WATCH_WATCHING
+	}
+	text = {
+		localization_key = UMY_WATCH_FRIENDLY
+		fallback = yes
+	}
+}
+
+umy_watch_constantinople = {
+	type = country
+	text = {
+		trigger = {
+			has_variable = umy_target
+			country_exists = c:TUR
+			c:TUR = { is_at_war_with = ROOT }
+		}
+		localization_key = UMY_WATCH_HOSTILE
+	}
+	text = {
+		trigger = { has_variable = umy_f4_done }
+		localization_key = UMY_WATCH_ALARMED
+	}
+	text = {
+		trigger = { has_variable = umy_heat var:umy_heat >= 40 }
+		localization_key = UMY_WATCH_WATCHING
+	}
+	text = {
+		localization_key = UMY_WATCH_FRIENDLY
+		fallback = yes
+	}
+}
+
+umy_watch_tunis = {
+	type = country
+	text = {
+		trigger = { has_variable = umy_tunis_grudge }
+		localization_key = UMY_WATCH_HOSTILE
+	}
+	text = {
+		trigger = {
+			has_variable = umy_tunis_sided
+			NOT = { has_variable = umy_tunis_promised }
+		}
+		localization_key = UMY_WATCH_ALARMED
+	}
+	text = {
+		trigger = { has_variable = umy_tunis_promised }
+		localization_key = UMY_WATCH_FRIENDLY
+	}
+	text = {
+		localization_key = UMY_WATCH_WATCHING
+		fallback = yes
+	}
+}
+
+# The header's two numbers: the case and Fās's resolve before the union, Concord and our nobles'
+# grievance after it.
+umy_panel_left = {
+	type = country
+	text = {
+		trigger = { has_variable = umy_concord }
+		localization_key = UMY_LEFT_CONCORD
+	}
+	text = {
+		localization_key = UMY_LEFT_CASE
+		fallback = yes
+	}
+}
+
+umy_panel_right = {
+	type = country
+	text = {
+		trigger = { has_variable = umy_concord }
+		localization_key = UMY_RIGHT_GRIEVANCE
+	}
+	text = {
+		localization_key = UMY_RIGHT_RESOLVE
+		fallback = yes
+	}
+}

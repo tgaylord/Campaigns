@@ -1,0 +1,41 @@
+ # ---------------------------------------------------------------------------
+ # Phase iii, slice 10: the situation, the union's name, the panel (DESIGN-III §9)
+ # ---------------------------------------------------------------------------
+
+ umy_umayyad_inheritance: "The Umayyad Inheritance"
+ umy_umayyad_inheritance_info: "The house of Yūsuf I wears one crown and seeks another. From the map on the wall to one crown for the two shores, through the case, the sword and fifty years of union."
+ umy_umayyad_inheritance_desc: "Since 1447 a map of the old caliphate's borders has hung in the hall of the dīwān. The sultans of Fās and Tūnis are our cousins, and the blood of Yūsuf I runs in them as it runs in us. The Emperor means to make the case for one crown over the two shores of the Strait, and if the case fails, the sword may make it instead.\n\nThe union, if it comes, is only the half of it. Two courts, two nobilities, two benches of law and fifty years of patience stand between a crown on each shore and one crown for both."
+ umy_situation_by_decision_tt: "Can only be started by the $umy_take_down_the_map.title$ [decision|e]"
+ umy_outcome_one_crown: "One Crown"
+ umy_outcome_one_crown_desc: "$BULLET$The union moves to unify the crowns, and Morocco is annexed over the years that follow\n$BULLET$The Crown of the Two Shores grants a reform slot"
+ umy_outcome_two_shores: "Two Shores"
+ umy_outcome_two_shores_desc: "$BULLET$The union is made permanent, two crowns on one head\n$BULLET$The Pact of the Two Shores becomes available as a reform"
+ umy_outcome_map_back: "The Map Back on the Wall"
+ umy_outcome_map_back_desc: "$BULLET$The house that took down the map is gone"
+ umy_legend_schemer: "The house of Yūsuf I"
+
+ UMY_UNION_OF_THE_TWO_SHORES_NAME: "Union of the Two Shores"
+
+ UMY_PANEL_LEFT: "[GetPlayer.Custom('umy_panel_left')]"
+ UMY_PANEL_RIGHT: "[GetPlayer.Custom('umy_panel_right')]"
+ UMY_LEFT_CASE: "The case for one crown #Y [GetPlayer.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!"
+ UMY_LEFT_CONCORD: "Concord #Y [GetPlayer.MakeScope.GetVariable('umy_concord').GetValue|0]#!"
+ UMY_RIGHT_RESOLVE: "The resolve of Fās #Y [GetPlayer.MakeScope.GetVariable('umy_resolve').GetValue|0]#!"
+ UMY_RIGHT_GRIEVANCE: "Our umarāʾ's grievance #Y [GetPlayer.MakeScope.GetVariable('umy_noble_grievance').GetValue|0]#!"
+
+ UMY_PANEL_BODY: "[GetPlayer.Custom('umy_panel_body')]"
+ UMY_PANEL_ACT1: "#T The Case#!\nThe case for one crown stands at #Y [GetPlayer.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!, against the resolve of Fās at #Y [GetPlayer.MakeScope.GetVariable('umy_resolve').GetValue|0]#!, which rises every month we wait. The court's talk of it stands at #Y [GetPlayer.MakeScope.GetVariable('umy_heat').GetValue|0]#!.\n\nFās is #Y [GetPlayer.Custom('umy_standing_word')]#! toward us."
+ UMY_PANEL_ACT2: "#T The Sword#!\n[GetPlayer.Custom('umy_war_word')]\n\nThe case for one crown stands at #Y [GetPlayer.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!; the court's talk at #Y [GetPlayer.MakeScope.GetVariable('umy_heat').GetValue|0]#!."
+ UMY_PANEL_ACT3: "#T The Two Shores#!\nThe integration of the two shores is at stage #Y [GetPlayer.MakeScope.GetVariable('umy_a3_stage').GetValue|0]#! of seven. Concord stands at #Y [GetPlayer.MakeScope.GetVariable('umy_concord').GetValue|0]#!.\n\nThe Compact of the Maghrib grants the lords of Fās #Y [GetPlayer.MakeScope.GetVariable('umy_umara_rights').GetValue|0]#! of five rights; our own umarāʾ's grievance stands at #Y [GetPlayer.MakeScope.GetVariable('umy_noble_grievance').GetValue|0]#!. The court has wintered in Fās #Y [GetPlayer.MakeScope.GetVariable('umy_winters_fas').GetValue|0]#! times."
+ UMY_WAR_OURS: "Our war for the crown of Fās is under way. If the capital of Fās falls, the Union of the Two Shores can be the peace."
+ UMY_WAR_THEIRS: "Fās has crossed the Strait for Algeciras, Gibraltar, Tarifa and Ronda. If the Strait holds, the world will remember who struck first."
+ UMY_STANDING_KIN: "kin"
+ UMY_STANDING_WARY: "wary"
+ UMY_STANDING_COLD: "cold"
+ UMY_STANDING_HOSTILE: "hostile"
+
+ UMY_PANEL_WATCHERS: "#T Who Watches#!\nCairo is #Y [GetPlayer.Custom('umy_watch_cairo')]#!. Constantinople is #Y [GetPlayer.Custom('umy_watch_constantinople')]#!. Tūnis is #Y [GetPlayer.Custom('umy_watch_tunis')]#!."
+ UMY_WATCH_FRIENDLY: "friendly"
+ UMY_WATCH_WATCHING: "watching"
+ UMY_WATCH_ALARMED: "alarmed"
+ UMY_WATCH_HOSTILE: "hostile"

@@ -42,6 +42,21 @@ umy_begin_arc = {
 		limit = { $target$ = { exists = ruler } }
 		set_variable = { name = umy_last_sultan value = $target$.ruler }
 	}
+	umy_ensure_situation = yes
+}
+
+# The situation (DESIGN-III §9): points at the schemer and starts the panel if it isn't running.
+umy_ensure_situation = {
+	set_global_variable = { name = umy_schemer value = ROOT }
+	if = {
+		limit = {
+			situation:umy_umayyad_inheritance ?= {
+				situation_is_active = no
+				situation_has_ended = no
+			}
+		}
+		activate_situation = situation:umy_umayyad_inheritance
+	}
 }
 
 # Saves the arc's people as event scopes, for localization:

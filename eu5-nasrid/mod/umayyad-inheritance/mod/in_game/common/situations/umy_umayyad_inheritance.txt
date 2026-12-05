@@ -1,0 +1,90 @@
+﻿# The Umayyad Inheritance: the situation (DESIGN-III §9; DESIGN §15).
+# A frame over the mod, not its engine (D13): every track lives on the scheming country, and the
+# panel reads them from there. Started by Take Down the Map (umy_take_down_the_map), or by the
+# monthly pulse for a scheme begun before phase iii. global_var:umy_schemer points at the schemer.
+
+umy_umayyad_inheritance = {
+	monthly_spawn_chance = monthly_spawn_chance_unique
+
+	can_start = {
+		custom_tooltip = {
+			text = umy_situation_by_decision_tt
+			always = no
+		}
+	}
+
+	outcome = {
+		name = "umy_outcome_one_crown"
+		desc = "umy_outcome_one_crown_desc"
+		trigger = {
+			global_var:umy_schemer ?= { has_variable = umy_one_crown }
+		}
+	}
+	outcome = {
+		name = "umy_outcome_two_shores"
+		desc = "umy_outcome_two_shores_desc"
+		trigger = {
+			global_var:umy_schemer ?= { has_variable = umy_two_shores_pact }
+		}
+	}
+	outcome = {
+		name = "umy_outcome_map_back"
+		desc = "umy_outcome_map_back_desc"
+		trigger = {
+			# Only if the schemer itself is gone: a scheme set aside (stage 0) can be taken up again,
+			# and the panel stays to say so.
+			OR = {
+				NOT = { has_global_variable = umy_schemer }
+				NOT = { country_exists = global_var:umy_schemer }
+			}
+		}
+	}
+
+	visible = {
+		has_global_variable = umy_schemer
+		OR = {
+			this = global_var:umy_schemer
+			global_var:umy_schemer = {
+				OR = {
+					var:umy_target ?= { this = ROOT }
+					var:umy_union_target ?= { this = ROOT }
+				}
+			}
+			tag = TUN
+			tag = MAM
+			tag = TUR
+		}
+	}
+
+	map_color = {
+		if = {
+			limit = {
+				has_global_variable = umy_schemer
+				owner ?= { this = global_var:umy_schemer }
+			}
+			value = global_var:umy_schemer.country_color
+		}
+		else_if = {
+			limit = {
+				has_global_variable = umy_schemer
+				exists = owner
+				global_var:umy_schemer = {
+					OR = {
+						var:umy_target ?= { this = ROOT.owner }
+						var:umy_union_target ?= { this = ROOT.owner }
+					}
+				}
+			}
+			value = owner.country_color
+		}
+		else = {
+			value = define:NMapColors|DEFAULT_COLOR
+		}
+	}
+
+	legend_key = {
+		desc = "umy_legend_schemer"
+		color = global_var:umy_schemer.country_color
+		require_color_on_map = yes
+	}
+}

@@ -78,7 +78,8 @@ wargoals = defs.get('wargoals', set())
 treaties = defs.get('peace_treaties', set())
 # Phase iii: laws (and the policies inside them), reforms, privileges, offices, buildings, disasters.
 others = set()
-for kind in ('laws', 'government_reforms', 'estate_privileges', 'bureaucracies', 'building_types', 'disasters'):
+for kind in ('laws', 'government_reforms', 'estate_privileges', 'bureaucracies', 'building_types', 'disasters',
+             'situations', 'customizable_localization'):
     others |= defs.get(kind, set())
 for p, t in text.items():
     if p.parent.name == 'laws':

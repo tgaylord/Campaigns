@@ -31,6 +31,9 @@ umy.0 = {
 	}
 
 	immediate = {
+		# The situation (DESIGN-III §9), for schemes begun before phase iii.
+		umy_ensure_situation = yes
+
 		# Validity of the target (DESIGN.md §4). The arc pauses rather than breaks.
 		if = {
 			limit = { umy_target_valid = no }

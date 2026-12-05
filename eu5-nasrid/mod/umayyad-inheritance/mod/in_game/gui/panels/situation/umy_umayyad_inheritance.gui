@@ -1,0 +1,113 @@
+# The Umayyad Inheritance: the situation panel (DESIGN-III §9), modelled on rise_of_timur.gui.
+# Every number is read from the player's country, where the mod keeps its state (D13); the words
+# come from common/customizable_localization/umy_custom_loc.txt.
+situation_panel = {
+
+	##################################### TOP HEADER #####################################
+
+	blockoverride "situation_header_left" {
+		country_flag_small = {
+			datacontext = "[GetPlayer]"
+		}
+		vbox = {
+			layoutpolicy_horizontal = expanding
+			text_single = {
+				layoutpolicy_horizontal = expanding
+				fontsize = 13
+				text = "UMY_PANEL_LEFT"
+			}
+		}
+		expand = {}
+	}
+
+	blockoverride "situation_header_right" {
+		expand = {}
+		vbox = {
+			layoutpolicy_horizontal = expanding
+			text_single = {
+				layoutpolicy_horizontal = expanding
+				align = right|nobaseline
+				fontsize = 13
+				text = "UMY_PANEL_RIGHT"
+			}
+		}
+		country_flag_small = {
+			datacontext = "[GetPlayer.MakeScope.GetVariable('umy_target').GetCountry]"
+		}
+	}
+
+	##################################### MAIN IMAGE #####################################
+
+	blockoverride "situation_panel_image" {
+		using = one_country_header_template
+
+		blockoverride "one_country_header_background" {
+			background = {
+				texture = "gfx/interface/illustrations/situation/golden_century_granada.dds"
+				modify_texture = {
+					texture = "gfx/interface/component_masks/mask_fade_horizontal_middle.dds"
+					texture_density = 2
+					spriteType = stretched
+					spriteborder = { 250 250 }
+					blend_mode = alphamultiply
+					alpha = 0.4
+				}
+			}
+		}
+
+		blockoverride "CountryContext" {
+			datacontext = "[GetPlayer]"
+		}
+		blockoverride "character_portrait_anchor" {
+			parentanchor = bottom|left
+		}
+		blockoverride "character_religion_visibility" {
+			visible = no
+		}
+		blockoverride "character_name_maximumsize" {
+			maximumsize = { 270 -1 }
+		}
+		blockoverride "country_header_extra" {
+			hbox = {
+				layoutpolicy_horizontal = expanding
+				layoutpolicy_vertical = expanding
+				margin = { 10 10 }
+				spacing = 8
+				expand = {}
+			}
+		}
+	}
+
+	##################################### SUBHEADER #####################################
+
+	blockoverride "situation_subheader_content" {
+	}
+
+	##################################### MAIN CONTENT #####################################
+
+	blockoverride "situation_panel_main_content" {
+		vbox = {
+			layoutpolicy_horizontal = expanding
+			margin = { 16 12 }
+			spacing = 10
+
+			text_multi = {
+				layoutpolicy_horizontal = expanding
+				autoresize = yes
+				maximumsize = { 520 -1 }
+				minimumsize = { 420 -1 }
+				align = left|nobaseline
+				text = "UMY_PANEL_BODY"
+			}
+
+			text_multi = {
+				layoutpolicy_horizontal = expanding
+				autoresize = yes
+				maximumsize = { 520 -1 }
+				minimumsize = { 420 -1 }
+				align = left|nobaseline
+				text = "UMY_PANEL_WATCHERS"
+			}
+		}
+	}
+}
