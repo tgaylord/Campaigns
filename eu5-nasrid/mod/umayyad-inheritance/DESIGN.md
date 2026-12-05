@@ -432,3 +432,108 @@ The same check should run over every two-option event in slices 1–3.
 - *A Son of Two Houses* needs a real newborn of both houses; fired by console it shows "Character". Not a bug.
 - *The Sultan Asks for His Daughter* (b) "Her place is with her husband" now also gives the case +5 (a Marīnid bride kept at the Naṣrid court is part of the claim). The other Fās events (`umy_fas.2` to `.6`) trade gold against the tracks or against later costs and are left as built.
 - *At the Tomb of Mawlāy Idrīs* (c) "We need no one's blessing" did nothing; it now gives prestige and the court's talk −5 (the proud, quiet answer, against gold or a marriage for the case). *The Debts of the Marīnid Lords* trades as built.
+
+## 19. Phase iii: principles and a review of the design, in order (4 December 2026)
+
+### 19.1 The principles
+
+Agreed with Trent before phase iii. Two are his emphasis and carry the most weight.
+
+1. **The panel shows the scheme; it doesn't run it.** State stays on al-Andalus (D13), and the mod still works if the panel breaks.
+2. **Every choice is a trade, even doing nothing** (Trent). Waiting has consequences, as much as pushing ahead quickly. Morocco needn't be a full equal in the situation, but it is proactive: a close, familial ally turning into a domineering enemy. No option is simply worse than another.
+3. **One glance tells the story:** where our case stands, what Fās thinks, who watches from Cairo, Constantinople and Tūnis.
+4. **The union isn't the finish line, and not even the halfway point** (Trent). Integration is long, arduous and expensive, with setbacks, pitfalls and hard choices. If it's pulled off, the results are brilliant, comparable to beating back Castile, reforming al-Andalus and reaching the Golden Century, and uniquely flavoured: buildings, reforms, bureaucracies. Pull the game's levers.
+5. **Stay in the game's style:** vanilla situation patterns and art; nothing bolted on.
+6. **Stay true to the chronicle:** whatever the mod produces, the Register can tell.
+
+### 19.2 The game's levers (read from 1.4.9)
+
+What the payoff and the setbacks can be built from, all moddable:
+
+| Lever | What vanilla has | Use |
+|---|---|---|
+| **The union's laws** (`laws/40_personal_unions.txt`) | A 50-year ladder, each rung gated on the union's age: foundation (5 years), codified inheritance (10), economic (20), diplomatic (30), legislature (40), unification of the crowns (50), then the pace of unification and annexation. | The spine of integration. The game already makes it long; the mod gives each rung a story, a cost and a choice. |
+| **Unique government reforms** (`unlock_government_reform_effect`) | The Crown of al-Andalus: unique, unlocked by the Golden Century, scaling with European dominance, +1 reform slot at 100. | A reform of our own for the union, scaling with integration the same way. |
+| **Bureaucracies** (`bureaucracies/muslim.txt`) | Eight Islamic offices (bayt al-māl, ḥisba, maẓālim, dīwān al-inshāʾ, barīd, dīwān al-ḥajj, dīwān al-jund, shurṭa): an implementation price, a maintenance cost, estates that like and dislike them, and modifiers scaled by maintenance. | An office for governing the other shore: expensive to keep, strong when funded. "Costs you an arm and a leg", in the game's own words. |
+| **Unique buildings** (`building_types/unique_buildings.txt`, `event_only_buildings.txt`) | Event-only buildings gated on one location; the Qarawiyyīn and the Bū ʿInāniyya are already monuments in Fās, and the Alhambra and Ishbīliya's royal atarazanas are ours. | Buildings the mod places by event, as rewards. |
+| **Disasters** (`disasters/`) | *The War of the Aragonese Union*: noble rebels, legitimacy loss, estate penalties, monthly events, a clean end. | The model for the integration's worst setback. |
+| **Estates and privileges** | Morocco keeps its own estates while it is a country in the union, and Morocco's nobles and tribes have their own satisfaction and power. | The Moroccan nobility's court is **Morocco's own**; our privileges and theirs pull against each other (§19.5). |
+
+### 19.3 Pre-Union, against principle 2
+
+**Waiting is almost free.** After three years without a new source, the case loses 0.1 a month, and that's the only cost. Nothing in Fās moves on its own: every Fās event (F-1 to F-6, P-11) waits on resolve or heat, and those rise only from our own choices. A player who does nothing meets a Fās that does nothing.
+
+**Fās is reactive.** It answers, and never starts.
+
+Proposals:
+- **Fās hardens with time.** Resolve rises on its own each month (a slow base, faster while the court's talk is loud, slower while ties are warm: Tudert's letters answered kindly, gifts, the alliance kept). Waiting for 75 becomes a gamble against a resolve that keeps climbing. Forcing it at 50 costs +10 resolve as now. Neither is free.
+- **Fās has its own agenda**, a short list of moves it makes over time whatever we do, each one closing a door or opening a front:
+  - it marries its princes elsewhere (Tlemcen, Tūnis, the Ottomans);
+  - it fortifies the Strait (Sabta, Ṭanja);
+  - it takes in Naṣrid exiles, a pretender of our own house;
+  - it pays down its nobles' debts, so P-12's opening closes;
+  - it brings its tribes back to it;
+  - at last, it breaks the alliance.
+  The existing F-events become steps on this agenda, paced by time as well as by the tracks.
+- **The ally turns.** Morocco's standing toward us moves down a visible ladder: kin, wary, cold, hostile. Each step changes what's possible: an embassy, a marriage, the bayʿa's odds. At the bottom, Fās **strikes first in earnest**: a war for the Strait towns, or for our African lands, under its own casus belli.
+- **Windows that close.** Openings come and go: a regency in Fās, a revolt in the Atlas, a dead heir. Each lasts a set time, then shuts.
+
+### 19.4 The war, against principle 2
+
+**Losing costs only us.** *The Sword Sheathed* halves the case and sends the scheme back to Pre-Union. Fās wins nothing.
+
+Proposals:
+- **Fās wins something real:** a Strait town, reparations, or our heir's son as a hostage.
+- **The scheme goes cold for a generation:** the demand is locked until a new ruler sits on either throne.
+
+### 19.5 Post-Union, against principle 4
+
+**What's built is four events and a break-up check.** The Princes of Fās, The Second Capital, A Marīnid Pretender and The Ḥafṣids Watch, plus *The Two Shores Parted*. That's an aftermath, not an integration.
+
+Proposal: **integration as the second half of the situation**, built on vanilla's 50-year union ladder. Each rung of the ladder is a stage. A stage has:
+- a hard choice;
+- an expense;
+- a risk of a setback;
+- a reward that lasts.
+
+| Stage (union age) | The question | Setbacks that can strike | What it pays |
+|---|---|---|---|
+| **The Oath** (0–5) | Who governs Fās; what's done with the princes (built: U-2, U-3) | pretenders (built); the Marīnid heir in Algiers | the Marīnid vassal; the seventh son's loyalty |
+| **The Two Courts** (5–10, foundation) | The second capital; how much of the year the court spends across the Strait | Ishbīliya against Fās: our umarāʾ resent the winters away | a palace in Fās (a unique building) |
+| **The Umarāʾ of the Maghrib** (10–20, codified inheritance) | The Moroccan nobility (below) | their revolt, modelled on the Aragonese Union disaster | the Ghuzāt (below) |
+| **One Treasury** (20–30, economic) | Shared coin, tolls and the Strait's trade | Morocco's burghers and the tribes' tribute | a bureaucracy for the other shore; the Arsenal of the Strait (a unique building) |
+| **One Voice Abroad** (30–40, diplomatic) | Morocco's foreign policy folds into ours | the Ottomans; Tūnis (the sequel) | the union speaks as one in Cairo and Constantinople |
+| **One Law** (40–50, legislature) | The qāḍīs of Fās under the chief qāḍī of Ishbīliya; the sharīfs, the Qarawiyyīn | the Jazūlī lodges preach against the foreign crown | the reform's last step |
+| **One Crown or Two Shores** (50+) | Unify (annex Morocco) or keep a permanent, equal union | a minor's succession at the wrong moment | the full reform; the end of the situation |
+
+**The rewards**, each one pulling a game lever:
+- **A unique reform**, working name *The Crown of the Two Shores*. It is unlocked at the union's foundation and grows with integration, the way the Crown of al-Andalus grows with European dominance. At full integration it gives a reform slot.
+- **A bureaucracy**, working name *Dīwān al-ʿUdwatayn*, the Office of the Two Shores. Implementing it is expensive and maintaining it costs every month; the umarāʾ dislike it, and the crown and the burghers like it. Funded, it is strong: control and tax in Morocco, and less unrest across the Strait.
+- **Unique buildings**: a palace in Fās (the second capital), the Arsenal of the Strait at Sabta or Ṭanja (the Marīnid dār al-ṣināʿa revived), and a Naṣrid madrasa in Fās beside the Bū ʿInāniyya.
+- **The Ghuzāt** (the Moroccan nobility's answer). In the fourteenth century the Marīnid volunteers in Granada had their own commander, the Shaykh al-Ghuzāt, usually a Marīnid prince in exile, until Muḥammad V abolished the office. The Moroccan umarāʾ can't hold estate power in Ishbīliya, but they can come as **the Ghuzāt again**: a corps of Zanāta horse with its own shaykh, granted by privilege. That brings strong cavalry, at a cost to our crown power and with the old risk that the shaykh grows too strong. Their court is **Morocco's own estates**: the union grants them privileges there, and each grant is a trade between their loyalty and our control. An influx of nobles, customs and privileges, then, kept on the other shore except for the swords they send.
+
+**Setbacks**, so integration can fail or stall:
+- the pretenders (built), and the Marīnid heir's court-in-exile in Algiers;
+- **the Revolt of the Umarāʾ**, a disaster modelled on the Aragonese Union, if the nobility is pressed too hard;
+- the tribes rising when tribute is pressed;
+- Ottoman intervention;
+- a minor or a regency on the joint throne;
+- the Jazūlī lodges turning the faithful against a foreign crown.
+
+Each setback costs time on the ladder or a stage's reward. The union breaking (built) is the worst case.
+
+### 19.6 The panel follows the scheme
+
+With integration added, the situation runs **from Take Down the Map to One Crown**. The panel's main content changes by phase:
+- **Pre-Union:** the case, Fās's resolve, Morocco's standing, the five sources, the court's talk, and the three capitals watching;
+- **War:** the war's state;
+- **Post-Union:** the integration stage, its progress, the open setbacks, and the rewards won so far.
+
+### 19.7 Questions for Trent (round 4)
+
+| # | Question | Options | Claude's lean |
+|---|---|---|---|
+| **D17** | Fās's agenda | (a) time-driven drift and agenda steps, through our events, as above; (b) also a real Fās war against us at the bottom of the ladder | **(b)**: "domineering enemy" means it can come for us. |
+| **D18** | The end of integration | (a) unification only (annex Morocco); (b) a choice between unification and a permanent union of two crowns, each with its own reward | **(b)**: two brilliant endings with different flavours, and a last hard choice. |
+| **D19** | Pacing | (a) tied to vanilla's union ladder (50+ years); (b) our own stages, faster | **(a)**: the game already makes it long; we add the story. |
+| **D20** | The Ghuzāt | (a) as above; (b) another route for the Moroccan nobility | **(a)**, if the privilege can carry a levy; to verify. |
