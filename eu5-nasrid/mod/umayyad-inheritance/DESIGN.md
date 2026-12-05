@@ -391,10 +391,10 @@ D10 put Tūnis after Morocco. What the sequel needs from the code now:
 
 | # | Question | Options | Claude's recommendation |
 |---|---|---|---|
-| **D13** | Where the state lives in (iii) | (a) on al-Andalus, mirrored into the situation for display; (b) moved into the situation | **(a).** Nothing built has to change, and the mod still works if the panel breaks. |
-| **D14** | Tūnis during the Morocco arc | (a) an event where Tūnis takes sides; (b) nothing until the sequel | **(a)**, cheap and it uses the craven sultan. |
-| **D15** | What the panel shows | (a) the tracks and the five sources; (b) also Cairo, Constantinople and Tūnis | **(b)**, it's where the story's pressure comes from. |
-| **D16** | The vassal realm's subject type | (a) `vassal` of Morocco (built); (b) a ṭāʾifa of al-Andalus, as in Iberia | **(a)** for now: a ṭāʾifa needs the land moved to al-Andalus first. |
+| **D13** ✓ (a), Trent 4 Dec: revisit only if it gets in the way | Where the state lives in (iii) | (a) on al-Andalus, mirrored into the situation for display; (b) moved into the situation | **(a).** Nothing built has to change, and the mod still works if the panel breaks. |
+| **D14** ✓ (a), built 4 Dec | Tūnis during the Morocco arc | (a) an event where Tūnis takes sides; (b) nothing until the sequel | **(a)**, cheap and it uses the craven sultan. |
+| **D15** ✓ (b), Trent 4 Dec: needs a clean way to show it | What the panel shows | (a) the tracks and the five sources; (b) also Cairo, Constantinople and Tūnis | **(b)**, it's where the story's pressure comes from. |
+| **D16** ✓ (a), Trent 4 Dec | The vassal realm's subject type | (a) `vassal` of Morocco (built); (b) a ṭāʾifa of al-Andalus, as in Iberia | **(a)** for now: a ṭāʾifa needs the land moved to al-Andalus first. |
 
 ## 18. From the in-game test (4 December 2026)
 
@@ -421,3 +421,7 @@ The same check should run over every two-option event in slices 1–3.
 - **The Moroccan nobility.** al-Andalus has spent over a century cutting down its umarāʾ and its tribes; Morocco has not. The union should bring an influx of new nobles, new customs and new privileges: estate privileges, modifiers, events. The Moroccan nobles cannot hold estate power in the Andalusī court, so this needs another route (to design).
 
 **Seen in the test, the death tests (slice 3 complete):** killing Yūsuf fired *The Map Passes* for Ismāʿīl IV within the month, with all three options; killing Abū Ḥammū fired *A New Sultan in Fās* for Muḥemmed II. Option a of *The Map Passes* showed "None"; it now says the scheme goes on as it stands. Slices 1–3 are tested end to end.
+
+**Built after the test (4 December, evening):**
+- **The union's partner is kept apart from the scheme's target** (§16, item 1). `umy_form_union_with` sets `umy_union_target`; the Post-Union pulse and events (`umy_post.2` to `.9`) read it through `umy_in_union_phase`, `umy_union_valid` and `umy_save_union_scopes` (which saves the partner as `scope:umy_target`, so the text is unchanged). The appanage and the carve read it too. A save made before this sets it on the next pulse. If the union is lost while another arc is running, the scheme stays on that arc and only the union is forgotten.
+- **Tūnis Takes Sides** (D14): at the court's talk ≥ 40, once, if Tūnis exists, is not the target and is not in our union. 50/50, +30 toward *Tūnis Courts Us* (`umy_pre.21`) if its sultan is craven, +40 toward *Tūnis Backs Fās* (`umy_pre.20`) if Tūnis is allied to the target. Backs Fās: gifts (gold, resolve +5, Tūnis's opinion +15) or a grudge (resolve +10, talk +5, opinion −15, `umy_tunis_grudge` for the sequel). Courts us: take his word (talk −5, opinion +15) or ask the Zaytūna to witness it (case +5, talk +5, opinion +5); either sets `umy_tunis_promised` for the sequel.

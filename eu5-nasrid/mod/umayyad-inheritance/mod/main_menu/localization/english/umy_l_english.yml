@@ -323,6 +323,20 @@
  umy_opinion_daughter_sent: "Sent Our Daughter Home"
  umy_opinion_daughter_kept: "Kept Our Daughter"
  umy_opinion_ports_closed: "Closed Their Ports to Us"
+ umy_pre.20.title: "Tūnis Backs Fās"
+ umy_pre.20.desc: "The talk of one crown has crossed the sea to the east. [SCOPE.sCharacter('umy_hafsid_sultan').GetName] has sent his condolences to the sultan of [SCOPE.sCountry('umy_target').GetName] on a threat that has not yet come, and his ships now call at Fās's ports with letters nobody shows us. In Tūnis they say that a Naṣrid who wants two crowns will want three."
+ umy_pre.20.a: "Gifts for Tūnis, and a reminder of Umm al-Fatḥ."
+ umy_pre.20.b: "Tūnis will remember this."
+ umy_pre.21.title: "Tūnis Courts Us"
+ umy_pre.21.desc: "An envoy has come from [SCOPE.sCountry('umy_tunis').GetName], very warm and in no hurry to say anything. [SCOPE.sCharacter('umy_hafsid_sultan').GetName] wishes the Emperor joy of his family's quarrels in the west, reminds him that a daughter of Yūsuf I was grandmother to the Ḥafṣid house, and promises that Tūnis will take no part in whatever passes between Ishbīliya and Fās."
+ umy_pre.21.a: "We accept the sultan's word."
+ umy_pre.21.b: "Let the jurists of the Zaytūna witness it."
+ umy_tunis_grudge_tt: "Tūnis sided with Fās; if the court ever turns to Tūnis, the grievance will be remembered."
+ umy_tunis_promised_tt: "[SCOPE.sCharacter('umy_hafsid_sultan').GetName] has promised that Tūnis will stay out of the quarrel with Fās."
+ umy_opinion_tunis_courted: "Courted with Gifts"
+ umy_opinion_tunis_warned: "Warned Over Fās"
+ umy_opinion_tunis_promise: "Took Our Word"
+ umy_opinion_tunis_pressed: "Pressed for Witnesses"
 
  # ---------------------------------------------------------------------------
  # Slice 3: the war's flavour and Post-Union
@@ -333,6 +347,7 @@
  umy_post_4_c_tt: "The tribes will deal with him in their own time; until they do, [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] keeps #Y A Marīnid Pretender#!"
  umy_tunis_next_tt: "Tūnis is next."
  umy_union_lost_tt: "The scheme begins again; the bayʿa was sworn once, and the case for one crown stands at #Y 50#!."
+ umy_union_lost_later_tt: "The court's eyes are on another crown now; the loss of this one will be remembered, but the scheme goes on where it is."
  umy_bride_stays_tt: "Fās hears that its daughter chose her husband's house."
  umy_offer_the_treaty_tt: "The #Y Union of the Two Shores#! can now be demanded in the peace."
 

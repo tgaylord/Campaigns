@@ -79,3 +79,7 @@ The `effect` command runs script in the player's country. If the console rejects
 | `effect set_variable = { name = umy_legitimacy value = 75 }` | Set a track (`umy_legitimacy`, `umy_resolve`, `umy_heat`). |
 | `effect set_variable = { name = umy_stage value = 1 }` | Force a stage (1 Pre-Union, 2 question put, 3 War, 4 Union). |
 | `effect remove_variable = umy_cd_demand` | Clear a cooldown (`umy_cd_confederations`, `umy_cd_embassy`, `umy_cd_demand`, `umy_map_cooldown`). |
+
+## Tūnis Takes Sides (added 4 December)
+
+From a pre-union save: `event umy_pre.20` (Tūnis Backs Fās) and `event umy_pre.21` (Tūnis Courts Us). In play they come from the picker once the court's talk reaches 40.

@@ -7,6 +7,7 @@
  umy_post_4_c_tt: "The tribes will deal with him in their own time; until they do, [GetPlayer.MakeScope.GetVariable('umy_target').GetCountry.GetName] keeps #Y A Marīnid Pretender#!"
  umy_tunis_next_tt: "Tūnis is next."
  umy_union_lost_tt: "The scheme begins again; the bayʿa was sworn once, and the case for one crown stands at #Y 50#!."
+ umy_union_lost_later_tt: "The court's eyes are on another crown now; the loss of this one will be remembered, but the scheme goes on where it is."
  umy_bride_stays_tt: "Fās hears that its daughter chose her husband's house."
  umy_offer_the_treaty_tt: "The #Y Union of the Two Shores#! can now be demanded in the peace."
 

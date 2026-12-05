@@ -31,8 +31,8 @@ umy_post.2 = {
 	outcome = neutral
 
 	trigger = {
-		var:umy_stage = 4
-		umy_target_valid = yes
+		umy_in_union_phase = yes
+		umy_union_valid = yes
 		NOT = { has_variable = umy_princes_settled }
 	}
 
@@ -42,7 +42,7 @@ umy_post.2 = {
 	}
 
 	immediate = {
-		umy_save_scopes = yes
+		umy_save_union_scopes = yes
 		set_variable = umy_princes_settled
 		if = {
 			limit = {
@@ -113,8 +113,8 @@ umy_post.3 = {
 	outcome = neutral
 
 	trigger = {
-		var:umy_stage = 4
-		umy_target_valid = yes
+		umy_in_union_phase = yes
+		umy_union_valid = yes
 		NOT = { has_variable = umy_second_capital_settled }
 	}
 
@@ -124,14 +124,14 @@ umy_post.3 = {
 	}
 
 	immediate = {
-		umy_save_scopes = yes
+		umy_save_union_scopes = yes
 		set_variable = umy_second_capital_settled
 	}
 
 	# The court will winter in Fās.
 	option = {
 		name = umy_post.3.a
-		var:umy_target = {
+		var:umy_union_target = {
 			add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_mild_bonus }
 		}
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_mild_penalty }
@@ -141,7 +141,7 @@ umy_post.3 = {
 	# Ishbīliya is the only seat of the crown.
 	option = {
 		name = umy_post.3.b
-		var:umy_target = {
+		var:umy_union_target = {
 			add_estate_satisfaction = { type = estate_type:nobles_estate value = estate_satisfaction_mild_penalty }
 		}
 		umy_change_pretender_risk = { value = 5 tt = p5 }
@@ -158,8 +158,8 @@ umy_post.4 = {
 	outcome = negative
 
 	trigger = {
-		var:umy_stage = 4
-		umy_target_valid = yes
+		umy_in_union_phase = yes
+		umy_union_valid = yes
 	}
 
 	illustration_tags = {
@@ -168,9 +168,9 @@ umy_post.4 = {
 	}
 
 	immediate = {
-		umy_save_scopes = yes
+		umy_save_union_scopes = yes
 		set_variable = { name = umy_pretender_cd value = yes days = 1825 }
-		var:umy_target = {
+		var:umy_union_target = {
 			add_country_modifier = { modifier = umy_marinid_pretender years = 5 mode = add_and_extend }
 		}
 	}
@@ -180,7 +180,7 @@ umy_post.4 = {
 		name = umy_post.4.a
 		change_gold_effect = { scale = -2 }
 		umy_change_pretender_risk = { value = -10 tt = m10 }
-		var:umy_target = { remove_country_modifier = umy_marinid_pretender }
+		var:umy_union_target = { remove_country_modifier = umy_marinid_pretender }
 	}
 
 	# Hunt him down.
@@ -207,7 +207,7 @@ umy_post.5 = {
 	outcome = neutral
 
 	trigger = {
-		var:umy_stage = 4
+		umy_in_union_phase = yes
 		country_exists = c:TUN
 		NOT = { has_variable = umy_hafsids_watched }
 	}
@@ -218,7 +218,7 @@ umy_post.5 = {
 	}
 
 	immediate = {
-		umy_save_scopes = yes
+		umy_save_union_scopes = yes
 		set_variable = umy_hafsids_watched
 		c:TUN = {
 			save_scope_as = umy_tunis
@@ -253,7 +253,7 @@ umy_post.9 = {
 	outcome = negative
 
 	trigger = {
-		var:umy_stage = 4
+		umy_in_union_phase = yes
 	}
 
 	illustration_tags = {
@@ -262,15 +262,23 @@ umy_post.9 = {
 	}
 
 	immediate = {
-		umy_save_scopes = yes
+		umy_save_union_scopes = yes
 	}
 
 	option = {
 		name = umy_post.9.a
-		set_variable = { name = umy_stage value = 1 }
-		set_variable = { name = umy_legitimacy value = 50 }
-		set_variable = { name = umy_resolve value = 50 }
-		custom_tooltip = umy_union_lost_tt
+		if = {
+			limit = { var:umy_stage = 4 }
+			set_variable = { name = umy_target value = var:umy_union_target }
+			set_variable = { name = umy_stage value = 1 }
+			set_variable = { name = umy_legitimacy value = 50 }
+			set_variable = { name = umy_resolve value = 50 }
+			custom_tooltip = umy_union_lost_tt
+		}
+		else = {
+			custom_tooltip = umy_union_lost_later_tt
+		}
+		remove_variable = umy_union_target
 	}
 }
 

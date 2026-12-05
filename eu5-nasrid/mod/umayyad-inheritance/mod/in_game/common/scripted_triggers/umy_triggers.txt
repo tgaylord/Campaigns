@@ -112,3 +112,13 @@ umy_target_tribes_below = {
 		estate_satisfaction = { estate_type = estate_type:tribes_estate value < $value$ }
 	}
 }
+
+# Post-Union: a union formed by the scheme, with its partner kept in umy_union_target.
+umy_in_union_phase = {
+	has_variable = umy_union_target
+}
+umy_union_valid = {
+	has_variable = umy_union_target
+	country_exists = var:umy_union_target
+	var:umy_union_target = { in_union_with = ROOT }
+}

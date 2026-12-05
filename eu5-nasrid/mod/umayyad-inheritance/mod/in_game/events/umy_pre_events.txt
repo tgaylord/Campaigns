@@ -19,6 +19,8 @@
 #   umy_pre.17   P-17  The Disciples of al-Jazūlī
 #   umy_pre.18   P-18  The Seventh Son
 #   umy_pre.19   P-19  The Atlas Rises
+#   umy_pre.20        Tūnis Backs Fās (D14)
+#   umy_pre.21        Tūnis Courts Us (D14)
 
 ##############################################################################
 # umy_pre.4: P-4 At the Tomb of Mawlāy Idrīs (the sharīfs)
@@ -688,5 +690,93 @@ umy_pre.19 = {
 		set_variable = { name = umy_stage value = 2 }
 		custom_tooltip = umy_question_put_tt
 		hidden_effect = { trigger_event_non_silently = umy.23 }
+	}
+}
+
+##############################################################################
+# umy_pre.20 / umy_pre.21: Tūnis Takes Sides (D14)
+# The heat of the scheme reaches Tūnis. The picker decides which way Abū Yaḥyā leans: a craven
+# sultan leans toward us, an ally of Fās toward Fās.
+##############################################################################
+umy_pre.20 = {
+	type = country_event
+	title = umy_pre.20.title
+	desc = umy_pre.20.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		country_exists = c:TUN
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		umy_save_tunis_scopes = yes
+		set_variable = umy_tunis_sided
+	}
+
+	# Gifts, and a reminder of Umm al-Fatḥ.
+	option = {
+		name = umy_pre.20.a
+		change_gold_effect = { scale = -1 }
+		umy_change_resolve = { value = 5 tt = p5 }
+		c:TUN = { add_opinion = { modifier = umy_opinion_tunis_courted target = ROOT } }
+	}
+
+	# Let Tūnis remember it.
+	option = {
+		name = umy_pre.20.b
+		umy_change_resolve = { value = 10 tt = p10 }
+		umy_change_heat = { value = 5 tt = p5 }
+		c:TUN = { add_opinion = { modifier = umy_opinion_tunis_warned target = ROOT } }
+		set_variable = umy_tunis_grudge
+		custom_tooltip = umy_tunis_grudge_tt
+	}
+}
+
+umy_pre.21 = {
+	type = country_event
+	title = umy_pre.21.title
+	desc = umy_pre.21.desc
+	outcome = positive
+
+	trigger = {
+		umy_in_pre_union = yes
+		country_exists = c:TUN
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		umy_save_tunis_scopes = yes
+		set_variable = umy_tunis_sided
+	}
+
+	# Take his word.
+	option = {
+		name = umy_pre.21.a
+		umy_change_heat = { value = -5 tt = m5 }
+		c:TUN = { add_opinion = { modifier = umy_opinion_tunis_promise target = ROOT } }
+		set_variable = umy_tunis_promised
+		custom_tooltip = umy_tunis_promised_tt
+	}
+
+	# Ask for the Zaytūna's word too.
+	option = {
+		name = umy_pre.21.b
+		umy_change_legitimacy = { value = 5 tt = p5 }
+		umy_change_heat = { value = 5 tt = p5 }
+		c:TUN = { add_opinion = { modifier = umy_opinion_tunis_pressed target = ROOT } }
+		set_variable = umy_tunis_promised
+		custom_tooltip = umy_tunis_promised_tt
 	}
 }

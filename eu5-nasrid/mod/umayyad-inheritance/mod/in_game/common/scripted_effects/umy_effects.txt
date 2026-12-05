@@ -83,6 +83,33 @@ umy_find_envoy = {
 }
 
 # The tested union effect (console spike of 4 December 2026), with ROOT as senior partner.
+# Post-Union scopes: the union's partner (saved as umy_target, so the events' text reads the same as before),
+# its ruler (umy_sultan) and our ruler (umy_emperor).
+umy_save_union_scopes = {
+	if = {
+		limit = { has_variable = umy_union_target }
+		var:umy_union_target = {
+			save_scope_as = umy_target
+			if = {
+				limit = { exists = ruler }
+				ruler = { save_scope_as = umy_sultan }
+			}
+		}
+	}
+	if = {
+		limit = { exists = ruler }
+		ruler = { save_scope_as = umy_emperor }
+	}
+}
+
+# Tūnis and its sultan, for the events that speak of them.
+umy_save_tunis_scopes = {
+	c:TUN ?= {
+		save_scope_as = umy_tunis
+		ruler ?= { save_scope_as = umy_hafsid_sultan }
+	}
+}
+
 umy_form_union_with = {
 	save_scope_as = umy_senior
 	create_union = $target$
@@ -95,6 +122,9 @@ umy_form_union_with = {
 		}
 	}
 	set_variable = { name = umy_stage value = 4 }
+	# The union's partner is kept apart from the scheme's target, so a later arc (Tūnis) can move on
+	# while Post-Union keeps watching this one.
+	set_variable = { name = umy_union_target value = $target$ }
 }
 
 # Ends the alliance with $target$ in both directions, if there is one.
@@ -236,6 +266,32 @@ umy_pre_pick_event = {
 			country_exists = c:MAM
 		}
 		trigger_event_non_silently = umy_pre.8
+		set_variable = { name = umy_event_cd value = yes days = 180 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_tunis_sided }
+			var:umy_heat >= 40
+			country_exists = c:TUN
+			NOT = { var:umy_target = { this = c:TUN } }
+			c:TUN = { NOT = { in_union_with = ROOT } }
+		}
+		random_list = {
+			50 = {
+				modifier = {
+					add = 30
+					c:TUN = { ruler ?= { has_trait = craven } }
+				}
+				trigger_event_non_silently = umy_pre.21
+			}
+			50 = {
+				modifier = {
+					add = 40
+					c:TUN = { is_allied_with = { target = ROOT.var:umy_target } }
+				}
+				trigger_event_non_silently = umy_pre.20
+			}
+		}
 		set_variable = { name = umy_event_cd value = yes days = 180 }
 	}
 	else_if = {
@@ -411,7 +467,7 @@ umy_change_pretender_risk = {
 	custom_tooltip = umy_tt_pretender_$tt$
 }
 
-# Finds a province of the target, away from its capital, for a Marīnid vassal realm:
+# Finds a province of the union's partner, away from its capital, for a Marīnid vassal realm:
 # Marrakesh if the target holds it and it is not the capital; otherwise the target's most populous province
 # with neither the capital nor Fās (the Marīnids' own city stays with the crown). Morocco's capital is Marrakesh
 # in the 1473 save, so the second branch is the one that runs.
@@ -420,7 +476,7 @@ umy_find_appanage_province = {
 	if = {
 		limit = {
 			location:marrakesh ?= {
-				owner = ROOT.var:umy_target
+				owner = ROOT.var:umy_union_target
 				province = {
 					NOT = { any_location_in_province = { is_capital = yes } }
 				}
@@ -429,7 +485,7 @@ umy_find_appanage_province = {
 		location:marrakesh = { province = { save_scope_as = umy_appanage_province } }
 	}
 	else = {
-		var:umy_target = {
+		var:umy_union_target = {
 			ordered_owned_location = {
 				limit = {
 					is_capital = no
@@ -445,7 +501,7 @@ umy_find_appanage_province = {
 	}
 }
 
-# Carves scope:umy_appanage_province into a vassal of the target, ruled by $ruler$.
+# Carves scope:umy_appanage_province into a vassal of the union's partner, ruled by $ruler$.
 umy_carve_marinid_realm = {
 	scope:umy_appanage_province = {
 		create_location_country_from_province = {

@@ -109,14 +109,25 @@ umy.0 = {
 			}
 		}
 
+		# Saves from before 5 December 2026 kept the union's partner only as the target.
+		if = {
+			limit = {
+				has_variable = umy_stage
+				var:umy_stage = 4
+				has_variable = umy_target
+				NOT = { has_variable = umy_union_target }
+			}
+			set_variable = { name = umy_union_target value = var:umy_target }
+		}
+
 		# Post-Union: the union holds, the princes stir, Tunis watches.
 		if = {
-			limit = { var:umy_stage = 4 }
+			limit = { umy_in_union_phase = yes }
 			if = {
 				limit = {
 					OR = {
-						NOT = { country_exists = var:umy_target }
-						NOT = { in_union_with = var:umy_target }
+						NOT = { country_exists = var:umy_union_target }
+						NOT = { in_union_with = var:umy_union_target }
 					}
 					NOT = { has_variable = umy_pending }
 				}
