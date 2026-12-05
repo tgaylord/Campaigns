@@ -99,3 +99,9 @@ umy_opinion_tunis_pressed = {
 	value = 5
 	yearly_decay = 1
 }
+
+# The target, when it breaks with us (A-10).
+umy_opinion_hostile = {
+	value = -50
+	yearly_decay = 1
+}

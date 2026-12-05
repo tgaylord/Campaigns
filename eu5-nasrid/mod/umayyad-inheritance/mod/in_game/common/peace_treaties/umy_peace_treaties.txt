@@ -17,7 +17,11 @@ umy_union_of_the_two_shores = {
 		scope:war = {
 			is_no_cb_war = no
 			casus_belli ?= {
-				this = casus_belli:cb_umy_two_shores
+				OR = {
+					this = casus_belli:cb_umy_two_shores
+					# Fās attacked first and lost (DESIGN-III §3.2).
+					this = casus_belli:cb_umy_marinid_answer
+				}
 			}
 		}
 		scope:winner ?= {

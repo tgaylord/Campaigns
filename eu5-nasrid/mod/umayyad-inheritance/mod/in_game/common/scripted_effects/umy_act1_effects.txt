@@ -1,0 +1,211 @@
+﻿# The Umayyad Inheritance: Act I reworked (DESIGN-III §2). Scope: the scheming country.
+#
+#   umy_standing        0 kin · 1 wary · 2 cold · 3 hostile (moves down by itself, up only by event)
+#   umy_agenda_steps    how many steps of Fās's agenda have been taken
+#   umy_agenda_cd       days until Fās's next step (2-4 years)
+#   umy_standing_hold   set when standing is bought back: no slide for 5 years
+
+# Called from umy.0 every month while the arc is in Pre-Union and the target is valid.
+umy_act1_pulse = {
+	if = {
+		limit = { NOT = { has_variable = umy_standing } }
+		set_variable = { name = umy_standing value = 0 }
+		if = {
+			limit = { has_variable = umy_fas_noticed }
+			set_variable = { name = umy_standing value = 1 }
+		}
+	}
+
+	# §2.1 Fās hardens with time.
+	set_variable = { name = umy_resolve_drift value = 0.15 }
+	if = {
+		limit = { var:umy_heat >= 40 }
+		change_variable = { name = umy_resolve_drift add = 0.10 }
+	}
+	if = {
+		limit = { has_variable = umy_fas_noticed }
+		change_variable = { name = umy_resolve_drift add = 0.05 }
+	}
+	if = {
+		limit = { var:umy_standing >= 2 }
+		change_variable = { name = umy_resolve_drift add = 0.05 }
+	}
+	# Ties kept warm slow the clock.
+	if = {
+		limit = { has_variable = umy_ties_letters umy_has_marinid_bride = yes }
+		change_variable = { name = umy_resolve_drift subtract = 0.05 }
+	}
+	if = {
+		limit = { has_variable = umy_ties_gifts }
+		change_variable = { name = umy_resolve_drift subtract = 0.05 }
+	}
+	if = {
+		limit = { has_variable = umy_ties_shrine }
+		change_variable = { name = umy_resolve_drift subtract = 0.05 }
+	}
+	if = {
+		limit = { has_country_modifier = umy_silver_tongued_embassy }
+		change_variable = { name = umy_resolve_drift subtract = 0.05 }
+	}
+	if = {
+		limit = { var:umy_resolve_drift < 0 }
+		set_variable = { name = umy_resolve_drift value = 0 }
+	}
+	change_variable = { name = umy_resolve add = var:umy_resolve_drift }
+	clamp_variable = { name = umy_resolve min = 0 max = 100 }
+
+	# §2.2 The ally turns: cold.
+	if = {
+		limit = {
+			var:umy_standing = 1
+			NOT = { has_variable = umy_standing_hold }
+			NOT = { has_variable = umy_pending_standing }
+			OR = {
+				var:umy_resolve >= 60
+				AND = {
+					has_variable = umy_agenda_steps
+					var:umy_agenda_steps >= 2
+				}
+			}
+		}
+		set_variable = { name = umy_pending_standing value = yes days = 60 }
+		trigger_event_non_silently = umy_a1.2
+	}
+
+	# §2.2 The ally turns: hostile, if resolve reaches 80 before the agenda gets there.
+	if = {
+		limit = {
+			var:umy_standing = 2
+			var:umy_resolve >= 80
+			NOT = { has_variable = umy_standing_hold }
+			NOT = { has_variable = umy_a10_done }
+			NOT = { has_variable = umy_pending_standing }
+		}
+		set_variable = { name = umy_pending_standing value = yes days = 60 }
+		trigger_event_non_silently = umy_a1.19
+	}
+
+	# §2.3 Fās's agenda: a step every 2-4 years once it is wary.
+	if = {
+		limit = {
+			var:umy_standing >= 1
+			NOT = { has_variable = umy_agenda_cd }
+			NOT = { has_variable = umy_event_cd }
+		}
+		umy_agenda_pick = yes
+		random_list = {
+			1 = { set_variable = { name = umy_agenda_cd value = yes days = 730 } }
+			1 = { set_variable = { name = umy_agenda_cd value = yes days = 1095 } }
+			1 = { set_variable = { name = umy_agenda_cd value = yes days = 1460 } }
+		}
+	}
+
+	# §2.4 A window: the Marīnid heir is dead.
+	if = {
+		limit = {
+			has_variable = umy_last_marinid_heir
+			var:umy_last_marinid_heir = { is_alive = no }
+			NOT = { has_variable = umy_heir_dead_done }
+		}
+		set_variable = umy_heir_dead_done
+		trigger_event_non_silently = umy_a1.21
+	}
+	if = {
+		limit = { var:umy_target = { exists = heir } }
+		set_variable = { name = umy_last_marinid_heir value = var:umy_target.heir }
+	}
+}
+
+# The next step of Fās's agenda, in order of what its conditions allow (DESIGN-III §2.3).
+# Each step is one of our events; each sets its own *_done flag (or cooldown) and counts itself.
+umy_agenda_pick = {
+	if = {
+		limit = { NOT = { has_variable = umy_a2_done } }
+		trigger_event_non_silently = umy_a1.12
+	}
+	else_if = {
+		limit = { NOT = { has_variable = umy_a1_done } }
+		trigger_event_non_silently = umy_a1.11
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_a3_done }
+			var:umy_target = { country_has_estate = estate_type:tribes_estate }
+		}
+		trigger_event_non_silently = umy_a1.13
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = umy_f4_done }
+			country_exists = c:TUR
+		}
+		trigger_event_non_silently = umy_fas.4
+	}
+	else_if = {
+		limit = { NOT = { has_variable = umy_a5_done } }
+		trigger_event_non_silently = umy_a1.15
+	}
+	else_if = {
+		limit = { NOT = { has_variable = umy_f2_cd } }
+		trigger_event_non_silently = umy_fas.2
+	}
+	else_if = {
+		limit = { NOT = { has_variable = umy_a4_done } }
+		trigger_event_non_silently = umy_a1.14
+	}
+	else_if = {
+		limit = { NOT = { has_variable = umy_f5_done } }
+		trigger_event_non_silently = umy_fas.5
+	}
+	else_if = {
+		limit = { NOT = { has_variable = umy_f3_cd } }
+		trigger_event_non_silently = umy_fas.3
+	}
+	else_if = {
+		limit = {
+			var:umy_standing = 2
+			NOT = { has_variable = umy_standing_hold }
+			NOT = { has_variable = umy_a10_done }
+		}
+		trigger_event_non_silently = umy_a1.19
+	}
+	set_variable = { name = umy_event_cd value = yes days = 180 }
+}
+
+# Counts one agenda step.
+umy_agenda_step = {
+	if = {
+		limit = { NOT = { has_variable = umy_agenda_steps } }
+		set_variable = { name = umy_agenda_steps value = 0 }
+	}
+	change_variable = { name = umy_agenda_steps add = 1 }
+}
+
+# Sets standing to $value$ (0-3).
+umy_set_standing = {
+	set_variable = { name = umy_standing value = $value$ }
+}
+
+# The embassy's gamble (DESIGN-III §2.5): var:umy_speech_chance, 5-75.
+umy_compute_speech_chance = {
+	set_variable = { name = umy_speech_chance value = 20 }
+	if = {
+		limit = { ruler ?= { dip >= 40 } }
+		change_variable = { name = umy_speech_chance add = 10 }
+	}
+	if = {
+		limit = { ruler ?= { dip >= 60 } }
+		change_variable = { name = umy_speech_chance add = 10 }
+	}
+	if = {
+		limit = { ruler ?= { dip >= 80 } }
+		change_variable = { name = umy_speech_chance add = 10 }
+	}
+	if = {
+		limit = { umy_ruler_babbles = yes }
+		change_variable = { name = umy_speech_chance subtract = 25 }
+	}
+	clamp_variable = { name = umy_speech_chance min = 5 max = 75 }
+	set_variable = { name = umy_speech_failure value = 100 }
+	change_variable = { name = umy_speech_failure subtract = var:umy_speech_chance }
+}

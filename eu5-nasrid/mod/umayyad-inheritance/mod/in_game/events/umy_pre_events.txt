@@ -53,6 +53,8 @@ umy_pre.4 = {
 		umy_change_legitimacy = { value = 10 tt = p10 }
 		umy_change_resolve = { value = -5 tt = m5 }
 		set_variable = umy_sharifs_won
+		set_variable = umy_ties_shrine
+		custom_tooltip = umy_ties_warm_tt
 		custom_tooltip = umy_sharifs_won_tt
 	}
 
@@ -288,6 +290,16 @@ umy_pre.11 = {
 	immediate = {
 		umy_save_scopes = yes
 		set_variable = umy_fas_noticed
+		if = {
+			limit = {
+				OR = {
+					NOT = { has_variable = umy_standing }
+					var:umy_standing < 1
+				}
+			}
+			umy_set_standing = { value = 1 }
+		}
+		custom_tooltip = umy_standing_wary_tt
 	}
 
 	option = {
@@ -439,6 +451,8 @@ umy_pre.14 = {
 	option = {
 		name = umy_pre.14.b
 		umy_change_resolve = { value = -5 tt = m5 }
+		set_variable = umy_ties_letters
+		custom_tooltip = umy_ties_warm_tt
 	}
 
 	# Ask her to carry the Emperor's word.

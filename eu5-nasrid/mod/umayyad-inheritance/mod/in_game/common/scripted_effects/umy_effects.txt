@@ -164,6 +164,19 @@ umy_compute_baya_chance = {
 		limit = { has_variable = umy_heir_sworn_in_fas }
 		change_variable = { name = umy_baya_chance subtract = 15 }
 	}
+	# Act I reworked (DESIGN-III §2): the hostage, and the Emperor's remembered speech.
+	if = {
+		limit = { has_variable = umy_hostage_in_fas }
+		change_variable = { name = umy_baya_chance subtract = 5 }
+	}
+	if = {
+		limit = { has_variable = umy_speech_remembered_well }
+		change_variable = { name = umy_baya_chance add = 5 }
+	}
+	if = {
+		limit = { has_variable = umy_speech_remembered_ill }
+		change_variable = { name = umy_baya_chance subtract = 5 }
+	}
 	clamp_variable = { name = umy_baya_chance min = 5 max = 95 }
 	set_variable = { name = umy_baya_refusal value = 100 }
 	change_variable = { name = umy_baya_refusal subtract = var:umy_baya_chance }
@@ -242,7 +255,10 @@ umy_pre_pick_event = {
 	else_if = {
 		limit = {
 			NOT = { has_variable = umy_fas_noticed }
-			var:umy_resolve >= 40
+			OR = {
+				var:umy_resolve >= 40
+				var:umy_heat >= 40
+			}
 		}
 		trigger_event_non_silently = umy_pre.11
 		set_variable = { name = umy_event_cd value = yes days = 180 }
@@ -348,40 +364,6 @@ umy_pre_pick_event = {
 	}
 	else_if = {
 		limit = {
-			NOT = { has_variable = umy_f5_done }
-			var:umy_resolve >= 70
-		}
-		trigger_event_non_silently = umy_fas.5
-		set_variable = { name = umy_event_cd value = yes days = 180 }
-	}
-	else_if = {
-		limit = {
-			NOT = { has_variable = umy_f4_done }
-			var:umy_resolve >= 60
-			country_exists = c:TUR
-		}
-		trigger_event_non_silently = umy_fas.4
-		set_variable = { name = umy_event_cd value = yes days = 180 }
-	}
-	else_if = {
-		limit = {
-			NOT = { has_variable = umy_f2_cd }
-			var:umy_resolve >= 50
-		}
-		trigger_event_non_silently = umy_fas.2
-		set_variable = { name = umy_event_cd value = yes days = 180 }
-	}
-	else_if = {
-		limit = {
-			NOT = { has_variable = umy_f3_cd }
-			var:umy_resolve >= 50
-			var:umy_heat >= 30
-		}
-		trigger_event_non_silently = umy_fas.3
-		set_variable = { name = umy_event_cd value = yes days = 180 }
-	}
-	else_if = {
-		limit = {
 			NOT = { has_variable = umy_jazuli_done }
 			OR = {
 				var:umy_resolve >= 50
@@ -411,6 +393,10 @@ umy_pre_pick_event = {
 		}
 		random = {
 			chance = 10
+			modifier = {
+				add = 10
+				has_variable = umy_heir_dead_window
+			}
 			trigger_event_non_silently = umy_pre.18
 			set_variable = { name = umy_event_cd value = yes days = 180 }
 		}

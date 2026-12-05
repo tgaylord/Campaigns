@@ -1,0 +1,487 @@
+﻿namespace = umy_a1
+
+# The Umayyad Inheritance: Act I reworked (DESIGN-III §2). Fās hardens, plans and turns.
+#
+#   umy_a1.2    The Ambassador Recalled      (standing: wary → cold)
+#   umy_a1.11   A-1  A Marīnid Wedding Elsewhere
+#   umy_a1.12   A-2  The Lords' Debts Paid
+#   umy_a1.13   A-3  The Tribes Come Home
+#   umy_a1.14   A-4  A Naṣrid in Fās
+#   umy_a1.15   A-5  Stones at Sabta
+#   umy_a1.19   A-10 The Alliance Ends       (standing: cold → hostile)
+#   umy_a1.21   A window: The Heir of Fās Is Dead
+#   umy_a1.30   The Envoy's Following        (after the embassy, §2.5)
+
+##############################################################################
+# umy_a1.2: the ambassador recalled (standing becomes cold)
+##############################################################################
+umy_a1.2 = {
+	type = country_event
+	title = umy_a1.2.title
+	desc = umy_a1.2.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		umy_set_standing = { value = 2 }
+		custom_tooltip = umy_standing_cold_tt
+	}
+
+	# Gifts, and an apology for whatever offended.
+	option = {
+		name = umy_a1.2.a
+		change_gold_effect = { scale = -2 }
+		umy_change_legitimacy = { value = -5 tt = m5 }
+		umy_set_standing = { value = 1 }
+		set_variable = { name = umy_standing_hold value = yes days = 1825 }
+		custom_tooltip = umy_standing_bought_tt
+	}
+
+	# Send a young prince of the house to be fostered in Fās.
+	option = {
+		name = umy_a1.2.b
+		umy_change_resolve = { value = -10 tt = m10 }
+		umy_set_standing = { value = 1 }
+		set_variable = { name = umy_standing_hold value = yes days = 1825 }
+		set_variable = umy_hostage_in_fas
+		custom_tooltip = umy_hostage_in_fas_tt
+	}
+
+	# Let them be cold: a sultan who fears the claim has half conceded it.
+	option = {
+		name = umy_a1.2.c
+		umy_change_legitimacy = { value = 5 tt = p5 }
+		umy_change_heat = { value = 5 tt = p5 }
+	}
+}
+
+##############################################################################
+# umy_a1.11: A-1 A Marīnid wedding elsewhere
+##############################################################################
+umy_a1.11 = {
+	type = country_event
+	title = umy_a1.11.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { has_variable = umy_f4_done country_exists = c:TUR }
+				desc = umy_a1.11.desc.ottoman
+			}
+			triggered_desc = {
+				trigger = { country_exists = c:TUN NOT = { var:umy_target = { this = c:TUN } } }
+				desc = umy_a1.11.desc.tunis
+			}
+			triggered_desc = {
+				desc = umy_a1.11.desc.plain
+			}
+		}
+	}
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		umy_save_tunis_scopes = yes
+		set_variable = umy_a1_done
+		umy_agenda_step = yes
+		set_variable = umy_fas_married_out
+		custom_tooltip = umy_fas_married_out_tt
+	}
+
+	# A wedding gift worthy of a cousin.
+	option = {
+		name = umy_a1.11.a
+		change_gold_effect = { scale = -1 }
+		umy_change_resolve = { value = -3 tt = m3 }
+		set_variable = { name = umy_ties_gifts value = yes days = 730 }
+		custom_tooltip = umy_ties_gifts_tt
+	}
+
+	# The house of Yūsuf I has been slighted.
+	option = {
+		name = umy_a1.11.b
+		umy_change_legitimacy = { value = 3 tt = p3 }
+		umy_change_resolve = { value = 5 tt = p5 }
+		umy_change_heat = { value = 5 tt = p5 }
+	}
+
+	# Say nothing; the court can be quiet when it must.
+	option = {
+		name = umy_a1.11.c
+		umy_change_heat = { value = -5 tt = m5 }
+	}
+}
+
+##############################################################################
+# umy_a1.12: A-2 The lords' debts paid
+##############################################################################
+umy_a1.12 = {
+	type = country_event
+	title = umy_a1.12.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { has_variable = umy_creditor }
+				desc = umy_a1.12.desc.creditor
+			}
+			triggered_desc = {
+				desc = umy_a1.12.desc.plain
+			}
+		}
+	}
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_a2_done
+		umy_agenda_step = yes
+	}
+
+	# Buy up what is still owed before the sultan settles it.
+	option = {
+		name = umy_a1.12.a
+		change_gold_effect = { scale = -2 }
+		umy_change_heat = { value = 5 tt = p5 }
+		custom_tooltip = umy_debts_kept_open_tt
+	}
+
+	# Let the sultan pay; the less our bankers are seen in Fās, the better.
+	option = {
+		name = umy_a1.12.b
+		set_variable = umy_debts_paid
+		custom_tooltip = umy_debts_paid_tt
+		umy_change_heat = { value = -5 tt = m5 }
+		if = {
+			limit = { has_variable = umy_creditor }
+			change_gold_effect = { scale = 2 }
+			custom_tooltip = umy_creditor_repaid_tt
+			remove_variable = umy_creditor
+		}
+	}
+}
+
+##############################################################################
+# umy_a1.13: A-3 The tribes come home
+##############################################################################
+umy_a1.13 = {
+	type = country_event
+	title = umy_a1.13.title
+	desc = umy_a1.13.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_a3_done
+		umy_agenda_step = yes
+		var:umy_target = {
+			add_country_modifier = { modifier = umy_tribes_reconciled years = 5 mode = add_and_extend }
+		}
+	}
+
+	# Outbid him in the mountains.
+	option = {
+		name = umy_a1.13.a
+		change_gold_effect = { scale = -2 }
+		umy_change_legitimacy = { value = 3 tt = p3 }
+		umy_change_heat = { value = 5 tt = p5 }
+		var:umy_target = {
+			remove_country_modifier = umy_tribes_reconciled
+		}
+	}
+
+	# Let the tribes rest. Fās sleeps easier, and so do we.
+	option = {
+		name = umy_a1.13.b
+		umy_change_resolve = { value = -5 tt = m5 }
+		set_variable = { name = umy_tribes_resting value = yes days = 1825 }
+		custom_tooltip = umy_tribes_resting_tt
+	}
+}
+
+##############################################################################
+# umy_a1.14: A-4 A Naṣrid in Fās
+##############################################################################
+umy_a1.14 = {
+	type = country_event
+	title = umy_a1.14.title
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { exists = scope:umy_exile }
+				desc = umy_a1.14.desc.named
+			}
+			triggered_desc = {
+				desc = umy_a1.14.desc.plain
+			}
+		}
+	}
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_a4_done
+		umy_agenda_step = yes
+		umy_find_nasrid_exile = yes
+		if = {
+			limit = { exists = scope:umy_exile }
+			scope:umy_exile = { move_country = ROOT.var:umy_target }
+			set_variable = { name = umy_nasrid_exile value = scope:umy_exile }
+		}
+		else = {
+			set_variable = umy_nasrid_exile_unnamed
+		}
+	}
+
+	# Demand him back.
+	option = {
+		name = umy_a1.14.a
+		umy_change_resolve = { value = 5 tt = p5 }
+		umy_change_heat = { value = 5 tt = p5 }
+		random_list = {
+			50 = {
+				desc = umy_a1.14.a.returned
+				if = {
+					limit = { exists = scope:umy_exile }
+					scope:umy_exile = { move_country = ROOT }
+				}
+				remove_variable = umy_nasrid_exile
+				remove_variable = umy_nasrid_exile_unnamed
+			}
+			50 = {
+				desc = umy_a1.14.a.kept
+			}
+		}
+	}
+
+	# Pension him in Fās, and let him grow fat there.
+	option = {
+		name = umy_a1.14.b
+		change_gold_effect = { scale = -1 }
+		set_variable = umy_exile_pensioned
+		custom_tooltip = umy_exile_pensioned_tt
+	}
+
+	# The family closes ranks: let him be forgotten.
+	option = {
+		name = umy_a1.14.c
+		umy_change_legitimacy = { value = 3 tt = p3 }
+		custom_tooltip = umy_exile_left_tt
+	}
+}
+
+##############################################################################
+# umy_a1.15: A-5 Stones at Sabta
+##############################################################################
+umy_a1.15 = {
+	type = country_event
+	title = umy_a1.15.title
+	desc = umy_a1.15.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = exterior
+		10 = armed
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_a5_done
+		umy_agenda_step = yes
+		var:umy_target = {
+			add_country_modifier = { modifier = umy_strait_fortified years = 20 mode = add_and_extend }
+		}
+	}
+
+	# Answer stone with stone at Tarifa and Gibraltar.
+	option = {
+		name = umy_a1.15.a
+		change_gold_effect = { scale = -2 }
+		umy_change_heat = { value = 5 tt = p5 }
+		add_country_modifier = { modifier = umy_strait_garrisoned years = 20 mode = add_and_extend }
+	}
+
+	# Ask the sultan, kindly, whom he expects.
+	option = {
+		name = umy_a1.15.b
+		umy_change_legitimacy = { value = 3 tt = p3 }
+		umy_change_resolve = { value = 3 tt = p3 }
+	}
+}
+
+##############################################################################
+# umy_a1.19: A-10 The alliance ends (standing becomes hostile)
+##############################################################################
+umy_a1.19 = {
+	type = country_event
+	title = umy_a1.19.title
+	desc = umy_a1.19.desc
+	outcome = negative
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = umy_a10_done
+		umy_agenda_step = yes
+		umy_fas_turns_hostile = yes
+	}
+
+	# So be it: the oath-breaker is Fās, and the world will hear it.
+	option = {
+		name = umy_a1.19.a
+		umy_change_legitimacy = { value = 10 tt = p10 }
+		umy_change_heat = { value = 5 tt = p5 }
+	}
+
+	# Gifts, to keep the quarrel cold rather than hot.
+	option = {
+		name = umy_a1.19.b
+		change_gold_effect = { scale = -3 }
+		umy_change_resolve = { value = -10 tt = m10 }
+		set_variable = { name = umy_fas_war_cd value = yes days = 1825 }
+		custom_tooltip = umy_fas_war_delayed_tt
+	}
+}
+
+##############################################################################
+# umy_a1.21: a window, the heir of Fās is dead
+##############################################################################
+umy_a1.21 = {
+	type = country_event
+	title = umy_a1.21.title
+	desc = umy_a1.21.desc
+	outcome = positive
+
+	trigger = {
+		umy_in_pre_union = yes
+		umy_target_valid = yes
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = sad
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		set_variable = { name = umy_heir_dead_window value = yes days = 1095 }
+		custom_tooltip = umy_heir_dead_window_tt
+	}
+
+	# Condolences, with gifts, from one grieving house to another.
+	option = {
+		name = umy_a1.21.a
+		change_gold_effect = { scale = -1 }
+		umy_change_resolve = { value = -10 tt = m10 }
+	}
+
+	# Let Ishbīliya mourn him as kin, loudly.
+	option = {
+		name = umy_a1.21.b
+		umy_change_legitimacy = { value = 5 tt = p5 }
+		umy_change_heat = { value = 5 tt = p5 }
+	}
+}
+
+##############################################################################
+# umy_a1.30: the envoy's following (a year after the embassy, if he came home with one)
+##############################################################################
+umy_a1.30 = {
+	type = country_event
+	title = umy_a1.30.title
+	desc = umy_a1.30.desc
+	outcome = neutral
+
+	trigger = {
+		has_variable = umy_envoy
+		var:umy_envoy = { is_alive = yes }
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		umy_save_scopes = yes
+		var:umy_envoy = { save_scope_as = umy_envoy_candidate }
+		remove_variable = umy_envoy_following
+	}
+
+	# Welcome his friends at court: Fās has friends of its own now.
+	option = {
+		name = umy_a1.30.a
+		umy_change_legitimacy = { value = 5 tt = p5 }
+		umy_change_heat = { value = 5 tt = p5 }
+	}
+
+	# Reward him well, and send him to govern far from Ishbīliya.
+	option = {
+		name = umy_a1.30.b
+		change_gold_effect = { scale = -1 }
+		remove_variable = umy_envoy
+		custom_tooltip = umy_envoy_sent_away_tt
+	}
+}

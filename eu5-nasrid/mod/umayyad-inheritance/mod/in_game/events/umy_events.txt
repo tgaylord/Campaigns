@@ -96,6 +96,8 @@ umy.0 = {
 				}
 				set_variable = { name = umy_resolve value = 30 }
 			}
+			umy_act1_pulse = yes
+			umy_war_pulse = yes
 			if = {
 				limit = {
 					NOT = { has_variable = umy_two_houses_done }
@@ -230,7 +232,13 @@ umy.0 = {
 					NOT = { has_variable = umy_pending }
 				}
 				set_variable = { name = umy_pending value = yes days = 60 }
-				trigger_event_non_silently = umy.109
+				if = {
+					limit = { has_variable = umy_fas_war }
+					trigger_event_non_silently = umy_w.9
+				}
+				else = {
+					trigger_event_non_silently = umy.109
+				}
 			}
 		}
 	}
@@ -443,24 +451,48 @@ umy.9 = {
 	immediate = {
 		umy_save_scopes = yes
 		umy_find_envoy = yes
+		umy_compute_speech_chance = yes
 	}
 
-	# The Emperor will speak himself.
+	# The Emperor will speak for himself: a gamble (DESIGN-III §2.5).
 	option = {
 		name = umy.9.a
-		if = {
-			limit = { umy_ruler_babbles = yes }
-			custom_tooltip = umy_buffoon_speaks_tt
-			umy_change_legitimacy = { value = 3 tt = p3 }
-			umy_change_resolve = { value = 8 tt = p8 }
-			add_country_modifier = { modifier = umy_babbling_embassy years = 2 mode = add_and_extend }
-			var:umy_target = {
-				add_opinion = { modifier = umy_opinion_babbling_embassy target = ROOT }
+		umy_change_heat = { value = 5 tt = p5 }
+		random_list = {
+			0 = {
+				modifier = {
+					add = {
+						value = 0
+						if = { limit = { has_variable = umy_speech_chance } add = var:umy_speech_chance }
+					}
+				}
+				desc = umy.9.a.success
+				umy_change_legitimacy = { value = 12 tt = p12 }
+				umy_change_resolve = { value = -10 tt = m10 }
+				set_variable = umy_speech_remembered_well
+				remove_variable = umy_speech_remembered_ill
 			}
-		}
-		else = {
-			umy_change_legitimacy = { value = 5 tt = p5 }
-			umy_change_resolve = { value = -5 tt = m5 }
+			0 = {
+				modifier = {
+					add = {
+						value = 100
+						if = { limit = { has_variable = umy_speech_chance } subtract = var:umy_speech_chance }
+					}
+				}
+				desc = umy.9.a.failure
+				if = {
+					limit = { umy_ruler_babbles = yes }
+					custom_tooltip = umy_buffoon_speaks_tt
+				}
+				umy_change_legitimacy = { value = 3 tt = p3 }
+				umy_change_resolve = { value = 8 tt = p8 }
+				add_country_modifier = { modifier = umy_babbling_embassy years = 2 mode = add_and_extend }
+				var:umy_target = {
+					add_opinion = { modifier = umy_opinion_babbling_embassy target = ROOT }
+				}
+				set_variable = umy_speech_remembered_ill
+				remove_variable = umy_speech_remembered_well
+			}
 		}
 	}
 
@@ -475,6 +507,15 @@ umy.9 = {
 			add_opinion = { modifier = umy_opinion_honoured_embassy target = ROOT }
 		}
 		set_variable = { name = umy_envoy value = scope:umy_envoy_candidate }
+		add_country_modifier = { modifier = umy_envoy_abroad months = 6 mode = add_and_extend }
+		custom_tooltip = umy_envoy_abroad_tt
+		hidden_effect = {
+			random = {
+				chance = 25
+				set_variable = umy_envoy_following
+				trigger_event_non_silently = { id = umy_a1.30 days = 365 }
+			}
+		}
 	}
 }
 
@@ -761,6 +802,7 @@ umy.101 = {
 		umy_ottoman_answer = yes
 		set_variable = { name = umy_stage value = 3 }
 		umy_end_alliance_with = { target = scope:umy_target }
+		umy_set_standing = { value = 3 }
 		add_casus_belli = {
 			target = scope:umy_target
 			type = casus_belli:cb_umy_two_shores
@@ -802,6 +844,10 @@ umy.109 = {
 		change_variable = { name = umy_legitimacy multiply = 0.5 }
 		custom_tooltip = umy_legitimacy_halved_tt
 		set_variable = { name = umy_cd_demand value = yes days = 3650 }
+		umy_lock_demand = yes
+		umy_set_standing = { value = 3 }
+		custom_tooltip = umy_standing_hostile_tt
+		set_variable = { name = umy_fas_war_cd value = yes days = 1825 }
 		if = {
 			limit = { has_variable = umy_war_started }
 			remove_variable = umy_war_started

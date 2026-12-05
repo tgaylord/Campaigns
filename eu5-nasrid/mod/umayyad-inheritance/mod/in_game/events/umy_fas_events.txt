@@ -92,6 +92,7 @@ umy_fas.2 = {
 	}
 
 	immediate = {
+		umy_agenda_step = yes
 		umy_save_scopes = yes
 		set_variable = { name = umy_f2_cd value = yes days = 3650 }
 	}
@@ -138,6 +139,7 @@ umy_fas.3 = {
 	}
 
 	immediate = {
+		umy_agenda_step = yes
 		umy_save_scopes = yes
 		set_variable = { name = umy_f3_cd value = yes days = 3650 }
 		add_country_modifier = { modifier = umy_gold_in_our_mountains years = 5 mode = add_and_extend }
@@ -196,6 +198,7 @@ umy_fas.4 = {
 	}
 
 	immediate = {
+		umy_agenda_step = yes
 		umy_save_scopes = yes
 		set_variable = umy_f4_done
 		set_variable = umy_ottomans_courted
@@ -249,6 +252,7 @@ umy_fas.5 = {
 	}
 
 	immediate = {
+		umy_agenda_step = yes
 		umy_save_scopes = yes
 		set_variable = umy_f5_done
 		set_variable = umy_heir_sworn_in_fas

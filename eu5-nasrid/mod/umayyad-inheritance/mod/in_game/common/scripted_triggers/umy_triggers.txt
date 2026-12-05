@@ -127,3 +127,13 @@ umy_union_valid = {
 	country_exists = var:umy_union_target
 	var:umy_union_target = { in_union_with = ROOT }
 }
+
+# Act II: one of the four Strait towns is no longer ours (DESIGN-III §3.2).
+umy_strait_town_lost = {
+	OR = {
+		NOT = { owns = location:algeciras }
+		NOT = { owns = location:gibraltar }
+		NOT = { owns = location:tarifa }
+		NOT = { owns = location:ronda }
+	}
+}

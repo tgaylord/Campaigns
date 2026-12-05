@@ -19,3 +19,33 @@ umy_take_the_throne = {
 
 	ticking_war_score = 0.5
 }
+
+# Fās's war goal: the old Marīnid foothold on our shore (Algeciras, Gibraltar, Tarifa, Ronda).
+umy_take_the_strait = {
+	type = superiority
+
+	attacker = {
+		conquer_cost = 0.5
+		antagonism = 0.25
+		allowed_locations = {
+			scope:location = {
+				OR = {
+					this = location:algeciras
+					this = location:gibraltar
+					this = location:tarifa
+					this = location:ronda
+				}
+			}
+		}
+		allowed_subjugation = {
+			always = no
+		}
+	}
+
+	defender = {
+		conquer_cost = 1
+		subjugate_cost = 1
+	}
+
+	ticking_war_score = 0.5
+}

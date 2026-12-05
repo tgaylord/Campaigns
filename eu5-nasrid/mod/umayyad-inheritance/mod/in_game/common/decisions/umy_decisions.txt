@@ -92,6 +92,10 @@ umy_court_the_confederations = {
 			text = umy_cooldown_two_years_tt
 			NOT = { has_variable = umy_cd_confederations }
 		}
+		custom_tooltip = {
+			text = umy_tribes_resting_block_tt
+			NOT = { has_variable = umy_tribes_resting }
+		}
 		gold >= 200
 	}
 
@@ -101,7 +105,14 @@ umy_court_the_confederations = {
 		name = umy_court_the_confederations.a
 		effect = {
 			umy_save_scopes = yes
-			change_gold_effect = { scale = -1 }
+			if = {
+				limit = { var:umy_target = { has_country_modifier = umy_tribes_reconciled } }
+				change_gold_effect = { scale = -2 }
+				custom_tooltip = umy_tribes_reconciled_cost_tt
+			}
+			else = {
+				change_gold_effect = { scale = -1 }
+			}
 			umy_change_legitimacy = { value = 6 tt = p6 }
 			var:umy_target = {
 				add_estate_satisfaction = {
@@ -147,6 +158,13 @@ umy_embassy_to_fas = {
 			text = umy_cooldown_three_years_tt
 			NOT = { has_variable = umy_cd_embassy }
 		}
+		custom_tooltip = {
+			text = umy_not_cold_tt
+			OR = {
+				NOT = { has_variable = umy_standing }
+				var:umy_standing < 2
+			}
+		}
 		NOT = { is_at_war_with = var:umy_target }
 	}
 
@@ -179,6 +197,10 @@ umy_demand_the_baya = {
 		custom_tooltip = {
 			text = umy_demand_cooldown_tt
 			NOT = { has_variable = umy_cd_demand }
+		}
+		custom_tooltip = {
+			text = umy_demand_locked_block_tt
+			NOT = { has_variable = umy_demand_locked }
 		}
 		NOT = { is_at_war_with = var:umy_target }
 	}
@@ -239,6 +261,17 @@ umy_lend_to_the_marinid_lords = {
 		umy_target_valid = yes
 		var:umy_target = { country_has_estate = estate_type:nobles_estate }
 		gold >= 500
+		custom_tooltip = {
+			text = umy_debts_open_tt
+			NOT = { has_variable = umy_debts_paid }
+		}
+		custom_tooltip = {
+			text = umy_not_cold_tt
+			OR = {
+				NOT = { has_variable = umy_standing }
+				var:umy_standing < 2
+			}
+		}
 	}
 
 	ai_will_do = { value = 0 }

@@ -1,0 +1,97 @@
+﻿# The Umayyad Inheritance: Act II, the sword both ways (DESIGN-III §3). Scope: the scheming country.
+
+# Fās breaks with us (A-10, or resolve at 80): standing hostile, the alliance ended,
+# and Fās holds the Marīnid Answer against us for 10 years.
+umy_fas_turns_hostile = {
+	umy_set_standing = { value = 3 }
+	custom_tooltip = umy_standing_hostile_tt
+	umy_end_alliance_with = { target = var:umy_target }
+	save_scope_as = umy_schemer
+	var:umy_target = {
+		add_casus_belli = {
+			target = scope:umy_schemer
+			type = casus_belli:cb_umy_marinid_answer
+			years = 10
+		}
+		add_opinion = { modifier = umy_opinion_hostile target = scope:umy_schemer }
+	}
+	custom_tooltip = umy_marinid_answer_granted_tt
+}
+
+# Called from umy.0 every month while the arc is in Pre-Union: Fās arms, then declares (D27 b).
+umy_war_pulse = {
+	if = {
+		limit = {
+			has_variable = umy_standing
+			var:umy_standing = 3
+			var:umy_stage = 1
+			NOT = { has_variable = umy_fas_war_cd }
+			NOT = { has_variable = umy_fas_war_warned }
+			NOT = { is_at_war_with = var:umy_target }
+			OR = {
+				var:umy_target = {
+					any_country_that_can_be_called_offensively = { NOT = { this = ROOT } }
+				}
+				var:umy_resolve >= 90
+			}
+		}
+		set_variable = { name = umy_fas_war_warned value = yes days = 365 }
+		trigger_event_non_silently = umy_w.1
+		trigger_event_non_silently = { id = umy_w.2 days = 120 }
+	}
+
+	# The demand stays locked after a lost war until a new ruler sits on either throne (DESIGN-III §3.1).
+	if = {
+		limit = {
+			has_variable = umy_demand_locked
+			OR = {
+				AND = {
+					exists = ruler
+					has_variable = umy_lock_ruler
+					NOT = { ruler = var:umy_lock_ruler }
+				}
+				AND = {
+					has_variable = umy_lock_sultan
+					var:umy_target = {
+						exists = ruler
+						NOT = { ruler = ROOT.var:umy_lock_sultan }
+					}
+				}
+			}
+		}
+		remove_variable = umy_demand_locked
+		remove_variable = umy_lock_ruler
+		remove_variable = umy_lock_sultan
+	}
+}
+
+# Locks the demand until a new ruler sits on either throne.
+umy_lock_demand = {
+	set_variable = umy_demand_locked
+	if = {
+		limit = { exists = ruler }
+		set_variable = { name = umy_lock_ruler value = ruler }
+	}
+	if = {
+		limit = { var:umy_target = { exists = ruler } }
+		set_variable = { name = umy_lock_sultan value = var:umy_target.ruler }
+	}
+	custom_tooltip = umy_demand_locked_tt
+}
+
+# A Naṣrid for Fās to take in (A-4): an adult man of our dynasty, not the ruler, not the heir,
+# not the ruler's own son. Saved as scope:umy_exile if one exists.
+umy_find_nasrid_exile = {
+	random_character = {
+		limit = {
+			is_alive = yes
+			is_adult = yes
+			is_female = no
+			is_ruler = no
+			is_heir = no
+			dynasty ?= ROOT.ruler.dynasty
+			NOT = { father ?= ROOT.ruler }
+		}
+		save_scope_as = umy_exile
+	}
+}

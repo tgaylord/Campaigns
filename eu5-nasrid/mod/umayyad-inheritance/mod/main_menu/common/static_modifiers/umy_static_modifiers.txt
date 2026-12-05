@@ -60,3 +60,31 @@ umy_partisan_revolt = {
 	monthly_pretender_rebel_growth = 0.15
 	land_morale_modifier = -0.05
 }
+
+##############################################################################
+# Phase iii, Act I and II (DESIGN-III §2-§3)
+##############################################################################
+
+# On the target, after it wins back its tribes (A-3), 5 years.
+umy_tribes_reconciled = {
+	game_data = { category = country decaying = yes }
+	tribes_estate_target_satisfaction = 0.10
+}
+
+# On the target, after it fortifies the Strait (A-5), 20 years.
+umy_strait_fortified = {
+	game_data = { category = country }
+	global_defensive = 0.05
+}
+
+# On us, after we garrison the Strait towns (A-5, or Fās Arms), years given by the event.
+umy_strait_garrisoned = {
+	game_data = { category = country }
+	global_defensive = 0.05
+}
+
+# On us, while the envoy is away at Fās (the embassy), 6 months.
+umy_envoy_abroad = {
+	game_data = { category = country decaying = yes }
+	country_cabinet_efficiency = -0.05
+}

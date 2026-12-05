@@ -12,3 +12,17 @@ cb_umy_two_shores = {
 
 	war_goal_type = umy_take_the_throne
 }
+
+# The Marīnid Answer (DESIGN-III §3.2, D17 b, D22, D27): Fās's war for the Strait towns.
+# Granted to the target by script when it turns hostile; declared by script (umy_w.2) once it has
+# allies. Once the war is declared, the AI makes its own peace.
+cb_umy_marinid_answer = {
+	create_visible = { always = no }
+	create_enabled = { always = no }
+
+	ai_will_do = {
+		value = 100
+	}
+
+	war_goal_type = umy_take_the_strait
+}
