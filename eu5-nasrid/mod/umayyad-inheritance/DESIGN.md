@@ -533,7 +533,30 @@ With integration added, the situation runs **from Take Down the Map to One Crown
 
 | # | Question | Options | Claude's lean |
 |---|---|---|---|
-| **D17** | Fās's agenda | (a) time-driven drift and agenda steps, through our events, as above; (b) also a real Fās war against us at the bottom of the ladder | **(b)**: "domineering enemy" means it can come for us. |
-| **D18** | The end of integration | (a) unification only (annex Morocco); (b) a choice between unification and a permanent union of two crowns, each with its own reward | **(b)**: two brilliant endings with different flavours, and a last hard choice. |
-| **D19** | Pacing | (a) tied to vanilla's union ladder (50+ years); (b) our own stages, faster | **(a)**: the game already makes it long; we add the story. |
-| **D20** | The Ghuzāt | (a) as above; (b) another route for the Moroccan nobility | **(a)**, if the privilege can carry a levy; to verify. |
+| **D17** ✓ (b), Trent 4 Dec | Fās's agenda | (a) time-driven drift and agenda steps, through our events, as above; (b) also a real Fās war against us at the bottom of the ladder | **(b)**: "domineering enemy" means it can come for us. |
+| **D18** ✓ (b), Trent 4 Dec | The end of integration | (a) unification only (annex Morocco); (b) a choice between unification and a permanent union of two crowns, each with its own reward | **(b)**: two brilliant endings with different flavours, and a last hard choice. |
+| **D19** ✓ (a), Trent 4 Dec: vanilla's 50+ years is the base; it may extend beyond | Pacing | (a) tied to vanilla's union ladder (50+ years); (b) our own stages, faster | **(a)**: the game already makes it long; we add the story. |
+| **D20** open: Trent asked what form it takes; it can be several (§19.8) | The Ghuzāt | (a) as above; (b) another route for the Moroccan nobility | **(a)**, if the privilege can carry a levy; to verify. |
+
+### 19.8 The Ghuzāt, layer by layer (sketch for D20)
+
+Not one mechanic but several, each on a different lever. Read from the 1.4.9 files:
+- Vanilla already has **`ghuzat_mujahidin_bureaucracy`** for al-Andalus (`has_or_had_tag = GRA`): army tradition, discipline, liked by the nobles, disliked by the burghers.
+- The DLC gates the mutaṭawwiʿa levy on an estate privilege (`gra_volunteers_of_faith`), which is the pattern for a privilege that brings soldiers.
+- `levy_zenati_horse` raises Zanāta cavalry from Zanāta tribesmen.
+- Morocco has its own military privileges: `mor_guich_tribes` (tribes given land for service), `mor_makhzen_caids`.
+
+| Layer | Lever | What it does | The trade |
+|---|---|---|---|
+| **The office** | the vanilla Ghuzāt bureaucracy | The paymaster. The mod doesn't copy it; integration events read whether it is funded, and the shaykh can only be named while it is. | Its maintenance, and the burghers' dislike. |
+| **The charter** | a new privilege on **our** nobles estate, *The Shaykh al-Ghuzāt*, possible only in union with Morocco at the Umarāʾ stage | Opens a levy of Ghuzāt horse (a unit of our own, stronger than the generic so the engine actually raises it) and adds light-cavalry power. | Costs crown power instead of adding noble power: the Moroccan lords get no seat in our dīwān, but the crown pays for their swords. |
+| **The families** | Moroccan noble pops settled in Andalusī towns by event (to verify: moving or adding pops) | The influx made literal: Marīnid houses in the Albaicín, Ronda and the frontier towns, bringing their customs (a societal-value drift toward aristocracy). | Unrest and culture friction where they settle; they are also who the Ghuzāt levy draws on. |
+| **The shaykh** | a character: a Marīnid prince (the seventh son first) brought to our court as the corps' commander | A strong general, and a person with ambitions: he asks for a bride, a town, a voice at court. | Loyalty that has to be bought, again and again. |
+| **The ribāṭ** | an event-only building in a frontier town | The Ghuzāt's quarters: manpower and cavalry. | Upkeep; and it is where trouble starts if the shaykh turns. |
+| **Their own court** | privileges in **Morocco's** estates (`mor_guich_tribes`, `mor_makhzen_caids` and ones of our own), granted or revoked by integration events | The other half of the influx: the nobles who stay are courted at home. | Each grant buys their loyalty with our control over Morocco, and slows integration. |
+| **The danger** | an event chain, and a door into the *Revolt of the Umarāʾ* | The shaykh backs a side at a succession, as the fourteenth-century shaykhs did. | The Muḥammad V answer: abolish the office. That ends the risk, ends the corps, and angers Morocco's lords. |
+
+Why not the other forms:
+- **A new estate** needs its own pop mapping, and it would give the Moroccan lords exactly the estate power in our court that Trent ruled out.
+- **A reform** spends the slot that *the Crown of the Two Shores* should have.
+- **A modifier alone** is too thin to carry a story.
