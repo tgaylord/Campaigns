@@ -520,6 +520,7 @@ umy_pre.16 = {
 	# Ignore it.
 	option = {
 		name = umy_pre.16.b
+		umy_change_legitimacy = { value = 5 tt = p5 }
 		c:MAM = { add_opinion = { modifier = umy_opinion_one_crown_talk target = ROOT } }
 	}
 

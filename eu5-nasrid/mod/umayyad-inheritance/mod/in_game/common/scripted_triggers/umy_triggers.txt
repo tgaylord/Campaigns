@@ -89,7 +89,12 @@ umy_is_marinid_prince = {
 
 umy_has_marinid_prince = {
 	var:umy_target = {
-		ruler ?= { any_child = { umy_is_marinid_prince = yes } }
+		ruler ?= {
+			OR = {
+				any_child = { umy_is_marinid_prince = yes }
+				father ?= { any_child = { umy_is_marinid_prince = yes } }
+			}
+		}
 	}
 }
 

@@ -107,7 +107,7 @@
  umy_pre.17.b.nothing: "The lodges keep to their prayers"
 
  umy_pre.18.title: "The Seventh Son"
- umy_pre.18.desc: "[SCOPE.sCharacter('umy_marinid_prince').GetName], a son of [SCOPE.sCharacter('umy_sultan').GetName] with no hope of his father's throne, has sent a man to Ishbīliya in secret. If the Emperor wears the crown of Fās one day, the prince would swear to him now, in exchange for a land of his own to govern."
+ umy_pre.18.desc: "[SCOPE.sCharacter('umy_marinid_prince').GetName], a prince of the Banū Marīn with no hope of the throne that [SCOPE.sCharacter('umy_sultan').GetName] sits on, has sent a man to Ishbīliya in secret. If the Emperor wears the crown of Fās one day, the prince would swear to him now, in exchange for a land of his own to govern."
  umy_pre.18.a: "Accept his oath."
  umy_pre.18.b: "We do not buy princes."
 

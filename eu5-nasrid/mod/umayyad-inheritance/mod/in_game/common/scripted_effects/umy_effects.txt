@@ -190,11 +190,23 @@ umy_save_marinid_bride = {
 }
 
 umy_save_marinid_prince = {
+	# A son of the sultan; failing that, a brother of the sultan (a young sultan has no grown sons yet).
 	var:umy_target = {
 		ruler ?= {
-			random_child = {
-				limit = { umy_is_marinid_prince = yes }
-				save_scope_as = umy_marinid_prince
+			if = {
+				limit = { any_child = { umy_is_marinid_prince = yes } }
+				random_child = {
+					limit = { umy_is_marinid_prince = yes }
+					save_scope_as = umy_marinid_prince
+				}
+			}
+			else = {
+				father ?= {
+					random_child = {
+						limit = { umy_is_marinid_prince = yes }
+						save_scope_as = umy_marinid_prince
+					}
+				}
 			}
 		}
 	}
