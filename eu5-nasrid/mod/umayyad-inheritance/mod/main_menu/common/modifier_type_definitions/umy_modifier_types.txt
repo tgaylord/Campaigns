@@ -1,0 +1,9 @@
+﻿# The Umayyad Inheritance: the impact modifier the engine expects for each bureaucracy
+# (format of vanilla main_menu/common/modifier_type_definitions/02_generic_bureaucracies.txt).
+
+umy_diwan_udwatayn_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}

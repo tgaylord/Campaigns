@@ -2,8 +2,9 @@
 # Unlocked by events (unlock_estate_privilege_effect), then granted by the player in the estate
 # screen at the game's own price in political influence.
 
-# The Ghuzāt restored: Zanāta horse as our nobles' private regiments. Costs crown power,
-# gives the newcomers no estate power of their own (Trent's rule).
+# The Ghuzāt restored: Zanāta horse as our nobles' private regiments. Costs crown power, and gives
+# the newcomers no estate of their own (Trent's rule); the power goes to our own nobles, who raise
+# the corps (the engine requires every privilege to set its estate's power).
 umy_ghuzat_restored = {
 	estate = nobles_estate
 	potential = {
@@ -11,6 +12,7 @@ umy_ghuzat_restored = {
 	}
 	country_modifier = {
 		army_light_cavalry_power = 0.10
+		global_nobles_estate_power = 0.05
 		global_crown_estate_power = -0.05
 	}
 }
@@ -25,6 +27,7 @@ umy_shaykh_al_ghuzat = {
 	country_modifier = {
 		army_light_cavalry_power = 0.05
 		land_morale_modifier = 0.05
+		global_nobles_estate_power = 0.05
 		global_crown_estate_power = -0.05
 	}
 }
@@ -39,6 +42,7 @@ umy_ghuzat_lands = {
 	country_modifier = {
 		global_manpower_modifier = 0.05
 		global_levy_size_modifier = 0.05
+		global_nobles_estate_power = 0.10
 		global_crown_estate_power = -0.05
 	}
 }

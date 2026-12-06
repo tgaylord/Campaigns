@@ -421,7 +421,7 @@ umy_a1.21 = {
 
 	illustration_tags = {
 		10 = interior
-		10 = sad
+		10 = regular
 	}
 
 	immediate = {
