@@ -17,14 +17,20 @@ umy_umayyad_inheritance = {
 		name = "umy_outcome_one_crown"
 		desc = "umy_outcome_one_crown_desc"
 		trigger = {
-			global_var:umy_schemer ?= { has_variable = umy_one_crown }
+			custom_tooltip = {
+				text = umy_outcome_one_crown_tt
+				global_var:umy_schemer ?= { has_variable = umy_one_crown }
+			}
 		}
 	}
 	outcome = {
 		name = "umy_outcome_two_shores"
 		desc = "umy_outcome_two_shores_desc"
 		trigger = {
-			global_var:umy_schemer ?= { has_variable = umy_two_shores_pact }
+			custom_tooltip = {
+				text = umy_outcome_two_shores_tt
+				global_var:umy_schemer ?= { has_variable = umy_two_shores_pact }
+			}
 		}
 	}
 	outcome = {
@@ -33,9 +39,12 @@ umy_umayyad_inheritance = {
 		trigger = {
 			# Only if the schemer itself is gone: a scheme set aside (stage 0) can be taken up again,
 			# and the panel stays to say so.
-			OR = {
-				NOT = { has_global_variable = umy_schemer }
-				NOT = { country_exists = global_var:umy_schemer }
+			custom_tooltip = {
+				text = umy_outcome_map_back_tt
+				OR = {
+					NOT = { has_global_variable = umy_schemer }
+					NOT = { country_exists = global_var:umy_schemer }
+				}
 			}
 		}
 	}

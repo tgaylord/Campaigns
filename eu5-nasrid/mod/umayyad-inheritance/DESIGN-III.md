@@ -446,3 +446,7 @@ Slices 4 to 10 are built, linted (`src/lint.py`: 29 script files, 1,045 loc keys
 - **Fās's allies are read, not made.** The war waits for Morocco to have anyone it can call. Putting Morocco into the Grand Alliance by script is not built (§10, item 8).
 - **The Second Capital** (`umy_post.3`) no longer fires; the Two Courts (stage 2) and *Winter in Fās* replace it.
 
+### Ideas from testing (for later)
+
+- **An opening event for the situation** (Trent, 5 December): Paradox usually starts a situation with an event that announces it and explains its mechanics. Ours starts silently from the decision or the pulse; it should get one, written as a briefing on the three acts and the tracks.
+

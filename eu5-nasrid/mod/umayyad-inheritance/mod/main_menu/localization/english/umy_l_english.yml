@@ -168,16 +168,19 @@
  umy_outcome_two_shores_desc: "$BULLET$The union is made permanent, two crowns on one head\n$BULLET$The Pact of the Two Shores becomes available as a reform"
  umy_outcome_map_back: "The Map Back on the Wall"
  umy_outcome_map_back_desc: "$BULLET$The house that took down the map is gone"
+ umy_outcome_one_crown_tt: "The Emperor has chosen #Y one crown#! at the end of the union's fifty years"
+ umy_outcome_two_shores_tt: "The Emperor has chosen #Y two shores#! at the end of the union's fifty years"
+ umy_outcome_map_back_tt: "The house of Yūsuf I no longer rules a realm"
  umy_legend_schemer: "The house of Yūsuf I"
 
  UMY_UNION_OF_THE_TWO_SHORES_NAME: "Union of the Two Shores"
 
  UMY_PANEL_LEFT: "[GetPlayer.Custom('umy_panel_left')]"
  UMY_PANEL_RIGHT: "[GetPlayer.Custom('umy_panel_right')]"
- UMY_LEFT_CASE: "The case for one crown #Y [GetPlayer.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!"
+ UMY_LEFT_CASE: "The case #Y [GetPlayer.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!"
  UMY_LEFT_CONCORD: "Concord #Y [GetPlayer.MakeScope.GetVariable('umy_concord').GetValue|0]#!"
- UMY_RIGHT_RESOLVE: "The resolve of Fās #Y [GetPlayer.MakeScope.GetVariable('umy_resolve').GetValue|0]#!"
- UMY_RIGHT_GRIEVANCE: "Our umarāʾ's grievance #Y [GetPlayer.MakeScope.GetVariable('umy_noble_grievance').GetValue|0]#!"
+ UMY_RIGHT_RESOLVE: "Fās's resolve #Y [GetPlayer.MakeScope.GetVariable('umy_resolve').GetValue|0]#!"
+ UMY_RIGHT_GRIEVANCE: "Grievance #Y [GetPlayer.MakeScope.GetVariable('umy_noble_grievance').GetValue|0]#!"
 
  UMY_PANEL_BODY: "[GetPlayer.Custom('umy_panel_body')]"
  UMY_PANEL_ACT1: "#T The Case#!\nThe case for one crown stands at #Y [GetPlayer.MakeScope.GetVariable('umy_legitimacy').GetValue|0]#!, against the resolve of Fās at #Y [GetPlayer.MakeScope.GetVariable('umy_resolve').GetValue|0]#!, which rises every month we wait. The court's talk of it stands at #Y [GetPlayer.MakeScope.GetVariable('umy_heat').GetValue|0]#!.\n\nFās is #Y [GetPlayer.Custom('umy_standing_word')]#! toward us."
