@@ -449,4 +449,5 @@ Slices 4 to 10 are built, linted (`src/lint.py`: 29 script files, 1,045 loc keys
 ### Ideas from testing (for later)
 
 - **An opening event for the situation** (Trent, 5 December): Paradox usually starts a situation with an event that announces it and explains its mechanics. Ours starts silently from the decision or the pulse; it should get one, written as a briefing on the three acts and the tracks.
+- **Nested tooltips in the panel** (Trent, 5 December): the panel should explain as well as report. Every term it uses (the case, Fās's resolve, the court's talk, *kin* and the other standings, Concord, the rights, the grievance, each watcher's mood) gets a hover tooltip saying what it means, what moves it and what it unlocks, the way vanilla's game concepts nest. The situation becomes the place to look things up.
 
